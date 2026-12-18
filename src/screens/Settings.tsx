@@ -20,10 +20,19 @@ export function Settings() {
   const st = useStore()
   const s = st.settings
   const [voices, setVoices] = useState<SpeechSynthesisVoice[]>([])
+  const reloadVoices = () => setVoices([...zhVoices()])
   useEffect(() => {
-    setVoices(zhVoices())
-    const t = setTimeout(() => setVoices(zhVoices()), 800)
-    return () => clearTimeout(t)
+    reloadVoices()
+    // iOS nạp danh sách giọng chậm và có thể đổi sau khi tải giọng mới
+    const ts = [300, 1000, 2500].map((ms) => setTimeout(reloadVoices, ms))
+    speechSynthesis.addEventListener?.('voiceschanged', reloadVoices)
+    const onVis = () => { if (document.visibilityState === 'visible') reloadVoices() }
+    document.addEventListener('visibilitychange', onVis)
+    return () => {
+      ts.forEach(clearTimeout)
+      speechSynthesis.removeEventListener?.('voiceschanged', reloadVoices)
+      document.removeEventListener('visibilitychange', onVis)
+    }
   }, [])
   const set = <K extends keyof typeof s>(k: K, v: (typeof s)[K]) => setState((x) => { x.settings[k] = v })
   const flags = Object.entries(st.flags)
@@ -73,6 +82,7 @@ export function Settings() {
               <button class="btn" onClick={() => speak('好的，谢谢！收到了。', false, 2)}>🔊 Giọng 2</button>
             </div>
             <p class="muted small">Trong bài khóa và hội thoại theo vai, vai thứ nhất đọc bằng giọng chính, vai thứ hai bằng giọng 2. Từ vựng và câu ví dụ luôn dùng giọng chính.</p>
+            <p class="muted small">Đang thấy {voices.length} giọng tiếng Trung: {voices.map((v) => v.name).join(', ') || '—'}. <button class="linkish" onClick={reloadVoices}>Làm mới</button></p>
             {voices.length === 0 && <p class="warn small">Không thấy giọng tiếng Trung. Trên iPhone: Cài đặt → Trợ năng → Nội dung được đọc → Giọng nói → Tiếng Trung, tải một giọng (nên chọn bản Nâng cao).</p>}
             <p class="muted small">Mẹo: giọng "Nâng cao/Enhanced" nghe tự nhiên hơn nhiều.</p>
           </>
