@@ -62,7 +62,17 @@ export function Settings() {
                 {voices.map((v) => <option value={v.voiceURI}>{v.name} ({v.lang})</option>)}
               </select>
             </label>
-            <button class="btn" onClick={() => speak('您好，我是阿明。请查收报价单。')}>🔊 Nghe thử</button>
+            <label>Giọng thứ 2 (vai còn lại trong bài khóa)
+              <select value={s.voiceURI2} onChange={(e) => set('voiceURI2', (e.target as HTMLSelectElement).value)}>
+                <option value="">Như giọng chính, đổi cao độ</option>
+                {voices.map((v) => <option value={v.voiceURI}>{v.name} ({v.lang})</option>)}
+              </select>
+            </label>
+            <div class="row-btns">
+              <button class="btn" onClick={() => speak('您好，我是阿明。请查收报价单。')}>🔊 Giọng chính</button>
+              <button class="btn" onClick={() => speak('好的，谢谢！收到了。', false, 2)}>🔊 Giọng 2</button>
+            </div>
+            <p class="muted small">Trong bài khóa và hội thoại theo vai, vai thứ nhất đọc bằng giọng chính, vai thứ hai bằng giọng 2. Từ vựng và câu ví dụ luôn dùng giọng chính.</p>
             {voices.length === 0 && <p class="warn small">Không thấy giọng tiếng Trung. Trên iPhone: Cài đặt → Trợ năng → Nội dung được đọc → Giọng nói → Tiếng Trung, tải một giọng (nên chọn bản Nâng cao).</p>}
             <p class="muted small">Mẹo: giọng "Nâng cao/Enhanced" nghe tự nhiên hơn nhiều.</p>
           </>

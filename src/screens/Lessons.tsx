@@ -2,7 +2,7 @@ import { useState } from 'preact/hooks'
 import type { Card, Session, Word } from '../types'
 import { examplesFor, lessons, sentenceById, sessionById, sessionDate, sessions, sessionLabel, wordByKey } from '../data'
 import { useStore } from '../store'
-import { speak } from '../tts'
+import { slotFor, speak, speakSeq } from '../tts'
 import { FlagButton, Header, Hl, Md, Py, Speak, TableView } from '../ui'
 
 export function LessonList({ open }: { open: (id: string) => void }) {
@@ -197,11 +197,11 @@ function Texts({ s }: { s: Session }) {
       {s.dialogues.map((d) => (
         <section>
           <h3>{d.title}</h3>
-          <button class="btn sm" onClick={() => speak(d.lines.map((l) => l.hanzi).join('\n'))}>🔊 Nghe cả bài</button>
+          <button class="btn sm" onClick={() => speakSeq(d.lines.map((l) => ({ text: l.hanzi, slot: slotFor(d.lines, l.who) })))}>🔊 Nghe cả bài</button>
           {d.lines.map((l) => (
             <div class={'dl' + (l.who ? '' : ' narr')}>
               {l.who && <div class="who">{l.who}</div>}
-              <div class="sent-hz" onClick={() => speak(l.hanzi)}><Hl text={l.hanzi} hl={l.hl} /></div>
+              <div class="sent-hz" onClick={() => speak(l.hanzi, false, slotFor(d.lines, l.who))}><Hl text={l.hanzi} hl={l.hl} /></div>
               <Py text={l.pinyin} />
               {l.vi && <div class="vi-sm">{l.vi}</div>}
             </div>

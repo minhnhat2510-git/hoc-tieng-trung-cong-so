@@ -3,7 +3,7 @@ import type { Card, Dialogue } from '../types'
 import { lessons, sessions, sessionLabel, translatable } from '../data'
 import { type ClozeItem, type OrderItem, clozeItems, inScope, orderItems } from '../exercises'
 import { useStore } from '../store'
-import { speak } from '../tts'
+import { roleOf, slotFor, speak } from '../tts'
 import { Header, Hl, Md, Py, TableView, shuffle } from '../ui'
 import { Quiz } from './Quiz'
 
@@ -235,7 +235,6 @@ function TransSetup({ onExit, cram }: { onExit: () => void; cram: (cards: Card[]
 }
 
 /* ---------------- Bài khóa theo vai ---------------- */
-const roleOf = (who: string) => who.split(' · ')[0].trim()
 
 function DialogPick({ onExit }: { onExit: () => void }) {
   const [pick, setPick] = useState<{ d: Dialogue; label: string } | null>(null)
@@ -286,7 +285,7 @@ function RolePlay({ d, label, onExit }: { d: Dialogue; label: string; onExit: ()
   function go(i: number, r = role!) {
     setStep(i)
     const l = d.lines[i]
-    if (l && autoPlay && roleOf(l.who) !== r) speak(l.hanzi)
+    if (l && autoPlay && roleOf(l.who) !== r) speak(l.hanzi, false, slotFor(d.lines, l.who))
   }
 
   const visible = d.lines.slice(0, step + 1)
@@ -313,7 +312,7 @@ function RolePlay({ d, label, onExit }: { d: Dialogue; label: string; onExit: ()
                 </>
               ) : (
                 <>
-                  <div class="sent-hz" onClick={() => speak(l.hanzi)}><Hl text={l.hanzi} hl={l.hl} /></div>
+                  <div class="sent-hz" onClick={() => speak(l.hanzi, false, slotFor(d.lines, l.who))}><Hl text={l.hanzi} hl={l.hl} /></div>
                   <Py text={l.pinyin} />
                   {l.vi && !isMine && <details class="vi-sm"><summary>nghĩa</summary>{l.vi}</details>}
                 </>
@@ -326,7 +325,7 @@ function RolePlay({ d, label, onExit }: { d: Dialogue; label: string; onExit: ()
         {mine && !curRevealed ? (
           <>
             {revealed[step] !== 'py' && <button class="btn" onClick={() => setRevealed({ ...revealed, [step]: 'py' })}>Gợi ý pinyin</button>}
-            <button class="btn primary" style={{ flex: 1 }} onClick={() => { setRevealed({ ...revealed, [step]: 'full' }); speak(cur.hanzi) }}>Hiện câu của tôi</button>
+            <button class="btn primary" style={{ flex: 1 }} onClick={() => { setRevealed({ ...revealed, [step]: 'full' }); speak(cur.hanzi, false, slotFor(d.lines, cur.who)) }}>Hiện câu của tôi</button>
           </>
         ) : finished ? (
           <>
@@ -335,7 +334,7 @@ function RolePlay({ d, label, onExit }: { d: Dialogue; label: string; onExit: ()
           </>
         ) : (
           <>
-            {!mine && <button class="btn" onClick={() => speak(cur.hanzi)}>🔊</button>}
+            {!mine && <button class="btn" onClick={() => speak(cur.hanzi, false, slotFor(d.lines, cur.who))}>🔊</button>}
             <button class="btn primary" style={{ flex: 1 }} onClick={() => go(step + 1)}>Tiếp →</button>
           </>
         )}
