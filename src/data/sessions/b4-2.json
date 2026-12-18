@@ -1,0 +1,915 @@
+{
+  "id": "b4-2",
+  "lesson": 4,
+  "session": 2,
+  "date": "2026-12-03",
+  "title": "贵公司的报价是多少？",
+  "titlePinyin": "Guì gōngsī de bàojià shì duōshao?",
+  "titleVi": "Báo giá của quý công ty là bao nhiêu?",
+  "topic": "luyện nói xác nhận báo giá, nhận lỗi và xử lý tình huống phát sinh (报价确认与商务数据 bàojià quèrèn yǔ shāngwù shùjù)",
+  "vocab": [
+    {
+      "hanzi": "规格",
+      "pinyin": "guīgé",
+      "vi": "quy cách, thông số",
+      "colloc": [
+        {
+          "hanzi": "规格为标准款",
+          "pinyin": "guīgé wéi biāozhǔn kuǎn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "型号",
+      "pinyin": "xínghào",
+      "vi": "mã/model",
+      "colloc": [
+        {
+          "hanzi": "型号是S-88",
+          "pinyin": "xínghào shì S-88",
+          "star": false
+        },
+        {
+          "hanzi": "核对型号",
+          "pinyin": "héduì xínghào",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "数量",
+      "pinyin": "shùliàng",
+      "vi": "số lượng",
+      "colloc": [
+        {
+          "hanzi": "订购数量是1000件",
+          "pinyin": "dìnggòu shùliàng shì yìqiān jiàn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "单价",
+      "pinyin": "dānjià",
+      "vi": "đơn giá",
+      "colloc": [
+        {
+          "hanzi": "产品单价",
+          "pinyin": "chǎnpǐn dānjià",
+          "star": false
+        },
+        {
+          "hanzi": "正确单价",
+          "pinyin": "zhèngquè dānjià",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "总价",
+      "pinyin": "zǒngjià",
+      "vi": "tổng giá",
+      "colloc": [
+        {
+          "hanzi": "订单总价",
+          "pinyin": "dìngdān zǒngjià",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "编号",
+      "pinyin": "biānhào",
+      "vi": "mã số",
+      "colloc": [
+        {
+          "hanzi": "产品编号是B508",
+          "pinyin": "chǎnpǐn biānhào shì B wǔ líng bā",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "交期",
+      "pinyin": "jiāoqī",
+      "vi": "hạn giao hàng",
+      "colloc": [
+        {
+          "hanzi": "交期是10月10日",
+          "pinyin": "jiāoqī shì shí yuè shí rì",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "确认",
+      "pinyin": "quèrèn",
+      "vi": "xác nhận",
+      "colloc": [
+        {
+          "hanzi": "我再确认一下",
+          "pinyin": "wǒ zài quèrèn yíxià",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "核对",
+      "pinyin": "héduì",
+      "vi": "đối chiếu",
+      "colloc": [
+        {
+          "hanzi": "我跟您核对一下",
+          "pinyin": "wǒ gēn nín héduì yíxià",
+          "star": false
+        },
+        {
+          "hanzi": "再核对一遍",
+          "pinyin": "zài héduì yí biàn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "搞错",
+      "pinyin": "gǎocuò",
+      "vi": "nhầm lẫn",
+      "colloc": [
+        {
+          "hanzi": "把单价搞错了",
+          "pinyin": "bǎ dānjià gǎocuò le",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "含税",
+      "pinyin": "hánshuì",
+      "vi": "gồm thuế",
+      "colloc": [
+        {
+          "hanzi": "8.5美元含税",
+          "pinyin": "bā diǎn wǔ měiyuán hánshuì",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "未税",
+      "pinyin": "wèishuì",
+      "vi": "chưa thuế",
+      "colloc": [
+        {
+          "hanzi": "8美元未税",
+          "pinyin": "bā měiyuán wèishuì",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "报价单",
+      "pinyin": "bàojiàdān",
+      "vi": "bảng báo giá",
+      "colloc": [
+        {
+          "hanzi": "修改报价单",
+          "pinyin": "xiūgǎi bàojiàdān",
+          "star": false
+        },
+        {
+          "hanzi": "重发报价单",
+          "pinyin": "chóngfā bàojiàdān",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "重发",
+      "pinyin": "chóngfā",
+      "vi": "gửi lại",
+      "colloc": [
+        {
+          "hanzi": "重发一份",
+          "pinyin": "chóngfā yí fèn",
+          "star": false
+        },
+        {
+          "hanzi": "我马上重发报价单",
+          "pinyin": "wǒ mǎshàng chóngfā bàojiàdān",
+          "star": false
+        }
+      ]
+    }
+  ],
+  "extra": [
+    {
+      "hanzi": "商务情景模拟（一）",
+      "pinyin": "shāngwù qíngjǐng mónǐ (yī)",
+      "vi": "mô phỏng tình huống thương mại (1)",
+      "colloc": []
+    },
+    {
+      "hanzi": "信息差练习",
+      "pinyin": "xìnxī chā liànxí",
+      "vi": "luyện xử lý chênh lệch thông tin",
+      "colloc": []
+    },
+    {
+      "hanzi": "口头商定的价格是8美元未税",
+      "pinyin": "kǒutóu shāngdìng de jiàgé shì bā měiyuán wèishuì",
+      "vi": "giá chốt bằng miệng là 8 USD chưa thuế",
+      "colloc": []
+    },
+    {
+      "hanzi": "报价单误写成8.5美元含税",
+      "pinyin": "bàojiàdān wù xiěchéng bā diǎn wǔ měiyuán hánshuì",
+      "vi": "báo giá ghi nhầm thành 8,5 USD gồm thuế",
+      "colloc": []
+    },
+    {
+      "hanzi": "检查后准备更正",
+      "pinyin": "jiǎnchá hòu zhǔnbèi gēngzhèng",
+      "vi": "kiểm tra xong chuẩn bị đính chính",
+      "colloc": []
+    },
+    {
+      "hanzi": "商务情景模拟（二）",
+      "pinyin": "shāngwù qíngjǐng mónǐ (èr)",
+      "vi": "mô phỏng tình huống thương mại (2)",
+      "colloc": []
+    },
+    {
+      "hanzi": "核对订单上不一致的交货日期（10月10日 vs 10月20日）",
+      "pinyin": "héduì dìngdān shang bù yízhì de jiāohuò rìqī (shí yuè shí rì duì shí yuè èrshí rì)",
+      "vi": "đối chiếu ngày giao hàng không khớp trên đơn",
+      "colloc": []
+    },
+    {
+      "hanzi": "订单上写明10月10日交货。打电话指出错误。",
+      "pinyin": "dìngdān shang xiěmíng shí yuè shí rì jiāohuò. dǎ diànhuà zhǐchū cuòwù.",
+      "vi": "đơn ghi giao ngày 10/10; gọi điện chỉ ra chỗ sai",
+      "colloc": []
+    },
+    {
+      "hanzi": "检查、认错，承诺改回10月10日，并重新发送订单",
+      "pinyin": "jiǎnchá, rèncuò, chéngnuò gǎihuí shí yuè shí rì, bìng chóngxīn fāsòng dìngdān",
+      "vi": "kiểm tra, nhận lỗi, hứa sửa lại 10/10 và gửi lại đơn",
+      "colloc": []
+    },
+    {
+      "hanzi": "分组练习：两人一组 · 准备和练习6分钟 · 交换角色",
+      "pinyin": "fēnzǔ liànxí: liǎng rén yì zǔ · zhǔnbèi hé liànxí liù fēnzhōng · jiāohuàn juésè",
+      "vi": "luyện theo nhóm: hai người một nhóm, chuẩn bị và luyện 6 phút, đổi vai",
+      "colloc": []
+    },
+    {
+      "hanzi": "承诺",
+      "pinyin": "chéngnuò",
+      "vi": "hứa hẹn, cam kết",
+      "colloc": []
+    },
+    {
+      "hanzi": "我保证",
+      "pinyin": "wǒ bǎozhèng",
+      "vi": "tôi đảm bảo",
+      "colloc": []
+    },
+    {
+      "hanzi": "表示理解",
+      "pinyin": "biǎoshì lǐjiě",
+      "vi": "bày tỏ sự thấu hiểu",
+      "colloc": []
+    },
+    {
+      "hanzi": "补救办法",
+      "pinyin": "bǔjiù bànfǎ",
+      "vi": "biện pháp khắc phục, cứu vãn",
+      "colloc": []
+    },
+    {
+      "hanzi": "旺季",
+      "pinyin": "wàngjì",
+      "vi": "mùa cao điểm",
+      "colloc": []
+    },
+    {
+      "hanzi": "尽量",
+      "pinyin": "jǐnliàng",
+      "vi": "cố gắng hết sức",
+      "colloc": []
+    },
+    {
+      "hanzi": "尽快",
+      "pinyin": "jǐnkuài",
+      "vi": "càng sớm càng tốt",
+      "colloc": []
+    },
+    {
+      "hanzi": "真诚道歉",
+      "pinyin": "zhēnchéng dàoqiàn",
+      "vi": "xin lỗi chân thành",
+      "colloc": []
+    },
+    {
+      "hanzi": "改进办法",
+      "pinyin": "gǎijìn bànfǎ",
+      "vi": "cách cải tiến",
+      "colloc": []
+    },
+    {
+      "hanzi": "优惠",
+      "pinyin": "yōuhuì",
+      "vi": "ưu đãi",
+      "colloc": []
+    },
+    {
+      "hanzi": "耽误",
+      "pinyin": "dānwù",
+      "vi": "làm lỡ, làm chậm trễ",
+      "colloc": []
+    },
+    {
+      "hanzi": "向经理申请",
+      "pinyin": "xiàng jīnglǐ shēnqǐng",
+      "vi": "xin phép/đề đạt lên quản lý",
+      "colloc": []
+    },
+    {
+      "hanzi": "约定答复时间",
+      "pinyin": "yuēdìng dáfù shíjiān",
+      "vi": "hẹn thời gian trả lời",
+      "colloc": []
+    },
+    {
+      "hanzi": "逐项确认",
+      "pinyin": "zhúxiàng quèrèn",
+      "vi": "xác nhận từng hạng mục",
+      "colloc": []
+    },
+    {
+      "hanzi": "回公司",
+      "pinyin": "huí gōngsī",
+      "vi": "về công ty",
+      "colloc": []
+    },
+    {
+      "hanzi": "取消订单",
+      "pinyin": "qǔxiāo dìngdān",
+      "vi": "hủy đơn hàng",
+      "colloc": []
+    },
+    {
+      "hanzi": "稳住客户",
+      "pinyin": "wěnzhù kèhù",
+      "vi": "giữ bình tĩnh/trấn an khách",
+      "colloc": []
+    },
+    {
+      "hanzi": "一千二 / 八块五",
+      "pinyin": "yìqiān èr / bā kuài wǔ",
+      "vi": "1.200 / 8,5 (cách nói tắt khi đọc số; tôi bổ sung)",
+      "colloc": []
+    },
+    {
+      "hanzi": "查收",
+      "pinyin": "cháshōu",
+      "vi": "kiểm tra và nhận (文件 wénjiàn: tài liệu)",
+      "colloc": []
+    },
+    {
+      "hanzi": "造成困扰",
+      "pinyin": "zàochéng kùnrǎo",
+      "vi": "gây phiền phức",
+      "colloc": []
+    },
+    {
+      "hanzi": "失误",
+      "pinyin": "shīwù",
+      "vi": "sơ suất",
+      "colloc": []
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-gujvnm",
+      "hanzi": "交期是10月20日，对吗？",
+      "pinyin": "Jiāoqī shì shí yuè èrshí rì, duì ma?",
+      "vi": "",
+      "hl": [
+        "是",
+        "对吗"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-17la0me",
+      "hanzi": "产品单价是8美元，对吗？",
+      "pinyin": "Chǎnpǐn dānjià shì bā měiyuán, duì ma?",
+      "vi": "",
+      "hl": [
+        "是",
+        "对吗"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-8ph9ku",
+      "hanzi": "订单编号是B508，对吗？",
+      "pinyin": "Dìngdān biānhào shì B wǔ líng bā, duì ma?",
+      "vi": "",
+      "hl": [
+        "是",
+        "对吗"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-ols2w",
+      "hanzi": "李经理，我跟您核对一下：型号是S-88，对吗？",
+      "pinyin": "Lǐ jīnglǐ, wǒ gēn nín héduì yíxià: xínghào shì S bā bā, duì ma?",
+      "vi": "",
+      "hl": [
+        "我跟您核对一下",
+        "是",
+        "对吗"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-3rlr2",
+      "hanzi": "对。",
+      "pinyin": "Duì.",
+      "vi": "",
+      "hl": [],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-16t6mwa",
+      "hanzi": "数量是1000件，交期是10月10日，对吗？",
+      "pinyin": "Shùliàng shì yìqiān jiàn, jiāoqī shì shí yuè shí rì, duì ma?",
+      "vi": "",
+      "hl": [
+        "是",
+        "是",
+        "对吗"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-3caudb",
+      "hanzi": "没错。",
+      "pinyin": "Méi cuò.",
+      "vi": "",
+      "hl": [],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-3te5wn",
+      "hanzi": "我再确认一下单价8美元，总价8000美元，对吧？",
+      "pinyin": "Wǒ zài quèrèn yíxià dānjià bā měiyuán, zǒngjià bāqiān měiyuán, duì ba?",
+      "vi": "",
+      "hl": [
+        "我再确认一下",
+        "对吧"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-11nfaex",
+      "hanzi": "我再确认一下发货时间还是10月20日，没错吧？",
+      "pinyin": "Wǒ zài quèrèn yíxià fāhuò shíjiān háishi shí yuè èrshí rì, méi cuò ba?",
+      "vi": "",
+      "hl": [
+        "我再确认一下",
+        "没错吧"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-1qidxni",
+      "hanzi": "我再确认一下产品规格与包装箱的尺寸要求。",
+      "pinyin": "Wǒ zài quèrèn yíxià chǎnpǐn guīgé yǔ bāozhuāngxiāng de chǐcùn yāoqiú.",
+      "vi": "",
+      "hl": [
+        "我再确认一下"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-185tn5n",
+      "hanzi": "我再确认一下：降价5%以后，单价是每盒9.5美元，5000盒总价是47500美元，交货日期是11月20日，对吗？",
+      "pinyin": "Wǒ zài quèrèn yíxià: jiàngjià bǎi fēn zhī wǔ yǐhòu, dānjià shì měi hé jiǔ diǎn wǔ měiyuán, wǔqiān hé zǒngjià shì sìwàn qīqiān wǔbǎi měiyuán, jiāohuò rìqī shì shíyī yuè èrshí rì, duì ma?",
+      "vi": "",
+      "hl": [
+        "我再确认一下"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-jtmox1",
+      "hanzi": "对，没问题。",
+      "pinyin": "Duì, méi wèntí.",
+      "vi": "",
+      "hl": [],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-certrj",
+      "hanzi": "报价单上的单价写着8.5美元，信息是不是有误？",
+      "pinyin": "Bàojiàdān shang de dānjià xiězhe bā diǎn wǔ měiyuán, xìnxī shì bu shì yǒuwù?",
+      "vi": "",
+      "hl": [
+        "信息是不是有误"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-fpujp2",
+      "hanzi": "哎呀，不好意思！是我们的助理把单价搞错了。",
+      "pinyin": "Āiyā, bù hǎoyìsi! Shì wǒmen de zhùlǐ bǎ dānjià gǎocuò le.",
+      "vi": "",
+      "hl": [
+        "把单价搞错了"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-1ctf5xb",
+      "hanzi": "对不起，我把含税价格和未税价格搞错了。",
+      "pinyin": "Duìbuqǐ, wǒ bǎ hánshuì jiàgé hé wèishuì jiàgé gǎocuò le.",
+      "vi": "",
+      "hl": [
+        "把含税价格和未税价格搞错了"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-1l3x2rf",
+      "hanzi": "林经理，报价单上的单价是12美元未税，信息是不是有误？我们说好的是10美元含税。",
+      "pinyin": "Lín jīnglǐ, bàojiàdān shang de dānjià shì shíèr měiyuán wèishuì, xìnxī shì bu shì yǒuwù? Wǒmen shuōhǎo de shì shí měiyuán hánshuì.",
+      "vi": "",
+      "hl": [
+        "信息是不是有误"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-mblzek",
+      "hanzi": "不好意思，是我们把单价搞错了。我马上重发报价单。",
+      "pinyin": "Bù hǎoyìsi, shì wǒmen bǎ dānjià gǎocuò le. Wǒ mǎshàng chóngfā bàojiàdān.",
+      "vi": "",
+      "hl": [
+        "把单价搞错了"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-lrk73u",
+      "hanzi": "我跟您核对一下：产品编号是______，数量是______，对吗？",
+      "pinyin": "Wǒ gēn nín héduì yíxià: chǎnpǐn biānhào shì ______, shùliàng shì ______, duì ma?",
+      "vi": "",
+      "hl": [],
+      "word": null,
+      "group": "Mẫu nói cá nhân (slide 我的介绍 · 个人练习)"
+    },
+    {
+      "id": "s-1qgun2n",
+      "hanzi": "单价是______美元（含税 / 未税），交期是______，对吗？",
+      "pinyin": "Dānjià shì ______ měiyuán (hánshuì / wèishuì), jiāoqī shì ______, duì ma?",
+      "vi": "",
+      "hl": [],
+      "word": null,
+      "group": "Mẫu nói cá nhân (slide 我的介绍 · 个人练习)"
+    },
+    {
+      "id": "s-7ts3c2",
+      "hanzi": "不好意思，报价单上的______信息有误，正确的是______。",
+      "pinyin": "Bù hǎoyìsi, bàojiàdān shang de ______ xìnxī yǒuwù, zhèngquè de shì ______.",
+      "vi": "",
+      "hl": [],
+      "word": null,
+      "group": "Mẫu nói cá nhân (slide 我的介绍 · 个人练习)"
+    },
+    {
+      "id": "s-1s7s4ej",
+      "hanzi": "我马上重发报价单，请您查收。",
+      "pinyin": "Wǒ mǎshàng chóngfā bàojiàdān, qǐng nín cháshōu.",
+      "vi": "",
+      "hl": [],
+      "word": null,
+      "group": "Mẫu nói cá nhân (slide 我的介绍 · 个人练习)"
+    }
+  ],
+  "structures": [
+    {
+      "id": "g-ambgt3",
+      "pattern": "……是……，对吗？",
+      "pinyin": "…… shì ……, duì ma?",
+      "meaning": "… là …, đúng không?",
+      "notes": [
+        "Phía trước có thể thêm **我跟您核对一下** (wǒ gēn nín héduì yíxià). **核对** (héduì) là đối chiếu.",
+        "Khi xác nhận thông tin, cô nhắc chỉ cần **một ngữ pháp là chữ 是 (shì)**: 产品编号是……，订购数量是……，单价是……。 Vì vậy phải thuộc tên từng loại số liệu.",
+        "**Mã số đọc từng chữ số một**: S-88 đọc là \"S bā bā\"; dãy 887624 cũng đọc từng số."
+      ],
+      "examples": [
+        "s-gujvnm",
+        "s-17la0me",
+        "s-8ph9ku",
+        "s-ols2w",
+        "s-3rlr2",
+        "s-16t6mwa",
+        "s-3caudb"
+      ],
+      "tables": []
+    },
+    {
+      "id": "g-1knhf3s",
+      "pattern": "我再确认一下……",
+      "pinyin": "wǒ zài quèrèn yíxià……",
+      "meaning": "tôi xác nhận lại lần nữa…",
+      "notes": [
+        "Với thông tin quan trọng thì **xác nhận ít nhất 2 lần**. Cấu trúc 2 dùng cho **lần thứ 2 trở đi**, ngay trước khi chốt hợp đồng hoặc in đơn.",
+        "**再 (zài) + động từ** = làm lại hành động đó một lần nữa.",
+        "Khi luyện, phải **nói đúng ngữ cảnh đề bài**. Ví dụ đề 5000 hộp giảm 5%: nói đơn giá cũ, đơn giá mới sau giảm, rồi **bổ sung tổng giá đơn hàng** và **ngày giao hàng**. Chỉ nói đơn giá là chưa đủ nhiệm vụ.",
+        "Một cách làm tốt: **dùng một câu dài** nói hết các số liệu, như mẫu của cô."
+      ],
+      "examples": [
+        "s-3te5wn",
+        "s-11nfaex",
+        "s-1qidxni",
+        "s-185tn5n",
+        "s-jtmox1"
+      ],
+      "tables": []
+    },
+    {
+      "id": "g-15aigq1",
+      "pattern": "……信息有误 / 把……搞错了",
+      "pinyin": "…… xìnxī yǒuwù / bǎ …… gǎocuò le",
+      "meaning": "",
+      "notes": [
+        "Chữ **误** (wù) ở đây là **lỗi, sai**. Người nghe chỉ ra chỗ sai thì nói **信息有误**, **không nói 错了** (cuò le) cho đỡ thẳng.",
+        "Người nhận lỗi dùng **把……搞错了**, và **phải chỉ rõ sai chỗ nào** (把单价搞错了, không nói chung chung)."
+      ],
+      "examples": [
+        "s-certrj",
+        "s-fpujp2",
+        "s-1ctf5xb",
+        "s-1l3x2rf",
+        "s-mblzek"
+      ],
+      "tables": []
+    },
+    {
+      "id": "g-14aem6k",
+      "pattern": "Mẫu cô nhắc thêm trong lúc luyện",
+      "pinyin": "",
+      "meaning": "",
+      "notes": [],
+      "examples": [],
+      "tables": []
+    }
+  ],
+  "patterns": [
+    {
+      "pattern": "先……（再……）",
+      "pinyin": "xiān… (zài…)",
+      "vi": "trước tiên làm … (rồi mới …). Dùng khi cần việc gì đó trước khi trả lời khách, ví dụ 先跟公司确认 (xiān gēn gōngsī quèrèn)"
+    },
+    {
+      "pattern": "我保证……",
+      "pinyin": "wǒ bǎozhèng…",
+      "vi": "tôi đảm bảo … (lời 承诺 chéngnuò, hứa hẹn)"
+    },
+    {
+      "pattern": "请您说慢一点，再逐项确认一遍",
+      "pinyin": "qǐng nín shuō màn yìdiǎn, zài zhúxiàng quèrèn yí biàn",
+      "vi": "xin anh/chị nói chậm một chút, rồi tôi xác nhận lại từng hạng mục một lượt"
+    },
+    {
+      "pattern": "表示理解",
+      "pinyin": "biǎoshì lǐjiě",
+      "vi": "bày tỏ sự thấu hiểu (trước khi giải quyết)"
+    }
+  ],
+  "notes": [
+    "**Bao giờ cũng đọc mã số từng chữ số.** Mã sản phẩm như **S-88** hay dãy **887624** đọc từng số một, không đọc thành \"tám mươi tám\".",
+    "**Xác nhận hai lần.** Lần 1 hỏi từng mục bằng **……是……，对吗？**; từ lần 2 dùng **我再确认一下……** để chốt (xem mục 4).",
+    "**抱歉 trang trọng hơn 不好意思 và 对不起.** Cô nêu 3 cách xin lỗi: 不好意思 (bù hǎoyìsi), 抱歉 (bàoqiàn), 对不起 (duìbuqǐ). Xếp theo mức lịch sự trang trọng thì **抱歉 đứng đầu**. Trong bài khóa có cả 抱歉给您造成困扰 (bàoqiàn gěi nín zàochéng kùnrǎo: xin lỗi đã gây phiền cho anh/chị).",
+    "**Lời xin lỗi phải đi kèm hành động cụ thể.** Không chỉ \"xin lỗi\" rồi \"hứa chung chung\". Nói rõ **mình sai chỗ nào** và **sẽ sửa thế nào**, nhất là khi khách nói \"đã là lần sai thứ hai\" (thẻ B bộ hai).",
+    "**分别 (fēnbié) = \"lần lượt\", không phải \"phân biệt\".**\n- Câu hỏi: 产品编号、订购数量和交期**分别**是多少？ (*Chǎnpǐn biānhào, dìnggòu shùliàng hé jiāoqī fēnbié shì duōshao?*)\n- Phải trả lời **theo đúng thứ tự đã liệt kê**: mã sản phẩm trước, rồi số lượng, rồi hạn giao.\n- Dễ nhầm với **区别** (qūbié: sự khác biệt, phân biệt).",
+    "**避免 (bìmiǎn) = tránh, tránh để xảy ra.** Câu bài khóa: **避免**再把价格搞错 (*bìmiǎn zài bǎ jiàgé gǎocuò*: tránh lại nhầm giá).",
+    "**Lượng từ 项 (xiàng)** cho **hạng mục số liệu** và **điều khoản**: 每**一项**数据 (měi yí xiàng shùjù), 一**项**条款 (yí xiàng tiáokuǎn).",
+    "**付款 (fùkuǎn) ≠ trả tiền đi ăn.**\n- **付款** (thanh toán một khoản tiền trong hợp đồng, đơn hàng): 安排付款 (ānpái fùkuǎn), 付款方式 (fùkuǎn fāngshì: phương thức thanh toán). Từ trang trọng hơn là **支付** (zhīfù: chi trả).\n- Ăn nhà hàng rồi trả tiền thì nói **付钱** (fùqián) hoặc **买单** (mǎidān). Cô nhắc đừng dùng 付款 cho tình huống này.",
+    "**口头商定的价格 (kǒutóu shāngdìng de jiàgé)** = giá đã **chốt bằng miệng** (口头 kǒutóu: bằng lời nói; 商定 shāngdìng: bàn bạc và chốt). Trong bài đóng vai: giá miệng 8 USD chưa thuế, báo giá ghi 8,5 USD gồm thuế.",
+    "**不一致 (bù yízhì) = không thống nhất, không khớp.** Đề đóng vai (二): 订单上不一致的交货日期 (dìngdān shang bù yízhì de jiāohuò rìqī: ngày giao hàng không khớp trên đơn).",
+    "**Phát âm 助理 zhùlǐ (trợ lý).** Cô nhắc nhiều bạn không đọc được từ này, nhớ đọc đúng.",
+    "**Khách nói quá nhanh hoặc quá dài (thẻ B).** Đừng cố ghi hết. Nhờ khách **nói chậm một chút**, rồi **xác nhận lại từng hạng mục một lượt** (逐项确认 zhúxiàng quèrèn). Cô dặn nhớ kỹ vì bài tập tổng hợp có tình huống này.",
+    "**Khách đòi thêm hàng, hỏi giữ nguyên giá (thẻ C).** Làm theo thứ tự: **xác nhận số lượng mới** → nói rõ **cần về công ty xác nhận lại đơn giá**. Chú ý **回公司 (huí gōngsī)**: **huí** (回 về), không phải huì (会).",
+    "**Dùng 先 khi cần làm việc gì trước.** \"Trước tiên tôi phải … đã\" thì dùng **先 (xiān)**: 先跟公司确认，再回复您 (xiān gēn gōngsī quèrèn, zài huífù nín: tôi xác nhận với công ty trước, rồi trả lời anh/chị). Cô cũng nhắc muốn nói \"kiểm tra\" thì dùng **核对** (héduì), vì nói **héshì** dễ bị nghe thành **合适** (héshì: phù hợp). *(đoạn này phiên âm không rõ, cần xem lại)*",
+    "**承诺 (chéngnuò) = hứa hẹn.** Khi khách dọa hủy đơn, bước quan trọng nhất là **hứa sửa ngay lập tức** (承诺马上更正 chéngnuò mǎshàng gēngzhèng). Cô gợi ý mở câu bằng **我保证……** (wǒ bǎozhèng…: tôi đảm bảo…).",
+    "**Thẻ biến số (二) A: khách chê giao muộn.** Cô chỉ 3 bước: **表示理解** (bày tỏ thấu hiểu) → nói **giao sớm nhất có thể làm được** (可以做到的最早交期 kěyǐ zuòdào de zuìzǎo jiāoqī) → nêu **补救办法** (bǔjiù bànfǎ: biện pháp khắc phục, cứu vãn; chưa phải là đền bù).\n- Cách bày tỏ thấu hiểu: nhắc đến điều khách đang lo, ví dụ lô hàng đang cần gấp, hoặc **旺季** (wàngjì: mùa cao điểm). Cô viết 旺季 lên slide.\n- **尽量** (jǐnliàng): cố gắng hết sức, cô viết lên slide để dùng khi thuyết phục khách. Còn \"gửi càng sớm càng tốt\" là **尽快** (jǐnkuài), từ có sẵn trong câu 麻烦您尽快处理.",
+    "**Thẻ biến số (二) B: lỗi lần thứ hai.** Dùng **真诚** (zhēnchéng: chân thành). Xin lỗi chân thành nghĩa là **nói rõ sẽ cải tiến thế nào** (说明改进办法 shuōmíng gǎijìn bànfǎ) và **sửa ngay** (马上更正 mǎshàng gēngzhèng).",
+    "**Thẻ biến số (二) C: khách đòi ưu đãi.** **优惠** (yōuhuì) là ưu đãi. Bước đúng: bày tỏ thấu hiểu → nói cần **xin ý kiến quản lý** (向经理申请 xiàng jīnglǐ shēnqǐng) → **hẹn thời gian trả lời** (约定答复时间 yuēdìng dáfù shíjiān). Cô nói đoạn cuối là hẹn thời gian trả lời, đừng hứa ngay có ưu đãi.",
+    "**Nói tự nhiên, ít thừa từ.** Cô nhận xét các nhóm: ngữ pháp, phát âm không có vấn đề lớn, nhưng nội dung đôi chỗ chưa khớp tình huống và còn **thừa từ** vì vừa nói vừa nghĩ. Lời khuyên: **sắp xếp câu trước khi nói**.",
+    "**Phải chỉ rõ chỗ sai trong cuộc gọi.** Ở đề (二), cô nhắc nhiều nhóm chỉ lặp \"10/10\" mà chưa nói rõ **10/20 sai ở đâu**. Cần nói: đơn ghi 10月10日 nhưng thực tế là 10月20日, rồi mới hỏi đối chiếu, nhận lỗi, hứa sửa."
+  ],
+  "comparisons": [
+    {
+      "title": "So sánh 信息有误, 把……搞错了 và 不符",
+      "head": [
+        "",
+        "信息有误",
+        "把……搞错了",
+        "A与B不符"
+      ],
+      "rows": [
+        [
+          "Pinyin",
+          "xìnxī yǒuwù",
+          "bǎ… gǎocuò le",
+          "A yǔ B bùfú"
+        ],
+        [
+          "Ai nói",
+          "người nhận báo giá, hỏi và chỉ ra chỗ sai",
+          "người làm sai, nhận lỗi",
+          "người đối chiếu, chỉ ra hai bản không khớp"
+        ],
+        [
+          "Nghĩa",
+          "thông tin có sai sót",
+          "đã làm nhầm cái gì",
+          "A không khớp với B"
+        ],
+        [
+          "Sắc thái",
+          "trang trọng, nhẹ nhàng hơn 错了",
+          "thẳng, kèm nhận lỗi",
+          "khách quan, nêu sự chênh lệch"
+        ],
+        [
+          "Câu mẫu",
+          "报价单上的单价写着8.5美元，信息是不是有误？",
+          "是我们的助理把单价搞错了。",
+          "报价单的数量与订单不符。"
+        ]
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "title": "Bài khóa (一): 阿明 Āmíng (A) – 小李 Xiǎo Lǐ (B)",
+      "lines": [
+        {
+          "who": "A",
+          "hanzi": "小李，你好！我收到了贵公司发来的报价单，想跟您核对一下具体信息。",
+          "pinyin": "Xiǎo Lǐ, nǐ hǎo! Wǒ shōudào le guì gōngsī fā lái de bàojiàdān, xiǎng gēn nín héduì yíxià jùtǐ xìnxī.",
+          "hl": [
+            "核对一下"
+          ]
+        },
+        {
+          "who": "B",
+          "hanzi": "好的阿明，你请说。我查一下记录。",
+          "pinyin": "Hǎo de Āmíng, nǐ qǐng shuō. Wǒ chá yíxià jìlù.",
+          "hl": []
+        },
+        {
+          "who": "A",
+          "hanzi": "产品编号是B508，型号是XS210，规格为标准款，订购数量是1000件，单价是50美元，总价是50000美元，交期是10月15日，对吗？",
+          "pinyin": "Chǎnpǐn biānhào shì B wǔ líng bā, xínghào shì XS èr yāo líng, guīgé wéi biāozhǔn kuǎn, dìnggòu shùliàng shì yìqiān jiàn, dānjià shì wǔshí měiyuán, zǒngjià shì wǔwàn měiyuán, jiāoqī shì shí yuè shíwǔ rì, duì ma?",
+          "hl": [
+            "是",
+            "是",
+            "是",
+            "是",
+            "是",
+            "是",
+            "对吗"
+          ]
+        },
+        {
+          "who": "B",
+          "hanzi": "是的，编号、型号、规格、数量、单价、总价和交期都准确。",
+          "pinyin": "Shì de, biānhào, xínghào, guīgé, shùliàng, dānjià, zǒngjià hé jiāoqī dōu zhǔnquè.",
+          "hl": []
+        },
+        {
+          "who": "A",
+          "hanzi": "我再确认一下，型号确实是XS210，不是其他型号吧？",
+          "pinyin": "Wǒ zài quèrèn yíxià, xínghào quèshí shì XS èr yāo líng, bú shì qítā xínghào ba?",
+          "hl": [
+            "我再确认一下"
+          ]
+        },
+        {
+          "who": "B",
+          "hanzi": "没错，就是XS210，您放心。",
+          "pinyin": "Méi cuò, jiù shì XS èr yāo líng, nín fàngxīn.",
+          "hl": []
+        },
+        {
+          "who": "A",
+          "hanzi": "好的，谢谢！",
+          "pinyin": "Hǎo de, xièxie!",
+          "hl": []
+        },
+        {
+          "who": "B",
+          "hanzi": "不客气！",
+          "pinyin": "Bú kèqi!",
+          "hl": []
+        }
+      ]
+    },
+    {
+      "title": "Bài khóa (二): 李经理 Lǐ jīnglǐ (A, bên mua) – 林经理 Lín jīnglǐ (B, bên bán)",
+      "lines": [
+        {
+          "who": "A",
+          "hanzi": "林经理，您好！我收到贵公司发来的报价单了，刚才看了。我发现报价单上的单价写着8.5美元含税。这跟我之前了解的不太一样，信息是不是有误？",
+          "pinyin": "Lín jīnglǐ, nín hǎo! Wǒ shōudào guì gōngsī fā lái de bàojiàdān le, gāngcái kàn le. Wǒ fāxiàn bàojiàdān shang de dānjià xiězhe bā diǎn wǔ měiyuán hánshuì. Zhè gēn wǒ zhīqián liǎojiě de bú tài yíyàng, xìnxī shì bu shì yǒuwù?",
+          "hl": [
+            "信息是不是有误"
+          ]
+        },
+        {
+          "who": "B",
+          "hanzi": "哎呀，不好意思！是我这边的助理把单价搞错了。我马上核对一下记录，正确单价应该是8美元未税。",
+          "pinyin": "Āiyā, bù hǎoyìsi! Shì wǒ zhèbiān de zhùlǐ bǎ dānjià gǎocuò le. Wǒ mǎshàng héduì yíxià jìlù, zhèngquè dānjià yīnggāi shì bā měiyuán wèishuì.",
+          "hl": [
+            "把单价搞错了"
+          ]
+        },
+        {
+          "who": "A",
+          "hanzi": "好的，那我再确认一下：单价8美元未税，数量1000件，总价8000美元，对吧？",
+          "pinyin": "Hǎo de, nà wǒ zài quèrèn yíxià: dānjià bā měiyuán wèishuì, shùliàng yìqiān jiàn, zǒngjià bāqiān měiyuán, duì ba?",
+          "hl": [
+            "我再确认一下",
+            "对吧"
+          ]
+        },
+        {
+          "who": "B",
+          "hanzi": "完全正确！抱歉给您造成困扰。我马上修改报价单，改好后重发一份给您。",
+          "pinyin": "Wánquán zhèngquè! Bàoqiàn gěi nín zàochéng kùnrǎo. Wǒ mǎshàng xiūgǎi bàojiàdān, gǎihǎo hòu chóngfā yí fèn gěi nín.",
+          "hl": [
+            "重发一份"
+          ]
+        },
+        {
+          "who": "A",
+          "hanzi": "好的，麻烦您尽快处理。另外提醒一下，以后发报价单前最好再核对一遍，避免再把价格搞错。",
+          "pinyin": "Hǎo de, máfan nín jǐnkuài chǔlǐ. Lìngwài tíxǐng yíxià, yǐhòu fā bàojiàdān qián zuìhǎo zài héduì yí biàn, bìmiǎn zài bǎ jiàgé gǎocuò.",
+          "hl": [
+            "核对一遍",
+            "避免",
+            "把价格搞错"
+          ]
+        },
+        {
+          "who": "B",
+          "hanzi": "明白！这次是我们的失误，以后一定认真核对每一项数据，不会再搞错了。",
+          "pinyin": "Míngbai! Zhè cì shì wǒmen de shīwù, yǐhòu yídìng rènzhēn héduì měi yí xiàng shùjù, bú huì zài gǎocuò le.",
+          "hl": [
+            "项"
+          ]
+        },
+        {
+          "who": "A",
+          "hanzi": "行，那我等您重发的报价单。收到后我再确认一遍，没问题就安排付款。",
+          "pinyin": "Xíng, nà wǒ děng nín chóngfā de bàojiàdān. Shōudào hòu wǒ zài quèrèn yí biàn, méi wèntí jiù ānpái fùkuǎn.",
+          "hl": [
+            "确认一遍"
+          ]
+        },
+        {
+          "who": "B",
+          "hanzi": "好的，今天之内一定给您。",
+          "pinyin": "Hǎo de, jīntiān zhīnèi yídìng gěi nín.",
+          "hl": []
+        }
+      ]
+    }
+  ]
+}

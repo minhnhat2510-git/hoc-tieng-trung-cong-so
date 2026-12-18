@@ -1,0 +1,649 @@
+{
+  "id": "b3-1",
+  "lesson": 3,
+  "session": 1,
+  "date": "2026-11-23",
+  "title": "我对你们的新产品很感兴趣",
+  "titlePinyin": "Wǒ duì nǐmen de xīn chǎnpǐn hěn gǎn xìngqù",
+  "titleVi": "Tôi rất quan tâm đến sản phẩm mới của các bạn",
+  "topic": "công dụng, đặc điểm và cách giới thiệu sản phẩm",
+  "vocab": [
+    {
+      "hanzi": "型号",
+      "pinyin": "xínghào",
+      "vi": "mã/model sản phẩm",
+      "colloc": [
+        {
+          "hanzi": "产品型号",
+          "pinyin": "chǎnpǐn xínghào",
+          "star": false
+        },
+        {
+          "hanzi": "最新型号",
+          "pinyin": "zuìxīn xínghào",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "功能",
+      "pinyin": "gōngnéng",
+      "vi": "tính năng, công dụng",
+      "colloc": [
+        {
+          "hanzi": "主要功能",
+          "pinyin": "zhǔyào gōngnéng",
+          "star": false
+        },
+        {
+          "hanzi": "功能齐全",
+          "pinyin": "gōngnéng qíquán",
+          "star": false
+        },
+        {
+          "hanzi": "功能完备",
+          "pinyin": "gōngnéng wánbèi",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "特点",
+      "pinyin": "tèdiǎn",
+      "vi": "đặc điểm",
+      "colloc": [
+        {
+          "hanzi": "突出特点",
+          "pinyin": "tūchū tèdiǎn",
+          "star": false
+        },
+        {
+          "hanzi": "产品特点",
+          "pinyin": "chǎnpǐn tèdiǎn",
+          "star": false
+        },
+        {
+          "hanzi": "显著特点",
+          "pinyin": "xiǎnzhù tèdiǎn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "质量",
+      "pinyin": "zhìliàng",
+      "vi": "chất lượng",
+      "colloc": [
+        {
+          "hanzi": "保证质量",
+          "pinyin": "bǎozhèng zhìliàng",
+          "star": false
+        },
+        {
+          "hanzi": "质量稳定",
+          "pinyin": "zhìliàng wěndìng",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "适用",
+      "pinyin": "shìyòng",
+      "vi": "thích hợp, áp dụng",
+      "colloc": [
+        {
+          "hanzi": "适用于A",
+          "pinyin": "shìyòng yú A",
+          "star": false
+        },
+        {
+          "hanzi": "适用范围",
+          "pinyin": "shìyòng fànwéi",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "方便",
+      "pinyin": "fāngbiàn",
+      "vi": "tiện lợi, thuận tiện",
+      "colloc": [
+        {
+          "hanzi": "操作+(很/非常…)方便",
+          "pinyin": "cāozuò + (hěn/fēicháng…) fāngbiàn",
+          "star": false
+        },
+        {
+          "hanzi": "使用方便",
+          "pinyin": "shǐyòng fāngbiàn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "稳定",
+      "pinyin": "wěndìng",
+      "vi": "ổn định",
+      "colloc": [
+        {
+          "hanzi": "性能+(很/非常/不…)稳定",
+          "pinyin": "xìngnéng + (hěn/fēicháng/bù…) wěndìng",
+          "star": false
+        },
+        {
+          "hanzi": "质量稳定",
+          "pinyin": "zhìliàng wěndìng",
+          "star": false
+        }
+      ]
+    }
+  ],
+  "extra": [
+    {
+      "hanzi": "噪音 / 噪音环境",
+      "pinyin": "zàoyīn / zàoyīn huánjìng",
+      "vi": "tiếng ồn / môi trường nhiều tiếng ồn",
+      "colloc": []
+    },
+    {
+      "hanzi": "降噪 / 降噪功能很稳定",
+      "pinyin": "jiàngzào / jiàngzào gōngnéng hěn wěndìng",
+      "vi": "giảm tiếng ồn / chức năng giảm ồn rất ổn định",
+      "colloc": []
+    },
+    {
+      "hanzi": "经常出差的人士",
+      "pinyin": "jīngcháng chūchāi de rénshì",
+      "vi": "người hay đi công tác",
+      "colloc": []
+    },
+    {
+      "hanzi": "商务人士",
+      "pinyin": "shāngwù rénshì",
+      "vi": "giới kinh doanh",
+      "colloc": []
+    },
+    {
+      "hanzi": "设计小巧、便携，适合出差",
+      "pinyin": "shèjì xiǎoqiǎo, biànxié, shìhé chūchāi",
+      "vi": "thiết kế nhỏ gọn, dễ mang, hợp đi công tác",
+      "colloc": []
+    },
+    {
+      "hanzi": "低温烘干",
+      "pinyin": "dīwēn hōnggān",
+      "vi": "sấy khô ở nhiệt độ thấp",
+      "colloc": []
+    },
+    {
+      "hanzi": "高温 / 耐高温",
+      "pinyin": "gāowēn / nài gāowēn",
+      "vi": "nhiệt độ cao / chịu được nhiệt độ cao",
+      "colloc": []
+    },
+    {
+      "hanzi": "烘干设备",
+      "pinyin": "hōnggān shèbèi",
+      "vi": "thiết bị sấy khô",
+      "colloc": []
+    },
+    {
+      "hanzi": "食品加工厂",
+      "pinyin": "shípǐn jiāgōngchǎng",
+      "vi": "xưởng chế biến thực phẩm",
+      "colloc": []
+    },
+    {
+      "hanzi": "中小型工厂",
+      "pinyin": "zhōngxiǎoxíng gōngchǎng",
+      "vi": "nhà máy quy mô vừa và nhỏ",
+      "colloc": []
+    },
+    {
+      "hanzi": "自动化包装机",
+      "pinyin": "zìdònghuà bāozhuāngjī",
+      "vi": "máy đóng gói tự động",
+      "colloc": []
+    },
+    {
+      "hanzi": "售后服务政策",
+      "pinyin": "shòuhòu fúwù zhèngcè",
+      "vi": "chính sách hậu mãi",
+      "colloc": []
+    },
+    {
+      "hanzi": "经销商",
+      "pinyin": "jīngxiāoshāng",
+      "vi": "nhà phân phối",
+      "colloc": []
+    },
+    {
+      "hanzi": "户外",
+      "pinyin": "hùwài",
+      "vi": "ngoài trời",
+      "colloc": []
+    },
+    {
+      "hanzi": "笔记本电脑重量极轻",
+      "pinyin": "bǐjìběn diànnǎo zhòngliàng jí qīng",
+      "vi": "laptop cực nhẹ",
+      "colloc": []
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-1xpab0c",
+      "hanzi": "这款耳机的具体产品型号是C-20，专为商务人士设计。",
+      "pinyin": "Zhè kuǎn ěrjī de jùtǐ chǎnpǐn xínghào shì C-20, zhuān wèi shāngwù rénshì shèjì.",
+      "vi": "",
+      "hl": [],
+      "word": "型号",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-183cofb",
+      "hanzi": "这是我们公司今年刚推出的最新型号，性能大大提升。",
+      "pinyin": "Zhè shì wǒmen gōngsī jīnnián gāng tuīchū de zuìxīn xínghào, xìngnéng dàdà tíshēng.",
+      "vi": "",
+      "hl": [],
+      "word": "型号",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-zbsfla",
+      "hanzi": "订货时请务必核对好产品型号，避免出现发错货的情况。",
+      "pinyin": "Dìnghuò shí qǐng wùbì héduì hǎo chǎnpǐn xínghào, bìmiǎn chūxiàn fā cuò huò de qíngkuàng.",
+      "vi": "",
+      "hl": [],
+      "word": "型号",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-v5iue7",
+      "hanzi": "新一代系统的功能齐全，极大地简化了操作流程。",
+      "pinyin": "Xīn yí dài xìtǒng de gōngnéng qíquán, jídà de jiǎnhuà le cāozuò liúchéng.",
+      "vi": "",
+      "hl": [],
+      "word": "功能",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1p66j9l",
+      "hanzi": "我们怀着好奇的心情走进了这间功能完备的多媒体教室。",
+      "pinyin": "Wǒmen huáizhe hàoqí de xīnqíng zǒujìn le zhè jiān gōngnéng wánbèi de duōméitǐ jiàoshì.",
+      "vi": "",
+      "hl": [],
+      "word": "功能",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1ugpeyo",
+      "hanzi": "工程师正在对新产品的各项功能进行全面严格的测试。",
+      "pinyin": "Gōngchéngshī zhèngzài duì xīn chǎnpǐn de gè xiàng gōngnéng jìnxíng quánmiàn yángé de cèshì.",
+      "vi": "",
+      "hl": [],
+      "word": "功能",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-pg9r99",
+      "hanzi": "省电20%是这款净化器最突出的特点。",
+      "pinyin": "Shěng diàn èrshí bǎifēnzhī shì zhè kuǎn jìnghuàqì zuì tūchū de tèdiǎn.",
+      "vi": "",
+      "hl": [],
+      "word": "特点",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-h8ylqp",
+      "hanzi": "熟练掌握产品特点有助于向客户做针对性的推介。",
+      "pinyin": "Shúliàn zhǎngwò chǎnpǐn tèdiǎn yǒuzhùyú xiàng kèhù zuò zhēnduìxìng de tuījiè.",
+      "vi": "",
+      "hl": [],
+      "word": "特点",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-k06ubp",
+      "hanzi": "轻巧便携与结实耐用是我们包装设计的显著特点。",
+      "pinyin": "Qīngqiǎo biànxié yǔ jiēshi nàiyòng shì wǒmen bāozhuāng shèjì de xiǎnzhù tèdiǎn.",
+      "vi": "",
+      "hl": [],
+      "word": "特点",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-yrzs0g",
+      "hanzi": "我们购买商品时，应该优先考虑质量而不是仅仅关注价格。",
+      "pinyin": "Wǒmen gòumǎi shāngpǐn shí, yīnggāi yōuxiān kǎolǜ zhìliàng ér bú shì jǐnjǐn guānzhù jiàgé.",
+      "vi": "",
+      "hl": [],
+      "word": "质量",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1frw92g",
+      "hanzi": "产品质量是企业的生命线，关乎企业的生存与发展。",
+      "pinyin": "Chǎnpǐn zhìliàng shì qǐyè de shēngmìngxiàn, guānhū qǐyè de shēngcún yǔ fāzhǎn.",
+      "vi": "",
+      "hl": [],
+      "word": "质量",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-14w6svi",
+      "hanzi": "工厂严格把关原材料采购，全力保证质量符合出口标准。",
+      "pinyin": "Gōngchǎng yángé bǎguān yuáncáiliào cǎigòu, quánlì bǎozhèng zhìliàng fúhé chūkǒu biāozhǔn.",
+      "vi": "",
+      "hl": [],
+      "word": "质量",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-e4zb7a",
+      "hanzi": "本款烘干设备操作简便，非常适用于中小型食品加工厂。",
+      "pinyin": "Běn kuǎn hōnggān shèbèi cāozuò jiǎnbiàn, fēicháng shìyòng yú zhōngxiǎoxíng shípǐn jiāgōngchǎng.",
+      "vi": "",
+      "hl": [],
+      "word": "适用",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1cgzhvu",
+      "hanzi": "这款管理软件的适用范围非常广泛，涵盖零售与制造。",
+      "pinyin": "Zhè kuǎn guǎnlǐ ruǎnjiàn de shìyòng fànwéi fēicháng guǎngfàn, hángài língshòu yǔ zhìzào.",
+      "vi": "",
+      "hl": [],
+      "word": "适用",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-29pr91",
+      "hanzi": "这种材质耐高温，完全适用于户外严苛环境。",
+      "pinyin": "Zhè zhǒng cáizhì nài gāowēn, wánquán shìyòng yú hùwài yánkē huánjìng.",
+      "vi": "",
+      "hl": [],
+      "word": "适用",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-9ilap5",
+      "hanzi": "这款机器采用自动化面板，操作非常方便。",
+      "pinyin": "Zhè kuǎn jīqì cǎiyòng zìdònghuà miànbǎn, cāozuò fēicháng fāngbiàn.",
+      "vi": "",
+      "hl": [],
+      "word": "方便",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-hztlvw",
+      "hanzi": "我很喜欢这个应用程序，使用起来很方便。",
+      "pinyin": "Wǒ hěn xǐhuan zhège yìngyòng chéngxù, shǐyòng qǐlái hěn fāngbiàn.",
+      "vi": "",
+      "hl": [],
+      "word": "方便",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-o69bv8",
+      "hanzi": "这款便携式设计的检测仪太方便了，我得买两台。",
+      "pinyin": "Zhè kuǎn biànxiéshì shèjì de jiǎncèyí tài fāngbiàn le, wǒ děi mǎi liǎng tái.",
+      "vi": "",
+      "hl": [],
+      "word": "方便",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1peufxe",
+      "hanzi": "我们希望与贵公司建立长期稳定的合作关系。",
+      "pinyin": "Wǒmen xīwàng yǔ guì gōngsī jiànlì chángqī wěndìng de hézuò guānxì.",
+      "vi": "",
+      "hl": [],
+      "word": "稳定",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-17dwvvi",
+      "hanzi": "经过了好几次测试，该设备的性能特别稳定。",
+      "pinyin": "Jīngguò le hǎo jǐ cì cèshì, gāi shèbèi de xìngnéng tèbié wěndìng.",
+      "vi": "",
+      "hl": [],
+      "word": "稳定",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1wgo0gy",
+      "hanzi": "稳定的电压控制确保了设备在高温下的安全运行。",
+      "pinyin": "Wěndìng de diànyā kòngzhì quèbǎo le shèbèi zài gāowēn xià de ānquán yùnxíng.",
+      "vi": "",
+      "hl": [],
+      "word": "稳定",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1ue5d7f",
+      "hanzi": "这款C-20耳机主要用于商务办公、线上视频会议。",
+      "pinyin": "Zhè kuǎn C-20 ěrjī zhǔyào yòngyú shāngwù bàngōng, xiànshàng shìpín huìyì.",
+      "vi": "",
+      "hl": [],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-rei10g",
+      "hanzi": "这笔资金主要用于扩大公司的生产规模。",
+      "pinyin": "Zhè bǐ zījīn zhǔyào yòngyú kuòdà gōngsī de shēngchǎn guīmó.",
+      "vi": "",
+      "hl": [],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-xkgsmy",
+      "hanzi": "Aqua-Pure设备主要用于大型酒店、餐馆的饮水过滤。",
+      "pinyin": "Aqua-Pure shèbèi zhǔyào yòngyú dàxíng jiǔdiàn, cānguǎn de yǐnshuǐ guòlǜ.",
+      "vi": "",
+      "hl": [],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-1adqjen",
+      "hanzi": "本款自动化包装机操作简单，非常适用于中小型工厂。",
+      "pinyin": "Běn kuǎn zìdònghuà bāozhuāngjī cāozuò jiǎndān, fēicháng shìyòng yú zhōngxiǎoxíng gōngchǎng.",
+      "vi": "",
+      "hl": [],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-15hgdqj",
+      "hanzi": "这款笔记本电脑重量极轻，很适合经常出差的商务人士。",
+      "pinyin": "Zhè kuǎn bǐjìběn diànnǎo zhòngliàng jí qīng, hěn shìhé jīngcháng chūchāi de shāngwù rénshì.",
+      "vi": "",
+      "hl": [],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-kiugic",
+      "hanzi": "新的售后服务政策将适用于所有经销商。",
+      "pinyin": "Xīn de shòuhòu fúwù zhèngcè jiāng shìyòng yú suǒyǒu jīngxiāoshāng.",
+      "vi": "",
+      "hl": [],
+      "word": null,
+      "group": "Cấu trúc"
+    }
+  ],
+  "structures": [
+    {
+      "id": "g-1vtoxp0",
+      "pattern": "主要用于",
+      "pinyin": "zhǔyào yòngyú + môi trường / mục đích sử dụng",
+      "meaning": "chủ yếu dùng cho…",
+      "notes": [
+        "Cô nói thêm: dùng được cho đối tượng, phạm vi hoặc mục đích cụ thể (vd: máy lọc nước dùng để lọc nước uống trực tiếp, máy sấy dùng để sấy trái cây)."
+      ],
+      "examples": [
+        "s-1ue5d7f",
+        "s-rei10g",
+        "s-xkgsmy"
+      ],
+      "tables": []
+    },
+    {
+      "id": "g-1cd563y",
+      "pattern": "(很/非常……)适合 / 适用于",
+      "pinyin": "(hěn/fēicháng…) shìhé / shìyòng yú + đối tượng nào đó",
+      "meaning": "rất phù hợp với…",
+      "notes": [],
+      "examples": [
+        "s-1adqjen",
+        "s-15hgdqj",
+        "s-kiugic"
+      ],
+      "tables": []
+    }
+  ],
+  "patterns": [
+    {
+      "pattern": "对……感兴趣",
+      "pinyin": "duì…gǎn xìngqù",
+      "vi": "hứng thú, quan tâm đến… (đặt nội dung giữa 对 và 感兴趣)"
+    },
+    {
+      "pattern": "我对你们的新产品很感兴趣。",
+      "pinyin": "Wǒ duì nǐmen de xīn chǎnpǐn hěn gǎn xìngqù.",
+      "vi": "Tôi rất quan tâm đến sản phẩm mới của các bạn."
+    },
+    {
+      "pattern": "为……设计 / 专为……设计",
+      "pinyin": "wèi…shèjì / zhuān wèi…shèjì",
+      "vi": "thiết kế riêng cho…"
+    },
+    {
+      "pattern": "在……下 (在高温下)",
+      "pinyin": "zài…xià (zài gāowēn xià)",
+      "vi": "dưới điều kiện… (dưới nhiệt độ cao)"
+    },
+    {
+      "pattern": "怀着……的心情",
+      "pinyin": "huáizhe…de xīnqíng",
+      "vi": "mang tâm trạng…"
+    },
+    {
+      "pattern": "关乎……",
+      "pinyin": "guānhū…",
+      "vi": "liên quan đến…"
+    }
+  ],
+  "notes": [
+    "**功能 gōngnéng ≠ 性能 xìngnéng**\n- **性能** = hiệu năng, chất lượng vận hành, thông số: chạy mượt, hiệu suất cao, bền, ổn định. Hay đi với 稳定 (wěndìng) và 提升 (tíshēng).\n- **功能** = sản phẩm *làm được việc gì*: quay phim, chụp ảnh, lọc bụi mịn, sấy khô, hút chân không…\n- Ví dụ cô hỏi: ứng dụng \"giao diện đơn giản nhưng đầy đủ tính năng\" → dùng **功能**. Máy lọc không khí lọc được vi khuẩn, bụi mịn → **功能**.",
+    "**务必 wùbì vs 一定 yídìng / 必须 bìxū:** 务必 (nhất định phải) mang sắc thái nhấn mạnh, dùng trong thương mại, báo cáo; 一定/必须 dùng trong khẩu ngữ hằng ngày. Đi với 核对 (héduì, đối chiếu).",
+    "**严苛 yánkē vs 严格 yángé:** 严格 dùng khi nói; 严苛 dùng trong văn viết hoặc trường hợp trang trọng (户外严苛环境 hùwài yánkē huánjìng = môi trường ngoài trời khắc nghiệt).",
+    "**轻巧 qīngqiǎo vs 小巧 xiǎoqiǎo vs 便携 biànxié:** 轻巧 = nhẹ nhàng, tinh xảo; 小巧 = nhỏ nhắn, đáng yêu; muốn nhấn mạnh **gọn, dễ mang theo** thì dùng **便携**. Cô còn nhắc 结实耐用 (jiēshi nàiyòng) = chắc chắn, bền bỉ.",
+    "**Lượng từ:** **台** (tái) cho máy móc, **笔** (bǐ) cho khoản tiền/vốn (这笔资金), **款** (kuǎn) cho mẫu/kiểu sản phẩm (这款耳机).",
+    "**型号 là mã sản phẩm** (vd: C-20, Green500). Muốn nói \"mẫu mới nhất\" → 最新型号 (zuìxīn xínghào). Ví dụ đời thực: sạc dự phòng **充电宝** (chōngdiànbǎo) khi sang Trung Quốc phải tra mã sản phẩm xem có được mang lên máy bay không, nên chụp màn hình lại.",
+    "**Cách gọi thiết bị lọc:** 净化器 (jìnghuàqì) = máy lọc nói chung; **空气净化器** (kōngqì jìnghuàqì) = máy lọc không khí; **净水器** (jìngshuǐqì) = máy lọc nước.",
+    "**Văn nói và văn viết:** cô nhắc nhiều lần cụm nào dùng trong *văn viết, báo cáo, thương mại* và cụm nào dùng *khẩu ngữ*."
+  ],
+  "comparisons": [
+    {
+      "title": "So sánh 用于 (yòngyú) và 适用于 (shìyòng yú)",
+      "head": [
+        "",
+        "用于 yòngyú",
+        "适用于 shìyòng yú"
+      ],
+      "rows": [
+        [
+          "Nghĩa",
+          "dùng vào, dùng cho (việc gì)",
+          "thích hợp dùng cho, áp dụng cho"
+        ],
+        [
+          "Sắc thái",
+          "nêu sự thật, trung tính: công dụng, mục đích",
+          "có ý đánh giá \"phù hợp\": đối tượng, phạm vi"
+        ],
+        [
+          "Theo sau là",
+          "mục đích, hoạt động, lĩnh vực",
+          "đối tượng, phạm vi, môi trường, điều kiện"
+        ],
+        [
+          "Hay đi với",
+          "主要用于, 广泛用于 (guǎngfàn), 专门用于 (zhuānmén)",
+          "非常/完全适用于, 广泛适用于; danh từ 适用范围"
+        ],
+        [
+          "Thêm 很/非常 trước được không?",
+          "✗ không (không nói 非常用于)",
+          "✓ được (非常适用于)"
+        ]
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "title": "Bài khóa",
+      "lines": [
+        {
+          "who": "",
+          "hanzi": "王经理，听说你们公司最近研发了一款新产品，能给我介绍一下吗？",
+          "pinyin": "Wáng jīnglǐ, tīngshuō nǐmen gōngsī zuìjìn yánfā le yì kuǎn xīn chǎnpǐn, néng gěi wǒ jièshào yíxià ma?",
+          "hl": []
+        },
+        {
+          "who": "",
+          "hanzi": "没问题，这款产品的型号是Green500，主要用于大型酒店和家庭，功能很齐全，可以自动调节温度和照明。",
+          "pinyin": "Méi wèntí, zhè kuǎn chǎnpǐn de xínghào shì Green500, zhǔyào yòngyú dàxíng jiǔdiàn hé jiātíng, gōngnéng hěn qíquán, kěyǐ zìdòng tiáojié wēndù hé zhàomíng.",
+          "hl": [
+            "主要用于",
+            "功能很齐全"
+          ]
+        },
+        {
+          "who": "",
+          "hanzi": "请问这款适合哪种客户呢？质量怎么样？",
+          "pinyin": "Qǐngwèn zhè kuǎn shìhé nǎ zhǒng kèhù ne? Zhìliàng zěnmeyàng?",
+          "hl": []
+        },
+        {
+          "who": "",
+          "hanzi": "这款非常适合对品质要求高、注重节能环保的大型酒店这样的客户。我们的产品质量很好，运行非常稳定，而且操作方便，通过手机就能远程控制。",
+          "pinyin": "Zhè kuǎn fēicháng shìhé duì pǐnzhì yāoqiú gāo, zhùzhòng jiénéng huánbǎo de dàxíng jiǔdiàn zhèyàng de kèhù. Wǒmen de chǎnpǐn zhìliàng hěn hǎo, yùnxíng fēicháng wěndìng, érqiě cāozuò fāngbiàn, tōngguò shǒujī jiù néng yuǎnchéng kòngzhì.",
+          "hl": [
+            "非常适合",
+            "运行非常稳定",
+            "操作方便"
+          ]
+        },
+        {
+          "who": "",
+          "hanzi": "听起来不错，我对这款很感兴趣。",
+          "pinyin": "Tīng qǐlái búcuò, wǒ duì zhè kuǎn hěn gǎn xìngqù.",
+          "hl": []
+        },
+        {
+          "who": "",
+          "hanzi": "您如果感兴趣，我可以给您发一份详细资料。",
+          "pinyin": "Nín rúguǒ gǎn xìngqù, wǒ kěyǐ gěi nín fā yí fèn xiángxì zīliào.",
+          "hl": []
+        },
+        {
+          "who": "史密斯",
+          "hanzi": "请您发我微信好吗？谢谢！",
+          "pinyin": "Qǐng nín fā wǒ Wēixìn hǎo ma? Xièxie!",
+          "hl": []
+        },
+        {
+          "who": "王经理",
+          "hanzi": "我马上发您。您客气了！",
+          "pinyin": "Wǒ mǎshàng fā nín. Nín kèqi le!",
+          "hl": []
+        }
+      ]
+    }
+  ]
+}

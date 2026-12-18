@@ -1,0 +1,1005 @@
+{
+  "id": "b5-1",
+  "lesson": 5,
+  "session": 1,
+  "date": "2026-12-07",
+  "title": "请他给我回电话",
+  "titlePinyin": "Qǐng tā gěi wǒ huí diànhuà",
+  "titleVi": "Nhờ chuyển lời gọi lại",
+  "topic": "gọi điện qua lễ tân, tìm đúng người phụ trách, nhờ chuyển máy và chuyển lời (通过前台转接与留言 tōngguò qiántái zhuǎnjiē yǔ liúyán)",
+  "vocab": [
+    {
+      "hanzi": "联系",
+      "pinyin": "liánxì",
+      "vi": "liên hệ",
+      "colloc": [
+        {
+          "hanzi": "联系对方",
+          "pinyin": "liánxì duìfāng",
+          "star": false
+        },
+        {
+          "hanzi": "保持联系",
+          "pinyin": "bǎochí liánxì",
+          "star": false
+        },
+        {
+          "hanzi": "联系上 / 联系不上",
+          "pinyin": "liánxì shang / liánxì bu shàng",
+          "star": false
+        },
+        {
+          "hanzi": "联系方式",
+          "pinyin": "liánxì fāngshì",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "负责人",
+      "pinyin": "fùzérén",
+      "vi": "người phụ trách",
+      "colloc": [
+        {
+          "hanzi": "联系负责人",
+          "pinyin": "liánxì fùzérén",
+          "star": false
+        },
+        {
+          "hanzi": "部门负责人",
+          "pinyin": "bùmén fùzérén",
+          "star": false
+        },
+        {
+          "hanzi": "项目负责人",
+          "pinyin": "xiàngmù fùzérén",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "对接",
+      "pinyin": "duìjiē",
+      "vi": "kết nối, phối hợp làm việc",
+      "colloc": [
+        {
+          "hanzi": "完成了初步对接",
+          "pinyin": "wánchéng le chūbù duìjiē",
+          "star": false
+        },
+        {
+          "hanzi": "对接人员",
+          "pinyin": "duìjiē rényuán",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "了解",
+      "pinyin": "liǎojiě",
+      "vi": "hiểu rõ, tìm hiểu",
+      "colloc": [
+        {
+          "hanzi": "了解情况",
+          "pinyin": "liǎojiě qíngkuàng",
+          "star": false
+        },
+        {
+          "hanzi": "了解需求",
+          "pinyin": "liǎojiě xūqiú",
+          "star": false
+        },
+        {
+          "hanzi": "充分了解",
+          "pinyin": "chōngfèn liǎojiě",
+          "star": false
+        },
+        {
+          "hanzi": "了解市场",
+          "pinyin": "liǎojiě shìchǎng",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "合作",
+      "pinyin": "hézuò",
+      "vi": "hợp tác",
+      "colloc": [
+        {
+          "hanzi": "洽谈合作",
+          "pinyin": "qiàtán hézuò",
+          "star": false
+        },
+        {
+          "hanzi": "合作机会",
+          "pinyin": "hézuò jīhuì",
+          "star": false
+        },
+        {
+          "hanzi": "合作协议",
+          "pinyin": "hézuò xiéyì",
+          "star": false
+        },
+        {
+          "hanzi": "合作伙伴",
+          "pinyin": "hézuò huǒbàn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "洽谈",
+      "pinyin": "qiàtán",
+      "vi": "trao đổi, đàm phán (trang trọng)",
+      "colloc": [
+        {
+          "hanzi": "洽谈业务",
+          "pinyin": "qiàtán yèwù",
+          "star": false
+        },
+        {
+          "hanzi": "洽谈合作项目",
+          "pinyin": "qiàtán hézuò xiàngmù",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "采购",
+      "pinyin": "cǎigòu",
+      "vi": "thu mua, mua hàng",
+      "colloc": [
+        {
+          "hanzi": "负责采购",
+          "pinyin": "fùzé cǎigòu",
+          "star": false
+        },
+        {
+          "hanzi": "采购部门",
+          "pinyin": "cǎigòu bùmén",
+          "star": false
+        },
+        {
+          "hanzi": "采购经理",
+          "pinyin": "cǎigòu jīnglǐ",
+          "star": false
+        },
+        {
+          "hanzi": "采购部",
+          "pinyin": "cǎigòubù",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "销售",
+      "pinyin": "xiāoshòu",
+      "vi": "kinh doanh, bán hàng",
+      "colloc": [
+        {
+          "hanzi": "销售经理",
+          "pinyin": "xiāoshòu jīnglǐ",
+          "star": false
+        },
+        {
+          "hanzi": "销售团队",
+          "pinyin": "xiāoshòu tuánduì",
+          "star": false
+        },
+        {
+          "hanzi": "销售部门",
+          "pinyin": "xiāoshòu bùmén",
+          "star": false
+        },
+        {
+          "hanzi": "销售价格",
+          "pinyin": "xiāoshòu jiàgé",
+          "star": false
+        }
+      ]
+    }
+  ],
+  "extra": [
+    {
+      "hanzi": "前台",
+      "pinyin": "qiántái",
+      "vi": "lễ tân",
+      "colloc": []
+    },
+    {
+      "hanzi": "预约",
+      "pinyin": "yùyuē",
+      "vi": "hẹn trước",
+      "colloc": []
+    },
+    {
+      "hanzi": "董事长",
+      "pinyin": "dǒngshìzhǎng",
+      "vi": "chủ tịch hội đồng quản trị",
+      "colloc": []
+    },
+    {
+      "hanzi": "赶紧",
+      "pinyin": "gǎnjǐn",
+      "vi": "mau lên, nhanh chóng",
+      "colloc": []
+    },
+    {
+      "hanzi": "随便",
+      "pinyin": "suíbiàn",
+      "vi": "tùy tiện, sao cũng được",
+      "colloc": []
+    },
+    {
+      "hanzi": "总机",
+      "pinyin": "zǒngjī",
+      "vi": "tổng đài",
+      "colloc": []
+    },
+    {
+      "hanzi": "分机号",
+      "pinyin": "fēnjīhào",
+      "vi": "số máy lẻ",
+      "colloc": []
+    },
+    {
+      "hanzi": "转告",
+      "pinyin": "zhuǎngào",
+      "vi": "chuyển lời",
+      "colloc": []
+    },
+    {
+      "hanzi": "占线",
+      "pinyin": "zhànxiàn",
+      "vi": "máy bận",
+      "colloc": []
+    },
+    {
+      "hanzi": "后续",
+      "pinyin": "hòuxù",
+      "vi": "(giai đoạn) tiếp theo",
+      "colloc": []
+    },
+    {
+      "hanzi": "跟进",
+      "pinyin": "gēnjìn",
+      "vi": "theo sát, theo dõi",
+      "colloc": []
+    },
+    {
+      "hanzi": "以便",
+      "pinyin": "yǐbiàn",
+      "vi": "để tiện cho",
+      "colloc": []
+    },
+    {
+      "hanzi": "随时",
+      "pinyin": "suíshí",
+      "vi": "bất cứ lúc nào",
+      "colloc": []
+    },
+    {
+      "hanzi": "初步",
+      "pinyin": "chūbù",
+      "vi": "bước đầu",
+      "colloc": []
+    },
+    {
+      "hanzi": "行程安排",
+      "pinyin": "xíngchéng ānpái",
+      "vi": "sắp xếp lịch trình",
+      "colloc": []
+    },
+    {
+      "hanzi": "当面拜访",
+      "pinyin": "dāngmiàn bàifǎng",
+      "vi": "đến thăm gặp trực tiếp",
+      "colloc": []
+    },
+    {
+      "hanzi": "充分",
+      "pinyin": "chōngfèn",
+      "vi": "đầy đủ, kỹ lưỡng",
+      "colloc": []
+    },
+    {
+      "hanzi": "条款",
+      "pinyin": "tiáokuǎn",
+      "vi": "điều khoản",
+      "colloc": []
+    },
+    {
+      "hanzi": "当地企业",
+      "pinyin": "dāngdì qǐyè",
+      "vi": "doanh nghiệp địa phương",
+      "colloc": []
+    },
+    {
+      "hanzi": "共赢",
+      "pinyin": "gòngyíng",
+      "vi": "cùng thắng, đôi bên cùng có lợi",
+      "colloc": []
+    },
+    {
+      "hanzi": "大米 / 水稻 / 粮食",
+      "pinyin": "dàmǐ / shuǐdào / liángshi",
+      "vi": "gạo / cây lúa / lương thực",
+      "colloc": []
+    },
+    {
+      "hanzi": "服装代工",
+      "pinyin": "fúzhuāng dàigōng",
+      "vi": "gia công may mặc",
+      "colloc": []
+    },
+    {
+      "hanzi": "样品对接",
+      "pinyin": "yàngpǐn duìjiē",
+      "vi": "làm việc về hàng mẫu",
+      "colloc": []
+    },
+    {
+      "hanzi": "账款对账",
+      "pinyin": "zhàngkuǎn duìzhàng",
+      "vi": "đối chiếu công nợ",
+      "colloc": []
+    },
+    {
+      "hanzi": "发票开具",
+      "pinyin": "fāpiào kāijù",
+      "vi": "xuất hóa đơn",
+      "colloc": []
+    },
+    {
+      "hanzi": "家用塑料",
+      "pinyin": "jiāyòng sùliào",
+      "vi": "đồ nhựa gia dụng",
+      "colloc": []
+    },
+    {
+      "hanzi": "连锁超市",
+      "pinyin": "liánsuǒ chāoshì",
+      "vi": "chuỗi siêu thị",
+      "colloc": []
+    },
+    {
+      "hanzi": "高端食品盒",
+      "pinyin": "gāoduān shípǐnhé",
+      "vi": "hộp đựng thực phẩm cao cấp",
+      "colloc": []
+    },
+    {
+      "hanzi": "纺织公司",
+      "pinyin": "fǎngzhī gōngsī",
+      "vi": "công ty dệt may",
+      "colloc": []
+    },
+    {
+      "hanzi": "集团",
+      "pinyin": "jítuán",
+      "vi": "tập đoàn",
+      "colloc": []
+    },
+    {
+      "hanzi": "来电目的",
+      "pinyin": "láidiàn mùdì",
+      "vi": "mục đích cuộc gọi",
+      "colloc": []
+    },
+    {
+      "hanzi": "免贵姓……",
+      "pinyin": "miǎn guì xìng…",
+      "vi": "(khiêm tốn) tôi họ …",
+      "colloc": []
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-ats14b",
+      "hanzi": "请问我怎么才能联系对方采购部的负责人？",
+      "pinyin": "Qǐngwèn wǒ zěnme cái néng liánxì duìfāng cǎigòubù de fùzérén?",
+      "vi": "",
+      "hl": [
+        "怎么才能联系"
+      ],
+      "word": "联系",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1cu65ts",
+      "hanzi": "方便留下您的联系方式吗？方便我们后续跟进该项目。",
+      "pinyin": "Fāngbiàn liúxià nín de liánxì fāngshì ma? Fāngbiàn wǒmen hòuxù gēnjìn gāi xiàngmù.",
+      "vi": "",
+      "hl": [
+        "联系方式",
+        "后续跟进"
+      ],
+      "word": "联系",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-ocxbj5",
+      "hanzi": "我们需要保持联系，以便随时沟通原材料的质量问题。",
+      "pinyin": "Wǒmen xūyào bǎochí liánxì, yǐbiàn suíshí gōutōng yuáncáiliào de zhìliàng wèntí.",
+      "vi": "",
+      "hl": [
+        "保持联系",
+        "以便"
+      ],
+      "word": "联系",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-gxfnrh",
+      "hanzi": "我已经联系上了对方项目的负责人，沟通了交期细节。",
+      "pinyin": "Wǒ yǐjīng liánxì shang le duìfāng xiàngmù de fùzérén, gōutōng le jiāoqī xìjié.",
+      "vi": "",
+      "hl": [
+        "联系上",
+        "负责人"
+      ],
+      "word": "负责人",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-kyn1xx",
+      "hanzi": "这份报价单需要部门负责人签字确认后才能发出。",
+      "pinyin": "Zhè fèn bàojiàdān xūyào bùmén fùzérén qiānzì quèrèn hòu cái néng fāchū.",
+      "vi": "",
+      "hl": [
+        "部门负责人"
+      ],
+      "word": "负责人",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-q3n8rn",
+      "hanzi": "生产负责人反馈，这批订单可以按约定的交期完成生产。",
+      "pinyin": "Shēngchǎn fùzérén fǎnkuì, zhè pī dìngdān kěyǐ àn yuēdìng de jiāoqī wánchéng shēngchǎn.",
+      "vi": "",
+      "hl": [
+        "负责人"
+      ],
+      "word": "负责人",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-ccw2dk",
+      "hanzi": "我们已经和客户的采购负责人完成了初步对接。",
+      "pinyin": "Wǒmen yǐjīng hé kèhù de cǎigòu fùzérén wánchéng le chūbù duìjiē.",
+      "vi": "",
+      "hl": [
+        "完成了初步对接"
+      ],
+      "word": "对接",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-2kz2k3",
+      "hanzi": "双方对接人员需要确认好下周当面拜访的行程安排。",
+      "pinyin": "Shuāngfāng duìjiē rényuán xūyào quèrèn hǎo xiàzhōu dāngmiàn bàifǎng de xíngchéng ānpái.",
+      "vi": "",
+      "hl": [
+        "对接人员"
+      ],
+      "word": "对接",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1vonepc",
+      "hanzi": "生产负责人已经和工厂完成了对接，明确了最终交期。",
+      "pinyin": "Shēngchǎn fùzérén yǐjīng hé gōngchǎng wánchéng le duìjiē, míngquè le zuìzhōng jiāoqī.",
+      "vi": "",
+      "hl": [
+        "完成了对接"
+      ],
+      "word": "对接",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1nkjec0",
+      "hanzi": "为了更好地服务客户，我们需要充分了解他们的要求。",
+      "pinyin": "Wèile gèng hǎo de fúwù kèhù, wǒmen xūyào chōngfèn liǎojiě tāmen de yāoqiú.",
+      "vi": "",
+      "hl": [
+        "充分了解"
+      ],
+      "word": "了解",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-yctje9",
+      "hanzi": "我需要先了解这批订单的具体型号和规格，才能做报价。",
+      "pinyin": "Wǒ xūyào xiān liǎojiě zhè pī dìngdān de jùtǐ xínghào hé guīgé, cái néng zuò bàojià.",
+      "vi": "",
+      "hl": [
+        "了解"
+      ],
+      "word": "了解",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-ebd01p",
+      "hanzi": "正式签合同前，双方都要充分了解所有合作条款的细节。",
+      "pinyin": "Zhèngshì qiān hétong qián, shuāngfāng dōu yào chōngfèn liǎojiě suǒyǒu hézuò tiáokuǎn de xìjié.",
+      "vi": "",
+      "hl": [
+        "充分了解"
+      ],
+      "word": "了解",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-19fhwf1",
+      "hanzi": "感谢您给我们提供这次宝贵的合作机会。",
+      "pinyin": "Gǎnxiè nín gěi wǒmen tígōng zhè cì bǎoguì de hézuò jīhuì.",
+      "vi": "",
+      "hl": [
+        "合作机会"
+      ],
+      "word": "合作",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-124xi02",
+      "hanzi": "希望我们未来的合作能够取得共赢。",
+      "pinyin": "Xīwàng wǒmen wèilái de hézuò nénggòu qǔdé gòngyíng.",
+      "vi": "",
+      "hl": [
+        "合作",
+        "共赢"
+      ],
+      "word": "合作",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-62cs19",
+      "hanzi": "双方已经签订了合作协议，下一步将正式进入生产阶段。",
+      "pinyin": "Shuāngfāng yǐjīng qiāndìng le hézuò xiéyì, xià yí bù jiāng zhèngshì jìnrù shēngchǎn jiēduàn.",
+      "vi": "",
+      "hl": [
+        "合作协议"
+      ],
+      "word": "合作",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1tf1a86",
+      "hanzi": "我想跟采购部张经理洽谈业务，介绍越南干果。",
+      "pinyin": "Wǒ xiǎng gēn cǎigòubù Zhāng jīnglǐ qiàtán yèwù, jièshào Yuènán gānguǒ.",
+      "vi": "",
+      "hl": [
+        "洽谈业务"
+      ],
+      "word": "洽谈",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-tbdsju",
+      "hanzi": "我们计划下个月去上海，与当地企业洽谈合作项目。",
+      "pinyin": "Wǒmen jìhuà xià ge yuè qù Shànghǎi, yǔ dāngdì qǐyè qiàtán hézuò xiàngmù.",
+      "vi": "",
+      "hl": [
+        "洽谈合作项目"
+      ],
+      "word": "洽谈",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1hguzm6",
+      "hanzi": "为了扩大海外市场，公司正在积极寻找新的合作伙伴并与他们洽谈。",
+      "pinyin": "Wèile kuòdà hǎiwài shìchǎng, gōngsī zhèngzài jījí xúnzhǎo xīn de hézuò huǒbàn bìng yǔ tāmen qiàtán.",
+      "vi": "",
+      "hl": [
+        "洽谈"
+      ],
+      "word": "洽谈",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1amuxr4",
+      "hanzi": "请问贵公司哪位同事负责采购大米？",
+      "pinyin": "Qǐngwèn guì gōngsī nǎ wèi tóngshì fùzé cǎigòu dàmǐ?",
+      "vi": "",
+      "hl": [
+        "负责采购"
+      ],
+      "word": "采购",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1t97jzf",
+      "hanzi": "采购部门正在和几家供应商洽谈价格。",
+      "pinyin": "Cǎigòu bùmén zhèngzài hé jǐ jiā gōngyìngshāng qiàtán jiàgé.",
+      "vi": "",
+      "hl": [
+        "采购部门"
+      ],
+      "word": "采购",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1egzyck",
+      "hanzi": "在选择供应商时，采购部门不仅要考虑价格，还要考虑产品质量、交货能力。",
+      "pinyin": "Zài xuǎnzé gōngyìngshāng shí, cǎigòu bùmén bùjǐn yào kǎolǜ jiàgé, hái yào kǎolǜ chǎnpǐn zhìliàng, jiāohuò nénglì.",
+      "vi": "",
+      "hl": [
+        "采购部门"
+      ],
+      "word": "采购",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1rd1h59",
+      "hanzi": "我是销售经理阿明，主要负责中国市场。",
+      "pinyin": "Wǒ shì xiāoshòu jīnglǐ Āmíng, zhǔyào fùzé Zhōngguó shìchǎng.",
+      "vi": "",
+      "hl": [
+        "销售经理"
+      ],
+      "word": "销售",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-bfcqai",
+      "hanzi": "销售团队会根据客户的需求推荐合适的产品。",
+      "pinyin": "Xiāoshòu tuánduì huì gēnjù kèhù de xūqiú tuījiàn héshì de chǎnpǐn.",
+      "vi": "",
+      "hl": [
+        "销售团队"
+      ],
+      "word": "销售",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-d3vdgm",
+      "hanzi": "由于原材料价格上涨，公司的销售价格也做了相应调整。",
+      "pinyin": "Yóuyú yuáncáiliào jiàgé shàngzhǎng, gōngsī de xiāoshòu jiàgé yě zuò le xiāngyìng tiáozhěng.",
+      "vi": "",
+      "hl": [
+        "销售价格"
+      ],
+      "word": "销售",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1ije72o",
+      "hanzi": "您好！请问哪位负责原材料采购？",
+      "pinyin": "Nín hǎo! Qǐngwèn nǎ wèi fùzé yuáncáiliào cǎigòu?",
+      "vi": "",
+      "hl": [
+        "请问哪位负责"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-115kvfq",
+      "hanzi": "您好！请问哪位负责服装代工与样品对接？",
+      "pinyin": "Nín hǎo! Qǐngwèn nǎ wèi fùzé fúzhuāng dàigōng yǔ yàngpǐn duìjiē?",
+      "vi": "",
+      "hl": [
+        "请问哪位负责"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-1hks5l7",
+      "hanzi": "您好！请问哪位负责账款对账与发票开具？",
+      "pinyin": "Nín hǎo! Qǐngwèn nǎ wèi fùzé zhàngkuǎn duìzhàng yǔ fāpiào kāijù?",
+      "vi": "",
+      "hl": [
+        "请问哪位负责"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-dcb7nf",
+      "hanzi": "您好！我是越南芒果干公司的阿明。请问贵公司哪位负责采购？",
+      "pinyin": "Nín hǎo! Wǒ shì Yuènán mángguǒgān gōngsī de Āmíng. Qǐngwèn guì gōngsī nǎ wèi fùzé cǎigòu?",
+      "vi": "",
+      "hl": [
+        "请问贵公司哪位负责采购？"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-1552wvk",
+      "hanzi": "采购部的黄经理负责。",
+      "pinyin": "Cǎigòubù de Huáng jīnglǐ fùzé.",
+      "vi": "",
+      "hl": [],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-1orvkg",
+      "hanzi": "好的，请问黄经理的分机号是多少？",
+      "pinyin": "Hǎo de, qǐngwèn Huáng jīnglǐ de fēnjīhào shì duōshao?",
+      "vi": "",
+      "hl": [
+        "分机号"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-1wq3mbg",
+      "hanzi": "麻烦您帮我转接一下采购部张经理的分机。",
+      "pinyin": "Máfan nín bāng wǒ zhuǎnjiē yíxià cǎigòubù Zhāng jīnglǐ de fēnjī.",
+      "vi": "",
+      "hl": [
+        "麻烦您帮我转接一下"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-1r7z7w4",
+      "hanzi": "麻烦您帮我转告张经理一声，越南龙升公司的阿美找他。",
+      "pinyin": "Máfan nín bāng wǒ zhuǎngào Zhāng jīnglǐ yì shēng, Yuènán Lóngshēng gōngsī de Āměi zhǎo tā.",
+      "vi": "",
+      "hl": [
+        "麻烦您帮我转告",
+        "一声"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-uc6q2c",
+      "hanzi": "麻烦您帮我查一下销售部李经理的分机号是多少？",
+      "pinyin": "Máfan nín bāng wǒ chá yíxià xiāoshòubù Lǐ jīnglǐ de fēnjīhào shì duōshao?",
+      "vi": "",
+      "hl": [
+        "麻烦您帮我查一下"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-3h6yg4",
+      "hanzi": "麻烦您帮我转接一下采购部林经理的分机，谢谢！",
+      "pinyin": "Máfan nín bāng wǒ zhuǎnjiē yíxià cǎigòubù Lín jīnglǐ de fēnjī, xièxie!",
+      "vi": "",
+      "hl": [
+        "麻烦您帮我转接一下"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-jswgjl",
+      "hanzi": "好的，请稍等。……不好意思，林经理在开会。",
+      "pinyin": "Hǎo de, qǐng shāo děng. …… Bù hǎoyìsi, Lín jīnglǐ zài kāihuì.",
+      "vi": "",
+      "hl": [],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-yghmpj",
+      "hanzi": "那麻烦您帮我转告他一声，越南纺织公司的阿兰来过电话。",
+      "pinyin": "Nà máfan nín bāng wǒ zhuǎngào tā yì shēng, Yuènán fǎngzhī gōngsī de Ālán lái guo diànhuà.",
+      "vi": "",
+      "hl": [
+        "麻烦您帮我转告他一声"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-1395vud",
+      "hanzi": "您好，请问哪位负责贵公司的采购业务？",
+      "pinyin": "Nín hǎo, qǐngwèn nǎ wèi fùzé guì gōngsī de cǎigòu yèwù?",
+      "vi": "",
+      "hl": [],
+      "word": null,
+      "group": "Thẻ thực hành (slide 练习卡（一）· 用本课句型完成小任务)"
+    },
+    {
+      "id": "s-sq90fj",
+      "hanzi": "请问黄经理的分机号是多少？麻烦您帮我转接一下。",
+      "pinyin": "Qǐngwèn Huáng jīnglǐ de fēnjīhào shì duōshao? Máfan nín bāng wǒ zhuǎnjiē yíxià.",
+      "vi": "",
+      "hl": [],
+      "word": null,
+      "group": "Thẻ thực hành (slide 练习卡（一）· 用本课句型完成小任务)"
+    },
+    {
+      "id": "s-vgsrce",
+      "hanzi": "免贵姓……，我是……公司的……。",
+      "pinyin": "Miǎn guì xìng……, wǒ shì…… gōngsī de…….",
+      "vi": "",
+      "hl": [],
+      "word": null,
+      "group": "Thẻ thực hành (slide 练习卡（一）· 用本课句型完成小任务)"
+    }
+  ],
+  "structures": [
+    {
+      "id": "g-8mq2so",
+      "pattern": "请问哪位负责 + 业务……？",
+      "pinyin": "qǐngwèn nǎ wèi fùzé + yèwù……?",
+      "meaning": "Xin hỏi vị nào phụ trách mảng …?",
+      "notes": [
+        "Dùng khi **gọi điện mà chưa biết ai phụ trách**. Nếu đã biết tên người cần gặp thì nói thẳng 我想找…… (wǒ xiǎng zhǎo…, tôi muốn gặp …).",
+        "**服装代工** (fúzhuāng dàigōng) = gia công may mặc. **样品对接** (yàngpǐn duìjiē) nên dịch là **làm việc về hàng mẫu** (trao đổi thông số, chất liệu, màu sắc…), không chỉ là \"trao đổi mẫu thử\".",
+        "**账款对账** (zhàngkuǎn duìzhàng) = đối chiếu công nợ; **发票开具** (fāpiào kāijù) = xuất hóa đơn.",
+        "**越南芒果干公司** là \"công ty xoài sấy Việt Nam\", không dịch thành \"công ty Việt Nam bán xoài sấy\"."
+      ],
+      "examples": [
+        "s-1ije72o",
+        "s-115kvfq",
+        "s-1hks5l7",
+        "s-dcb7nf",
+        "s-1552wvk",
+        "s-1orvkg"
+      ],
+      "tables": []
+    },
+    {
+      "id": "g-10i81f4",
+      "pattern": "麻烦 + 要请对方做的事",
+      "pinyin": "máfan + yào qǐng duìfāng zuò de shì",
+      "meaning": "Phiền anh/chị …",
+      "notes": [
+        "Nhờ ai việc gì thì **luôn mở đầu bằng 麻烦您** (máfan nín), rồi nói yêu cầu.",
+        "**转接** (zhuǎnjiē) là chuyển **máy**; **转告** (zhuǎngào) là chuyển **lời**. Chuyển lời thì nói rõ: **ai, công ty nào, gọi đến**."
+      ],
+      "examples": [
+        "s-1wq3mbg",
+        "s-1r7z7w4",
+        "s-uc6q2c",
+        "s-3h6yg4",
+        "s-jswgjl",
+        "s-yghmpj"
+      ],
+      "tables": []
+    }
+  ],
+  "patterns": [
+    {
+      "pattern": "请问我怎么才能……",
+      "pinyin": "qǐngwèn wǒ zěnme cái néng…",
+      "vi": "xin hỏi tôi phải làm thế nào mới có thể … (hỏi khiêm tốn, nhờ giúp)"
+    },
+    {
+      "pattern": "……，以便……",
+      "pinyin": "…, yǐbiàn…",
+      "vi": "…, để tiện cho việc …"
+    },
+    {
+      "pattern": "方便我们……",
+      "pinyin": "fāngbiàn wǒmen…",
+      "vi": "để tiện cho chúng tôi …"
+    },
+    {
+      "pattern": "联系上 / 联系不上",
+      "pinyin": "liánxì shang / liánxì bu shàng",
+      "vi": "liên hệ được / không liên hệ được"
+    },
+    {
+      "pattern": "请问……的分机号是多少？",
+      "pinyin": "qǐngwèn… de fēnjīhào shì duōshao?",
+      "vi": "xin hỏi số máy lẻ của … là bao nhiêu?"
+    },
+    {
+      "pattern": "请问有什么可以帮您？",
+      "pinyin": "qǐngwèn yǒu shénme kěyǐ bāng nín?",
+      "vi": "xin hỏi tôi có thể giúp gì cho anh/chị? (câu lễ tân)"
+    },
+    {
+      "pattern": "免贵姓……",
+      "pinyin": "miǎn guì xìng…",
+      "vi": "(đáp 您贵姓) tôi họ … (khiêm tốn)"
+    }
+  ],
+  "notes": [
+    "**怎么才能…… = hỏi một cách khiêm tốn.** Thay vì nói thẳng \"tôi muốn gặp …\", dùng **请问我怎么才能联系……？** (*qǐngwèn wǒ zěnme cái néng liánxì…?*: tôi phải làm thế nào mới liên hệ được …?). Đây là cách xin ý kiến, nhờ người khác giúp, rất hay.",
+    "**后续 (hòuxù) = giai đoạn tiếp theo; 跟进 (gēnjìn) = theo sát, theo dõi.** 跟进 hay dùng trong thương mại (B2B): theo sát một hạng mục, dự án. **该项目** (gāi xiàngmù) = **这个项目** (zhège xiàngmù, dự án này).",
+    "**以便 (yǐbiàn) = để tiện cho việc …** Dùng rất nhiều trong văn nói: 以便我们以后联系 (*yǐbiàn wǒmen yǐhòu liánxì*: để tiện cho chúng ta liên lạc sau này). **随时** (suíshí) = bất cứ lúc nào.",
+    "**联系上 / 联系不上.** **上** là bổ ngữ kết quả: **联系上**了 = liên hệ được rồi. Không liên hệ được thì nói **联系不上**:\n- 他不接电话，我今天一直**联系不上**他。\n*Tā bù jiē diànhuà, wǒ jīntiān yìzhí liánxì bu shàng tā.* (Anh ấy không nghe máy, cả hôm nay tôi không liên lạc được.)",
+    "**\"Người phụ trách dự án này\"** = **这个项目的负责人** (zhège xiàngmù de fùzérén) hoặc **该项目负责人** (gāi xiàngmù fùzérén). **项目** (xiàngmù) = dự án, hạng mục.",
+    "**联系 ≠ 对接.**\n- **联系** (liánxì): liên lạc **chung chung** (gọi điện, nhắn tin, gửi email), giống \"contact\". **联系人** (liánxìrén) = người liên hệ.\n- **对接** (duìjiē): kết nối **chuyên sâu hơn**; hai bên đã bàn chi tiết, cần người đứng ra **làm việc cụ thể** với nhau. **对接人员** = người phụ trách kết nối, làm việc với bên kia.\n- **完成了初步对接** (wánchéng le chūbù duìjiē) = đã xong bước kết nối/trao đổi đầu tiên. **初步** (chūbù) = bước đầu.",
+    "**了解 ≠ 理解** (nhiều bạn dùng sai).\n- **了解** (liǎojiě): **nắm được thông tin**. Nghe điện thoại, đối phương báo tin gì thì đáp 了解，了解 (hiểu rồi, nắm rồi).\n- **理解** (lǐjiě): **thấu hiểu về mặt cảm xúc**, thông cảm. Ví dụ đối tác báo lô hàng có vấn đề, phải dời giao sang thứ Hai tuần sau, mình đáp: **理解，没关系。** (*Lǐjiě, méi guānxi.*: tôi hiểu, không sao.)\n- **充分了解** (chōngfèn liǎojiě) = tìm hiểu đầy đủ, kỹ lưỡng; **充分** nhấn mạnh 了解.",
+    "**6 từ \"trao đổi, bàn bạc\" khác nhau một chút về sắc thái.** Biết những từ này thì khi đối phương dùng, mình đoán được nội dung cuộc họp (bảng ở cuối mục).",
+    "**当地企业** (dāngdì qǐyè) = doanh nghiệp địa phương, bản địa.",
+    "**共赢** (gòngyíng) = cùng thắng, đôi bên cùng có lợi: 取得共赢 (qǔdé gòngyíng).",
+    "**采购 = mua hàng (cho công ty).** 采购部门 = bộ phận thu mua / bộ phận mua hàng. Không phải \"mua mãi\" gì đó.",
+    "**大米 ≠ 水稻 ≠ 粮食.**\n- **大米** (dàmǐ): gạo (hạt gạo).\n- **水稻** (shuǐdào): cây lúa (lúa nước). Trồng lúa là **种水稻** (zhòng shuǐdào), **không nói 种大米**.\n- **粮食** (liángshi): lương thực, gồm cả lúa, lúa mì, ngô….",
+    "**分机号 (fēnjīhào) = số máy lẻ / số nội bộ**, khác **手机号** (shǒujīhào: số di động cá nhân). Gọi tổng đài công ty kiểu \"ấn phím 1 gặp người này, phím 2 gặp người kia\" là 分机. Mình liên hệ qua công ty thì **xin số máy lẻ**, không xin số di động riêng. Muốn xin luôn tên và số máy lẻ thì hỏi gọn: 能告诉我采购经理的姓名和分机号吗？ (*Néng gàosu wǒ cǎigòu jīnglǐ de xìngmíng hé fēnjīhào ma?*) *(câu này tôi viết lại theo ý cô)*",
+    "**高端 ≠ 高级.**\n- **高端** (gāoduān): **phân khúc** cao cấp (khác phân khúc bình dân), do người bán định vị: 高端产品 (gāoduān chǎnpǐn), 高端食品盒 (gāoduān shípǐnhé, hộp đựng thực phẩm cao cấp).\n- **高级** (gāojí): **trình độ, cấp bậc, chất lượng, tiêu chuẩn cao**; vị trí cao cấp, chuyên môn cao. Ví dụ (tôi bổ sung): 高级工程师 (gāojí gōngchéngshī, kỹ sư cao cấp).",
+    "**Gọi điện có hẹn trước** (预约 yùyuē, hẹn trước): nói rõ mình **đã hẹn**, ví dụ 我已经和总经理预约好了 (*wǒ yǐjīng hé zǒngjīnglǐ yùyuē hǎo le*), và **nói rõ tên người** cần gặp. Lễ tân sẽ xác nhận rồi chuyển máy.",
+    "**董事长** (dǒngshìzhǎng) = **chủ tịch hội đồng quản trị**. Đừng dịch kiểu phim ngôn tình là \"đổng sự trưởng\" hay \"tổng tài\".",
+    "**纺织公司** (fǎngzhī gōngsī) = **công ty dệt may**, khác \"công ty vải\".",
+    "**连锁超市** (liánsuǒ chāoshì) = **chuỗi siêu thị** (như Co.opmart, MM Mega Market). **集团** (jítuán) = tập đoàn. **家用塑料** (jiāyòng sùliào) = đồ nhựa gia dụng.",
+    "**占线** (zhànxiàn) = máy bận, đường dây bận (đang có cuộc gọi khác).",
+    "**Hỏi số máy lẻ trước, rồi mới nhờ chuyển** (thẻ 2): 请问黄经理的分机号是多少？……麻烦您帮我转接一下。 (*Qǐngwèn Huáng jīnglǐ de fēnjīhào shì duōshao? …… Máfan nín bāng wǒ zhuǎnjiē yíxià.*) Cô sửa một bạn nói gộp thành \"chuyển máy lẻ của anh ấy\" mà chưa hỏi số.",
+    "**免贵 (miǎn guì): khiêm tốn khi được hỏi họ.** Trong giao tiếp thương mại với người Trung Quốc, **tôn trọng người khác, khiêm tốn với mình**. Khi được hỏi **您贵姓？** (nín guìxìng?), đáp **免贵姓阮。** (*Miǎn guì xìng Ruǎn.*: không dám nhận chữ \"quý\", tôi họ Nguyễn.)",
+    "**Nói đúng tình huống, sửa theo thực tế.** Ở thẻ 3, thay vì luôn dùng 合作, cô gợi ý nói cụ thể hơn theo ngành của mình, ví dụ sản phẩm của mình là 服装 (fúzhuāng, quần áo) thì nói rõ ra.",
+    {
+      "table": {
+        "head": [
+          "Từ",
+          "Pinyin",
+          "Khi nào dùng"
+        ],
+        "rows": [
+          [
+            "沟通",
+            "gōutōng",
+            "trao đổi thông tin bước đầu, chưa bàn sâu"
+          ],
+          [
+            "商量",
+            "shāngliang",
+            "thương lượng, thuyết phục người ta chấp nhận điều kiện của mình (người ta có thể mặc cả, đổi nội dung)"
+          ],
+          [
+            "协商",
+            "xiéshāng",
+            "hiệp thương; liên quan hợp đồng, điều khoản, hiệp ước, giải quyết vướng mắc hợp đồng; trang trọng"
+          ],
+          [
+            "谈判",
+            "tánpàn",
+            "đàm phán: cân đo lợi ích, tranh luận để chốt giá, chốt điều khoản"
+          ],
+          [
+            "商谈",
+            "shāngtán",
+            "thảo luận, hỏi ý kiến nhau về một vấn đề chung (thời gian giao hàng, chiết khấu…); phạm vi rộng nhất, dùng nhiều nhất"
+          ],
+          [
+            "洽谈",
+            "qiàtán",
+            "trao đổi, đàm phán trang trọng, thường về hợp tác, đầu tư, kinh doanh. Bàn \"mai đi đâu chơi\" thì không dùng 洽谈"
+          ]
+        ]
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "title": "So sánh 转接 và 转告",
+      "head": [
+        "",
+        "转接",
+        "转告"
+      ],
+      "rows": [
+        [
+          "Pinyin",
+          "zhuǎnjiē",
+          "zhuǎngào"
+        ],
+        [
+          "Nghĩa",
+          "chuyển máy (nối cuộc gọi sang người khác)",
+          "chuyển lời (nhắn lại nội dung)"
+        ],
+        [
+          "Khi nào dùng",
+          "người cần gặp đang rảnh, nối máy được",
+          "người cần gặp đang họp, máy bận, vắng"
+        ],
+        [
+          "Theo sau là",
+          "分机 / 电话 / 某人: 转接分机, 转接电话 (zhuǎnjiē fēnjī, zhuǎnjiē diànhuà)",
+          "某人 + 一声 + nội dung: 转告他一声…… (zhuǎngào tā yì shēng…)"
+        ],
+        [
+          "Câu mẫu",
+          "麻烦您帮我转接一下采购部林经理的分机。 (Máfan nín bāng wǒ zhuǎnjiē yíxià cǎigòubù Lín jīnglǐ de fēnjī.)",
+          "麻烦您帮我转告他一声，越南纺织公司的阿兰来过电话。 (Máfan nín bāng wǒ zhuǎngào tā yì shēng, Yuènán fǎngzhī gōngsī de Ālán lái guo diànhuà.)"
+        ]
+      ]
+    }
+  ],
+  "dialogues": []
+}

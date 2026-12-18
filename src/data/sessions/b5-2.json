@@ -1,0 +1,1225 @@
+{
+  "id": "b5-2",
+  "lesson": 5,
+  "session": 2,
+  "date": "2026-12-09",
+  "title": "请他给我回电话",
+  "titlePinyin": "Qǐng tā gěi wǒ huí diànhuà",
+  "titleVi": "Nhờ chuyển lời gọi lại",
+  "topic": "người cần gặp bận máy, đi vắng: để lại lời nhắn và nhờ gọi lại (经理不在，你怎么留言？ jīnglǐ bú zài, nǐ zěnme liúyán?)",
+  "vocab": [
+    {
+      "hanzi": "转接",
+      "pinyin": "zhuǎnjiē",
+      "vi": "chuyển máy",
+      "colloc": [
+        {
+          "hanzi": "转接电话",
+          "pinyin": "zhuǎnjiē diànhuà",
+          "star": false
+        },
+        {
+          "hanzi": "转接分机",
+          "pinyin": "zhuǎnjiē fēnjī",
+          "star": false
+        },
+        {
+          "hanzi": "转接相关负责人",
+          "pinyin": "zhuǎnjiē xiāngguān fùzérén",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "方便",
+      "pinyin": "fāngbiàn",
+      "vi": "tiện, thuận tiện",
+      "colloc": [
+        {
+          "hanzi": "方便时回电",
+          "pinyin": "fāngbiàn shí huídiàn",
+          "star": false
+        },
+        {
+          "hanzi": "方便接听电话",
+          "pinyin": "fāngbiàn jiētīng diànhuà",
+          "star": false
+        },
+        {
+          "hanzi": "方便",
+          "pinyin": "+ V",
+          "star": true
+        },
+        {
+          "hanzi": "为了方便双方……",
+          "pinyin": "wèile fāngbiàn shuāngfāng…",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "供应商",
+      "pinyin": "gōngyìngshāng",
+      "vi": "nhà cung cấp",
+      "colloc": [
+        {
+          "hanzi": "合格供应商",
+          "pinyin": "hégé gōngyìngshāng",
+          "star": false
+        },
+        {
+          "hanzi": "选择供应商",
+          "pinyin": "xuǎnzé gōngyìngshāng",
+          "star": false
+        },
+        {
+          "hanzi": "供应商的生产能力",
+          "pinyin": "gōngyìngshāng de shēngchǎn nénglì",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "前台",
+      "pinyin": "qiántái",
+      "vi": "lễ tân",
+      "colloc": [
+        {
+          "hanzi": "去前台登记",
+          "pinyin": "qù qiántái dēngjì",
+          "star": false
+        },
+        {
+          "hanzi": "问一下前台",
+          "pinyin": "wèn yíxià qiántái",
+          "star": false
+        },
+        {
+          "hanzi": "联系前台",
+          "pinyin": "liánxì qiántái",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "分机",
+      "pinyin": "fēnjī",
+      "vi": "máy nhánh, máy lẻ",
+      "colloc": [
+        {
+          "hanzi": "分机号码",
+          "pinyin": "fēnjī hàomǎ",
+          "star": false
+        },
+        {
+          "hanzi": "转接分机",
+          "pinyin": "zhuǎnjiē fēnjī",
+          "star": false
+        },
+        {
+          "hanzi": "分机占线",
+          "pinyin": "fēnjī zhànxiàn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "占线",
+      "pinyin": "zhànxiàn",
+      "vi": "máy bận",
+      "colloc": [
+        {
+          "hanzi": "电话占线",
+          "pinyin": "diànhuà zhànxiàn",
+          "star": false
+        },
+        {
+          "hanzi": "分机占线",
+          "pinyin": "fēnjī zhànxiàn",
+          "star": false
+        },
+        {
+          "hanzi": "在通话中",
+          "pinyin": "zài tōnghuà zhōng",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "回电",
+      "pinyin": "huídiàn",
+      "vi": "gọi lại",
+      "colloc": [
+        {
+          "hanzi": "给A回电",
+          "pinyin": "gěi A huídiàn",
+          "star": false
+        },
+        {
+          "hanzi": "方便时回电",
+          "pinyin": "fāngbiàn shí huídiàn",
+          "star": false
+        },
+        {
+          "hanzi": "等……的回电",
+          "pinyin": "děng… de huídiàn",
+          "star": false
+        }
+      ]
+    }
+  ],
+  "extra": [
+    {
+      "hanzi": "采购经理",
+      "pinyin": "cǎigòu jīnglǐ",
+      "vi": "giám đốc thu mua",
+      "colloc": [
+        {
+          "hanzi": "联系采购经理",
+          "pinyin": "liánxì cǎigòu jīnglǐ",
+          "star": false
+        },
+        {
+          "hanzi": "找采购经理 zhǎo cǎigòu jīnglǐ. 请问负责这个项目的采购经理是哪位？",
+          "pinyin": "*Qǐngwèn fùzé zhège xiàngmù de cǎigòu jīnglǐ shì nǎ wèi?",
+          "star": true
+        }
+      ]
+    },
+    {
+      "hanzi": "贵姓",
+      "pinyin": "guìxìng",
+      "vi": "quý danh (hỏi họ lịch sự)",
+      "colloc": [
+        {
+          "hanzi": "请问您贵姓 qǐngwèn nín guìxìng. 您好，请问您贵姓？我想了解一下负责人是谁。",
+          "pinyin": "*Nín hǎo, qǐngwèn nín guìxìng? Wǒ xiǎng liǎojiě yíxià fùzérén shì shéi.",
+          "star": true
+        }
+      ]
+    },
+    {
+      "hanzi": "业务员",
+      "pinyin": "yèwùyuán",
+      "vi": "nhân viên kinh doanh",
+      "colloc": [
+        {
+          "hanzi": "销售业务员",
+          "pinyin": "xiāoshòu yèwùyuán",
+          "star": false
+        },
+        {
+          "hanzi": "公司业务员 gōngsī yèwùyuán. 我是越南明发公司的业务员，负责销售业务。",
+          "pinyin": "*Wǒ shì Yuènán Míngfā gōngsī de yèwùyuán, fùzé xiāoshòu yèwù.",
+          "star": true
+        }
+      ]
+    },
+    {
+      "hanzi": "总机",
+      "pinyin": "zǒngjī",
+      "vi": "tổng đài",
+      "colloc": [
+        {
+          "hanzi": "公司总机",
+          "pinyin": "gōngsī zǒngjī",
+          "star": false
+        },
+        {
+          "hanzi": "拨打总机 bōdǎ zǒngjī. 您好，这里是总机，请问需要转接哪个分机？",
+          "pinyin": "*Nín hǎo, zhèlǐ shì zǒngjī, qǐngwèn xūyào zhuǎnjiē nǎge fēnjī?",
+          "star": true
+        }
+      ]
+    },
+    {
+      "hanzi": "咨询",
+      "pinyin": "zīxún",
+      "vi": "tư vấn, hỏi thông tin",
+      "colloc": [
+        {
+          "hanzi": "咨询产品",
+          "pinyin": "zīxún chǎnpǐn",
+          "star": false
+        },
+        {
+          "hanzi": "咨询价格 zīxún jiàgé. 我想咨询一下，请问采购部的分机是多少？",
+          "pinyin": "*Wǒ xiǎng zīxún yíxià, qǐngwèn cǎigòubù de fēnjī shì duōshao?",
+          "star": true
+        }
+      ]
+    },
+    {
+      "hanzi": "询盘",
+      "pinyin": "xúnpán",
+      "vi": "yêu cầu báo giá (inquiry)",
+      "colloc": [
+        {
+          "hanzi": "发送询盘",
+          "pinyin": "fāsòng xúnpán",
+          "star": false
+        },
+        {
+          "hanzi": "收到询盘 shōudào xúnpán. 前台说我们昨天发的询盘，已经转给销售部了。",
+          "pinyin": "*Qiántái shuō wǒmen zuótiān fā de xúnpán, yǐjīng zhuǎn gěi xiāoshòubù le.",
+          "star": true
+        }
+      ]
+    },
+    {
+      "hanzi": "、 (顿号)",
+      "pinyin": "dùnhào",
+      "vi": "dấu liệt kê",
+      "colloc": []
+    },
+    {
+      "hanzi": "挂电话",
+      "pinyin": "guà diànhuà",
+      "vi": "gác máy, cúp máy",
+      "colloc": []
+    },
+    {
+      "hanzi": "相关",
+      "pinyin": "xiāngguān",
+      "vi": "có liên quan",
+      "colloc": []
+    },
+    {
+      "hanzi": "接电话 / 接听电话",
+      "pinyin": "jiē diànhuà / jiētīng diànhuà",
+      "vi": "nghe máy (thường / trang trọng)",
+      "colloc": []
+    },
+    {
+      "hanzi": "耽误",
+      "pinyin": "dānwu",
+      "vi": "làm lỡ, làm mất (thời gian, việc)",
+      "colloc": []
+    },
+    {
+      "hanzi": "定期更新",
+      "pinyin": "dìngqī gēngxīn",
+      "vi": "cập nhật định kỳ",
+      "colloc": []
+    },
+    {
+      "hanzi": "订单进度",
+      "pinyin": "dìngdān jìndù",
+      "vi": "tiến độ đơn hàng",
+      "colloc": []
+    },
+    {
+      "hanzi": "晚点 / 稍后",
+      "pinyin": "wǎndiǎn / shāohòu",
+      "vi": "lát nữa, muộn một chút",
+      "colloc": []
+    },
+    {
+      "hanzi": "开发票",
+      "pinyin": "kāi fāpiào",
+      "vi": "xuất hóa đơn",
+      "colloc": []
+    },
+    {
+      "hanzi": "供货商",
+      "pinyin": "gōnghuòshāng",
+      "vi": "nhà cung cấp hàng hóa",
+      "colloc": []
+    },
+    {
+      "hanzi": "合格",
+      "pinyin": "hégé",
+      "vi": "đạt chuẩn, hợp quy cách",
+      "colloc": []
+    },
+    {
+      "hanzi": "进一步",
+      "pinyin": "jìn yí bù",
+      "vi": "tiến thêm một bước",
+      "colloc": []
+    },
+    {
+      "hanzi": "信誉 / 声誉",
+      "pinyin": "xìnyù / shēngyù",
+      "vi": "uy tín",
+      "colloc": []
+    },
+    {
+      "hanzi": "知名度",
+      "pinyin": "zhīmíngdù",
+      "vi": "độ nổi tiếng",
+      "colloc": []
+    },
+    {
+      "hanzi": "市场上 / 业内",
+      "pinyin": "shìchǎng shang / yènèi",
+      "vi": "trên thị trường / trong ngành",
+      "colloc": []
+    },
+    {
+      "hanzi": "访客",
+      "pinyin": "fǎngkè",
+      "vi": "khách đến thăm",
+      "colloc": []
+    },
+    {
+      "hanzi": "访客证",
+      "pinyin": "fǎngkèzhèng",
+      "vi": "thẻ ra vào cho khách",
+      "colloc": []
+    },
+    {
+      "hanzi": "预约访客",
+      "pinyin": "yùyuē fǎngkè",
+      "vi": "khách đã hẹn trước",
+      "colloc": []
+    },
+    {
+      "hanzi": "访客量",
+      "pinyin": "fǎngkèliàng",
+      "vi": "lượng truy cập (TMĐT)",
+      "colloc": []
+    },
+    {
+      "hanzi": "登记",
+      "pinyin": "dēngjì",
+      "vi": "đăng ký",
+      "colloc": []
+    },
+    {
+      "hanzi": "以免",
+      "pinyin": "yǐmiǎn",
+      "vi": "để tránh",
+      "colloc": []
+    },
+    {
+      "hanzi": "接待",
+      "pinyin": "jiēdài",
+      "vi": "tiếp đón",
+      "colloc": []
+    },
+    {
+      "hanzi": "暂时无法",
+      "pinyin": "zànshí wúfǎ",
+      "vi": "tạm thời không thể",
+      "colloc": []
+    },
+    {
+      "hanzi": "在通话中",
+      "pinyin": "zài tōnghuà zhōng",
+      "vi": "đang trong cuộc gọi",
+      "colloc": []
+    },
+    {
+      "hanzi": "拨打",
+      "pinyin": "bōdǎ",
+      "vi": "bấm gọi (số)",
+      "colloc": []
+    },
+    {
+      "hanzi": "热线",
+      "pinyin": "rèxiàn",
+      "vi": "đường dây nóng, hotline",
+      "colloc": []
+    },
+    {
+      "hanzi": "稍后再拨",
+      "pinyin": "shāohòu zài bō",
+      "vi": "lát nữa gọi lại",
+      "colloc": []
+    },
+    {
+      "hanzi": "留言",
+      "pinyin": "liúyán",
+      "vi": "để lại lời nhắn",
+      "colloc": []
+    },
+    {
+      "hanzi": "核对",
+      "pinyin": "héduì",
+      "vi": "đối chiếu",
+      "colloc": []
+    },
+    {
+      "hanzi": "延后",
+      "pinyin": "yánhòu",
+      "vi": "dời lại",
+      "colloc": []
+    },
+    {
+      "hanzi": "战线",
+      "pinyin": "zhànxiàn",
+      "vi": "tuyến đầu, mặt trận (đồng âm với 占线)",
+      "colloc": []
+    },
+    {
+      "hanzi": "接通",
+      "pinyin": "jiētōng",
+      "vi": "gọi được, thông máy",
+      "colloc": []
+    },
+    {
+      "hanzi": "对接人员",
+      "pinyin": "duìjiē rényuán",
+      "vi": "nhân sự đầu mối, phụ trách kết nối",
+      "colloc": []
+    },
+    {
+      "hanzi": "出差",
+      "pinyin": "chūchāi",
+      "vi": "đi công tác",
+      "colloc": []
+    },
+    {
+      "hanzi": "当时 / 那时",
+      "pinyin": "dāngshí / nàshí",
+      "vi": "lúc đó (quá khứ / tương lai)",
+      "colloc": []
+    },
+    {
+      "hanzi": "名片",
+      "pinyin": "míngpiàn",
+      "vi": "danh thiếp",
+      "colloc": []
+    },
+    {
+      "hanzi": "推销电话",
+      "pinyin": "tuīxiāo diànhuà",
+      "vi": "cuộc gọi chào hàng",
+      "colloc": []
+    },
+    {
+      "hanzi": "介绍人",
+      "pinyin": "jièshàorén",
+      "vi": "người giới thiệu",
+      "colloc": []
+    },
+    {
+      "hanzi": "离职",
+      "pinyin": "lízhí",
+      "vi": "nghỉ việc",
+      "colloc": []
+    },
+    {
+      "hanzi": "联系方式",
+      "pinyin": "liánxì fāngshì",
+      "vi": "cách liên lạc",
+      "colloc": []
+    },
+    {
+      "hanzi": "微信号",
+      "pinyin": "wēixìnhào",
+      "vi": "tài khoản WeChat",
+      "colloc": []
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-1568841",
+      "hanzi": "请不要挂电话，我现在帮您转接相关负责人。",
+      "pinyin": "Qǐng búyào guà diànhuà, wǒ xiànzài bāng nín zhuǎnjiē xiāngguān fùzérén.",
+      "vi": "",
+      "hl": [
+        "转接相关负责人"
+      ],
+      "word": "转接",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-ljbwyg",
+      "hanzi": "请稍等，我马上为您转接分机808。",
+      "pinyin": "Qǐng shāo děng, wǒ mǎshàng wèi nín zhuǎnjiē fēnjī bā líng bā.",
+      "vi": "",
+      "hl": [
+        "转接分机"
+      ],
+      "word": "转接",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1pzu35u",
+      "hanzi": "如果您不确定应该联系哪个部门，可以先联系前台，由他们帮您转接。",
+      "pinyin": "Rúguǒ nín bú quèdìng yīnggāi liánxì nǎge bùmén, kěyǐ xiān liánxì qiántái, yóu tāmen bāng nín zhuǎnjiē.",
+      "vi": "",
+      "hl": [
+        "由他们帮您转接"
+      ],
+      "word": "转接",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-ih6yet",
+      "hanzi": "如果张经理现在不方便，请他方便时回电。",
+      "pinyin": "Rúguǒ Zhāng jīnglǐ xiànzài bù fāngbiàn, qǐng tā fāngbiàn shí huídiàn.",
+      "vi": "",
+      "hl": [
+        "不方便",
+        "方便时回电"
+      ],
+      "word": "方便",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1povqdv",
+      "hanzi": "请问您现在方便接听电话吗？就耽误您一分钟。",
+      "pinyin": "Qǐngwèn nín xiànzài fāngbiàn jiētīng diànhuà ma? Jiù dānwu nín yì fēnzhōng.",
+      "vi": "",
+      "hl": [
+        "方便接听电话",
+        "耽误"
+      ],
+      "word": "方便",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-wa1atw",
+      "hanzi": "为了方便双方及时了解订单进度，我们会定期更新相关信息。",
+      "pinyin": "Wèile fāngbiàn shuāngfāng jíshí liǎojiě dìngdān jìndù, wǒmen huì dìngqī gēngxīn xiāngguān xìnxī.",
+      "vi": "",
+      "hl": [
+        "为了方便双方",
+        "定期更新"
+      ],
+      "word": "方便",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-6eys29",
+      "hanzi": "如果供应商能够降低单价，我们可以考虑增加采购数量。",
+      "pinyin": "Rúguǒ gōngyìngshāng nénggòu jiàngdī dānjià, wǒmen kěyǐ kǎolǜ zēngjiā cǎigòu shùliàng.",
+      "vi": "",
+      "hl": [
+        "供应商"
+      ],
+      "word": "供应商",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-11quhj3",
+      "hanzi": "公司会根据产品质量、价格和交期选择合格供应商。",
+      "pinyin": "Gōngsī huì gēnjù chǎnpǐn zhìliàng, jiàgé hé jiāoqī xuǎnzé hégé gōngyìngshāng.",
+      "vi": "",
+      "hl": [
+        "合格供应商"
+      ],
+      "word": "供应商",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1hmi57p",
+      "hanzi": "在正式签订合同之前，我们需要进一步了解供应商的生产能力。",
+      "pinyin": "Zài zhèngshì qiāndìng hétong zhīqián, wǒmen xūyào jìn yí bù liǎojiě gōngyìngshāng de shēngchǎn nénglì.",
+      "vi": "",
+      "hl": [
+        "进一步了解供应商的生产能力"
+      ],
+      "word": "供应商",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1k0u15i",
+      "hanzi": "你去前台登记一下访客信息，就可以进去找项目负责人对接。",
+      "pinyin": "Nǐ qù qiántái dēngjì yíxià fǎngkè xìnxī, jiù kěyǐ jìnqù zhǎo xiàngmù fùzérén duìjiē.",
+      "vi": "",
+      "hl": [
+        "去前台登记",
+        "访客信息"
+      ],
+      "word": "前台",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1gkt7vu",
+      "hanzi": "如果您不知道会议室在哪里，可以问一下前台。",
+      "pinyin": "Rúguǒ nín bù zhīdào huìyìshì zài nǎlǐ, kěyǐ wèn yíxià qiántái.",
+      "vi": "",
+      "hl": [
+        "问一下前台"
+      ],
+      "word": "前台",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-kuz43a",
+      "hanzi": "前台需要及时通知相关负责人，以免客户到了公司以后没人接待。",
+      "pinyin": "Qiántái xūyào jíshí tōngzhī xiāngguān fùzérén, yǐmiǎn kèhù dào le gōngsī yǐhòu méi rén jiēdài.",
+      "vi": "",
+      "hl": [
+        "前台",
+        "以免",
+        "接待"
+      ],
+      "word": "前台",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1ks3h5u",
+      "hanzi": "请问采购部张经理的分机号码是多少？",
+      "pinyin": "Qǐngwèn cǎigòubù Zhāng jīnglǐ de fēnjī hàomǎ shì duōshao?",
+      "vi": "",
+      "hl": [
+        "分机号码"
+      ],
+      "word": "分机",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1d7gfpd",
+      "hanzi": "请稍等，我现在帮您转接销售经理的分机。",
+      "pinyin": "Qǐng shāo děng, wǒ xiànzài bāng nín zhuǎnjiē xiāoshòu jīnglǐ de fēnjī.",
+      "vi": "",
+      "hl": [
+        "转接",
+        "分机"
+      ],
+      "word": "分机",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-d4r7hn",
+      "hanzi": "由于销售经理正在开会，前台暂时无法把电话转接到他的分机。",
+      "pinyin": "Yóuyú xiāoshòu jīnglǐ zhèngzài kāihuì, qiántái zànshí wúfǎ bǎ diànhuà zhuǎnjiē dào tā de fēnjī.",
+      "vi": "",
+      "hl": [
+        "暂时无法",
+        "转接到他的分机"
+      ],
+      "word": "分机",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-giv9il",
+      "hanzi": "不好意思，张经理的分机占线，他可能在通话中。",
+      "pinyin": "Bù hǎoyìsi, Zhāng jīnglǐ de fēnjī zhànxiàn, tā kěnéng zài tōnghuà zhōng.",
+      "vi": "",
+      "hl": [
+        "分机占线",
+        "在通话中"
+      ],
+      "word": "占线",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-ce2cax",
+      "hanzi": "如果电话占线，您可以选择留言或稍后再拨。",
+      "pinyin": "Rúguǒ diànhuà zhànxiàn, nín kěyǐ xuǎnzé liúyán huò shāohòu zài bō.",
+      "vi": "",
+      "hl": [
+        "电话占线",
+        "留言",
+        "稍后再拨"
+      ],
+      "word": "占线",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1pjn38s",
+      "hanzi": "连续拨了五次财务的分机都占线，我只能把总价核对的事延后。",
+      "pinyin": "Liánxù bō le wǔ cì cáiwù de fēnjī dōu zhànxiàn, wǒ zhǐ néng bǎ zǒngjià héduì de shì yánhòu.",
+      "vi": "",
+      "hl": [
+        "占线"
+      ],
+      "word": "占线",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-184lh6z",
+      "hanzi": "麻烦转告张经理，请他方便时给我回电。",
+      "pinyin": "Máfan zhuǎngào Zhāng jīnglǐ, qǐng tā fāngbiàn shí gěi wǒ huídiàn.",
+      "vi": "",
+      "hl": [
+        "方便时给我回电"
+      ],
+      "word": "回电",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1xhojq1",
+      "hanzi": "我刚才没接到你的电话，现在立刻给你回电沟通对接的事。",
+      "pinyin": "Wǒ gāngcái méi jiēdào nǐ de diànhuà, xiànzài lìkè gěi nǐ huídiàn gōutōng duìjiē de shì.",
+      "vi": "",
+      "hl": [
+        "给你回电"
+      ],
+      "word": "回电",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-n0n3xx",
+      "hanzi": "我打了三次仓库的电话都没接通，还在等他们的回电确认交期。",
+      "pinyin": "Wǒ dǎ le sān cì cāngkù de diànhuà dōu méi jiētōng, hái zài děng tāmen de huídiàn quèrèn jiāoqī.",
+      "vi": "",
+      "hl": [
+        "还在等他们的回电"
+      ],
+      "word": "回电",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-cpfxvj",
+      "hanzi": "吴经理回公司后，请她方便时给我回个电话，谢谢您！",
+      "pinyin": "Wú jīnglǐ huí gōngsī hòu, qǐng tā fāngbiàn shí gěi wǒ huí ge diànhuà, xièxie nín!",
+      "vi": "",
+      "hl": [
+        "请她方便时给我回个电话"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-1c6m1ij",
+      "hanzi": "等陈经理开完会，请他方便时给我回个电话，我的电话是138561100936。",
+      "pinyin": "Děng Chén jīnglǐ kāiwán huì, qǐng tā fāngbiàn shí gěi wǒ huí ge diànhuà, wǒ de diànhuà shì yāo sān bā wǔ liù yāo yāo líng líng jiǔ sān liù.",
+      "vi": "",
+      "hl": [
+        "请他方便时给我回个电话"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-zqowil",
+      "hanzi": "张经理分机占线的话，请他方便时给我回个电话。",
+      "pinyin": "Zhāng jīnglǐ fēnjī zhànxiàn dehuà, qǐng tā fāngbiàn shí gěi wǒ huí ge diànhuà.",
+      "vi": "",
+      "hl": [
+        "请他方便时给我回个电话"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-144q3mt",
+      "hanzi": "不好意思，吴经理正在开会。",
+      "pinyin": "Bù hǎoyìsi, Wú jīnglǐ zhèngzài kāihuì.",
+      "vi": "",
+      "hl": [],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-hy8swj",
+      "hanzi": "没关系。我是新亚不锈钢公司的阿明，电话是0912345678。请她方便时给我回个电话，谢谢！",
+      "pinyin": "Méi guānxi. Wǒ shì Xīnyà búxiùgāng gōngsī de Āmíng, diànhuà shì líng jiǔ yāo èr sān sì wǔ liù qī bā. Qǐng tā fāngbiàn shí gěi wǒ huí ge diànhuà, xièxie!",
+      "vi": "",
+      "hl": [
+        "请她方便时给我回个电话"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-sc3koj",
+      "hanzi": "双方 对接 人员需要确认好下周当面拜访的行程安排。",
+      "pinyin": "Shuāngfāng duìjiē rényuán xūyào quèrèn hǎo xiàzhōu dāngmiàn bàifǎng de xíngchéng ānpái.",
+      "vi": "",
+      "hl": [
+        "对接"
+      ],
+      "word": null,
+      "group": "Trò chơi 游戏 · 抢答: 选词填空 (xuǎn cí tiánkòng, chọn từ điền vào chỗ trống)"
+    },
+    {
+      "id": "s-lve6s1",
+      "hanzi": "我需要先 了解 这批订单的具体型号和规格，才能做报价。",
+      "pinyin": "Wǒ xūyào xiān liǎojiě zhè pī dìngdān de jùtǐ xínghào hé guīgé, cái néng zuò bàojià.",
+      "vi": "",
+      "hl": [
+        "了解"
+      ],
+      "word": null,
+      "group": "Trò chơi 游戏 · 抢答: 选词填空 (xuǎn cí tiánkòng, chọn từ điền vào chỗ trống)"
+    },
+    {
+      "id": "s-1x2hzbd",
+      "hanzi": "如果电话 占线，您可以选择留言或稍后再拨。",
+      "pinyin": "Rúguǒ diànhuà zhànxiàn, nín kěyǐ xuǎnzé liúyán huò shāohòu zài bō.",
+      "vi": "",
+      "hl": [
+        "占线"
+      ],
+      "word": null,
+      "group": "Trò chơi 游戏 · 抢答: 选词填空 (xuǎn cí tiánkòng, chọn từ điền vào chỗ trống)"
+    },
+    {
+      "id": "s-2n6ypt",
+      "hanzi": "请稍等，我现在帮您转接销售经理的 分机。",
+      "pinyin": "Qǐng shāo děng, wǒ xiànzài bāng nín zhuǎnjiē xiāoshòu jīnglǐ de fēnjī.",
+      "vi": "",
+      "hl": [
+        "分机"
+      ],
+      "word": null,
+      "group": "Trò chơi 游戏 · 抢答: 选词填空 (xuǎn cí tiánkòng, chọn từ điền vào chỗ trống)"
+    },
+    {
+      "id": "s-onhtdl",
+      "hanzi": "我刚才没接到你的电话，现在立刻给你 回电 沟通对接的事。",
+      "pinyin": "Wǒ gāngcái méi jiēdào nǐ de diànhuà, xiànzài lìkè gěi nǐ huídiàn gōutōng duìjiē de shì.",
+      "vi": "",
+      "hl": [
+        "回电"
+      ],
+      "word": null,
+      "group": "Trò chơi 游戏 · 抢答: 选词填空 (xuǎn cí tiánkòng, chọn từ điền vào chỗ trống)"
+    },
+    {
+      "id": "s-1sisiqd",
+      "hanzi": "这份报价单需要部门 负责人 签字确认后才能发出。",
+      "pinyin": "Zhè fèn bàojiàdān xūyào bùmén fùzérén qiānzì quèrèn hòu cái néng fāchū.",
+      "vi": "",
+      "hl": [
+        "负责人"
+      ],
+      "word": null,
+      "group": "Trò chơi 游戏 · 抢答: 选词填空 (xuǎn cí tiánkòng, chọn từ điền vào chỗ trống)"
+    },
+    {
+      "id": "s-2t3b8r",
+      "hanzi": "麻烦您帮我转告张经理，请他方便时给我回个电话。",
+      "pinyin": "Máfan nín bāng wǒ zhuǎngào Zhāng jīnglǐ, qǐng tā fāngbiàn shí gěi wǒ huí ge diànhuà.",
+      "vi": "",
+      "hl": [],
+      "word": null,
+      "group": "Thẻ thực hành (slide 练习卡（二）· 用本课句型完成小任务)"
+    },
+    {
+      "id": "s-xh18bh",
+      "hanzi": "请问王经理什么时候回来？我到时候再给他打电话。 / ……我到时候再拨打。",
+      "pinyin": "Qǐngwèn Wáng jīnglǐ shénme shíhou huílái? Wǒ dào shíhou zài gěi tā dǎ diànhuà. / …wǒ dào shíhou zài bōdǎ.",
+      "vi": "Cô sửa: 再给他打电话 (zài gěi tā dǎ diànhuà) mới đúng ngữ pháp (给 + ai đứng trước 打电话); và khuyến khích thử dùng 拨打 (bōdǎ) thay 打电话. *(câu này tôi viết lại theo ý cô)*",
+      "hl": [],
+      "word": null,
+      "group": "Thẻ thực hành (slide 练习卡（二）· 用本课句型完成小任务)"
+    },
+    {
+      "id": "s-1rr5vay",
+      "hanzi": "我的电话号码是……。麻烦您跟我核对一下我刚读的电话号码。",
+      "pinyin": "Wǒ de diànhuà hàomǎ shì…… Máfan nín gēn wǒ héduì yíxià wǒ gāng dú de diànhuà hàomǎ.",
+      "vi": "",
+      "hl": [],
+      "word": null,
+      "group": "Thẻ thực hành (slide 练习卡（二）· 用本课句型完成小任务)"
+    },
+    {
+      "id": "s-18u61hl",
+      "hanzi": "感谢您给我回电话！我是……公司的……，想跟您……",
+      "pinyin": "Gǎnxiè nín gěi wǒ huí diànhuà! Wǒ shì…… gōngsī de……, xiǎng gēn nín……",
+      "vi": "",
+      "hl": [],
+      "word": null,
+      "group": "Thẻ thực hành (slide 练习卡（二）· 用本课句型完成小任务)"
+    },
+    {
+      "id": "s-7npitc",
+      "hanzi": "您好！我是越南\\_\\_\\_\\_\\_\\_公司的\\_\\_\\_\\_\\_\\_。",
+      "pinyin": "Nín hǎo! Wǒ shì Yuènán \\_\\_\\_\\_\\_\\_ gōngsī de \\_\\_\\_\\_\\_\\_.",
+      "vi": "",
+      "hl": [],
+      "word": null,
+      "group": "Mẫu nói cá nhân (slide 我的介绍 · 第五课 · 填上你自己的信息，开口说一遍)"
+    },
+    {
+      "id": "s-1n1fmpl",
+      "hanzi": "请问贵公司哪位负责\\_\\_\\_\\_\\_\\_？",
+      "pinyin": "Qǐngwèn guì gōngsī nǎ wèi fùzé \\_\\_\\_\\_\\_\\_?",
+      "vi": "",
+      "hl": [],
+      "word": null,
+      "group": "Mẫu nói cá nhân (slide 我的介绍 · 第五课 · 填上你自己的信息，开口说一遍)"
+    },
+    {
+      "id": "s-h8uogn",
+      "hanzi": "麻烦您帮我转接一下\\_\\_\\_\\_\\_\\_的分机。",
+      "pinyin": "Máfan nín bāng wǒ zhuǎnjiē yíxià \\_\\_\\_\\_\\_\\_ de fēnjī.",
+      "vi": "",
+      "hl": [],
+      "word": null,
+      "group": "Mẫu nói cá nhân (slide 我的介绍 · 第五课 · 填上你自己的信息，开口说一遍)"
+    },
+    {
+      "id": "s-1h0b7od",
+      "hanzi": "如果他不在，请他方便时给我回个电话，我的电话是\\_\\_\\_\\_\\_\\_。",
+      "pinyin": "Rúguǒ tā bú zài, qǐng tā fāngbiàn shí gěi wǒ huí ge diànhuà, wǒ de diànhuà shì \\_\\_\\_\\_\\_\\_.",
+      "vi": "",
+      "hl": [],
+      "word": null,
+      "group": "Mẫu nói cá nhân (slide 我的介绍 · 第五课 · 填上你自己的信息，开口说一遍)"
+    }
+  ],
+  "structures": [
+    {
+      "id": "g-1pg116f",
+      "pattern": "请A方便时给我回个电话",
+      "pinyin": "qǐng A fāngbiàn shí gěi wǒ huí ge diànhuà",
+      "meaning": "Nhờ A khi nào tiện thì gọi lại cho tôi",
+      "notes": [
+        "Cấu trúc này là **nhờ một người (thường là lễ tân) chuyển lời tới người khác**: nhờ người đó khi nào rảnh, khi nào tiện thì gọi lại cho mình.",
+        "Trước cấu trúc thường có một vế nói **khi nào** người đó rảnh: **……回公司后** (… huí gōngsī hòu, sau khi về công ty), **等……开完会** (děng… kāiwán huì, đợi … họp xong), **……占线的话** (… zhànxiàn dehuà, nếu … bận máy).",
+        "Hay ghép với cấu trúc 2: **麻烦您帮我转告他一声，请他方便时给我回个电话。** (*Máfan nín bāng wǒ zhuǎngào tā yì shēng, qǐng tā fāngbiàn shí gěi wǒ huí ge diànhuà.*)"
+      ],
+      "examples": [
+        "s-cpfxvj",
+        "s-1c6m1ij",
+        "s-zqowil",
+        "s-144q3mt",
+        "s-hy8swj"
+      ],
+      "tables": []
+    }
+  ],
+  "patterns": [
+    {
+      "pattern": "由 + người + V",
+      "pinyin": "yóu + người + V",
+      "vi": "do ai làm việc gì: 由他们帮您转接 (yóu tāmen bāng nín zhuǎnjiē)"
+    },
+    {
+      "pattern": "相关 + N",
+      "pinyin": "xiāngguān + N",
+      "vi": "… có liên quan: 相关负责人, 相关信息 (xiāngguān fùzérén, xiāngguān xìnxī)"
+    },
+    {
+      "pattern": "方便 + V",
+      "pinyin": "fāngbiàn + V",
+      "vi": "tiện làm gì: 方便接听电话 (fāngbiàn jiētīng diànhuà)"
+    },
+    {
+      "pattern": "给 + ai + 打电话 / 回电",
+      "pinyin": "gěi + ai + dǎ diànhuà / huídiàn",
+      "vi": "gọi điện / gọi lại cho ai"
+    },
+    {
+      "pattern": "拨打 + số / đường dây",
+      "pinyin": "bōdǎ + …",
+      "vi": "bấm gọi số nào (trang trọng)"
+    },
+    {
+      "pattern": "……，以免……",
+      "pinyin": "…, yǐmiǎn…",
+      "vi": "…, để tránh …"
+    },
+    {
+      "pattern": "稍后再拨",
+      "pinyin": "shāohòu zài bō",
+      "vi": "lát nữa gọi lại"
+    },
+    {
+      "pattern": "还在等……",
+      "pinyin": "hái zài děng…",
+      "vi": "vẫn còn đang đợi …"
+    }
+  ],
+  "notes": [
+    "**Dấu 、 (dùnhào) = dấu liệt kê**, khác dấu phẩy ，. Dùng để liệt kê các thành phần cùng loại: 产品质量、价格和交期 (*chǎnpǐn zhìliàng, jiàgé hé jiāoqī*). Thấy dấu 、 là biết đây là một chuỗi (ở đây 3 phần). Dấu phẩy ， dùng giữa hai vế câu.",
+    "**挂电话** (guà diànhuà) = gác máy, cúp máy. **请不要挂电话** (qǐng búyào guà diànhuà) = xin đừng cúp máy.",
+    "**相关 (xiāngguān) = có liên quan.** Phía sau 相关 là một danh từ, cho biết liên quan tới việc gì: **相关负责人** (xiāngguān fùzérén, người phụ trách liên quan), **相关信息** (xiāngguān xìnxī, thông tin liên quan).",
+    "**由 (yóu) + người + làm gì = do ai làm.** 由他们帮您转接 (yóu tāmen bāng nín zhuǎnjiē) = do họ (lễ tân) chuyển máy giúp bạn.",
+    "**方便 có 2 nghĩa hay gặp.**\n- **Tiện, thuận tiện**; **方便 + động từ** = tiện làm gì: 方便接听电话 (fāngbiàn jiētīng diànhuà, tiện nghe máy), 方便时回电 (fāngbiàn shí huídiàn, gọi lại lúc tiện).\n- **Đi vệ sinh** (nói tế nhị): **我去方便一下。** (*Wǒ qù fāngbiàn yíxià.*: tôi đi vệ sinh một lát.)",
+    "**接电话 vs 接听电话**: cùng nghĩa là nghe máy, khác sắc thái.\n- **接电话** (jiē diànhuà): tự nhiên, dùng trong văn nói, giao tiếp hằng ngày.\n- **接听电话** (jiētīng diànhuà): trang trọng hơn. Nói với **đối tác làm ăn** thì nên dùng 接听电话.",
+    "**耽误 (dānwu) = làm lỡ, làm mất (thời gian, việc của ai).** Thường đi với **耽误时间** (dānwu shíjiān), **耽误工作** (dānwu gōngzuò), **耽误机会** (dānwu jīhuì). 就耽误您一分钟 (jiù dānwu nín yì fēnzhōng) = chỉ làm mất của anh/chị một phút thôi. Cô lưu ý: làm lỡ việc khác (vd lỡ chuyến bay) thì không dùng 耽误.",
+    "**订单进度** (dìngdān jìndù) = tiến độ đơn hàng; **定期更新** (dìngqī gēngxīn) = cập nhật định kỳ (theo một khoảng thời gian cố định).",
+    "**\"Lát nữa tôi gọi lại cho anh/chị\"** → dùng **回电** (huídiàn), không dùng 打电话 (dǎ diànhuà), vì mình gọi **lại**. Thay **一会儿** (yíhuìr) bằng **晚点** (wǎndiǎn) hoặc **稍后** (shāohòu):\n- 如果您现在不方便，我**晚点 / 稍后给您回电**。 *(câu này tôi viết lại theo ý cô)*\n*Rúguǒ nín xiànzài bù fāngbiàn, wǒ wǎndiǎn / shāohòu gěi nín huídiàn.*",
+    "**开发票** (kāi fāpiào) = xuất hóa đơn (**开** kāi = mở, xuất; **发票** fāpiào = hóa đơn). Nhờ \"khi nào tiện thì xuất hóa đơn cho chúng tôi\":\n- **把发票开一下** (bǎ fāpiào kāi yíxià): nhẹ nhàng, thân thiện, tự nhiên hơn. Nên dùng khi nhờ vả.\n- **给我开发票** (gěi wǒ kāi fāpiào): nghe hơi giống ra lệnh.\n- Ví dụ: 麻烦您方便时**把发票开一下**。 (*Máfan nín fāngbiàn shí bǎ fāpiào kāi yíxià.*) *(câu này tôi viết lại theo ý cô)*",
+    "**供应商 ≠ 供货商.**\n- **供应商** (gōngyìngshāng): **rộng hơn**. Có thể cung cấp nguyên liệu, thiết bị, sản phẩm, hoặc **dịch vụ** như logistics, phần mềm.\n- **供货商** (gōnghuòshāng): **hẹp hơn**, chỉ cung cấp **hàng hóa, vật tư, thành phẩm**. Không dùng cho dịch vụ, phần mềm.",
+    "**合格 (hégé) = hợp quy cách, đạt tiêu chuẩn.** 合格供应商 (hégé gōngyìngshāng) = nhà cung cấp đạt chuẩn.",
+    "**进一步** (jìn yí bù) = tiến thêm một bước, sâu hơn: 进一步了解 (jìn yí bù liǎojiě, tìm hiểu kỹ hơn).",
+    "**\"Nhà cung cấp này có uy tín rất tốt trên thị trường\"**: 这家供应商**在市场上信誉很好**。 (*Zhè jiā gōngyìngshāng zài shìchǎng shang xìnyù hěn hǎo.*) *(câu này tôi viết lại theo ý cô)*\n- Uy tín: **信誉** (xìnyù) hoặc **声誉** (shēngyù), dùng từ nào cũng được.\n- **市场上** (shìchǎng shang) = trên thị trường; **业内** (yènèi) = trong ngành, trong lĩnh vực này.",
+    "**知名度 ≠ 信誉.** **知名度** (zhīmíngdù) là **độ nổi tiếng**. **信誉 / 声誉** (xìnyù / shēngyù) là **uy tín**, được xác lập từ **chất lượng hoặc dịch vụ**. Nổi tiếng chưa chắc đã uy tín, nên phần lớn trường hợp **không thay thế cho nhau**.",
+    "**访客 (fǎngkè) = khách đến thăm, khách vãng lai** tới công ty hay nhà máy, không phải đến bàn công việc.\n- **访客证** (fǎngkèzhèng): thẻ hoặc giấy ra vào cho khách khi tham quan nhà máy, xí nghiệp.\n- **预约访客** (yùyuē fǎngkè): khách đã hẹn trước.\n- **访客量** (fǎngkèliàng): **lượng truy cập**, chỉ dùng trong **thương mại điện tử, marketing**: 这款产品的访客量很高。 (*Zhè kuǎn chǎnpǐn de fǎngkèliàng hěn gāo.*)",
+    "**登记** (dēngjì) = đăng ký (thông tin); **会议室** (huìyìshì) = phòng họp; **以免** (yǐmiǎn) = để tránh; **接待** (jiēdài) = tiếp đón.",
+    "**分机号码 ≠ 电话号码** (fēnjī hàomǎ / diànhuà hàomǎ). 分机号码 = số máy lẻ, số nội bộ. **转接分机** (zhuǎnjiē fēnjī) = chuyển tới số máy lẻ.",
+    "**拨打 vs 打电话.**\n- **打电话** (dǎ diànhuà): hành động gọi điện nói chung. Gọi cho ai: **给 + ai + 打电话** (gěi + ai + dǎ diànhuà).\n- **拨打** (bōdǎ): nhấn vào **thao tác bấm số, quay số**; hay dùng trong **văn viết, tình huống trang trọng** (gọi tổng đài, số dịch vụ). Sau 拨打 là **một con số hoặc một đường dây**: 拨打服务热线 (bōdǎ fúwù rèxiàn, gọi đường dây nóng), 拨打总机 (bōdǎ zǒngjī).\n- **热线** (rèxiàn) = đường dây nóng, hotline (热 rè = nóng, 线 xiàn = đường dây).\n- **再拨** (zài bō) = gọi lại lần nữa (trang trọng). **稍后再拨** (shāohòu zài bō) = lát nữa gọi lại. **留言** (liúyán) = để lại lời nhắn.",
+    "**在通话中** (zài tōnghuà zhōng) = đang trong một cuộc gọi khác.",
+    "**核对** (héduì) = đối chiếu; **总价** (zǒngjià) = tổng giá; **延后** (yánhòu) = dời lại, hoãn lại.",
+    "**占线 ≠ 战线** (cùng đọc zhànxiàn, dễ nhầm). Cô mở rộng: **战线** là \"tuyến đầu, mặt trận\", vd **业务战线** (yèwù zhànxiàn, tuyến đầu kinh doanh), không còn nghĩa máy bận. *(chữ Hán ở điểm này tôi suy ra từ lời giảng, cô không viết lên slide)*",
+    "**回电 giống 打电话**: gọi lại cho ai là **给 + ai + 回电** (gěi + ai + huídiàn).",
+    "**还在 (hái zài) = vẫn còn đang**, không phải \"đành phải\": 还在等他们的回电 (hái zài děng tāmen de huídiàn) = vẫn còn đang đợi họ gọi lại.",
+    "**对接人员 (duìjiē rényuán) = nhân sự phụ trách kết nối, đầu mối làm việc**, không phải \"nhân viên đối chiếu\". Dịch theo công việc của mình cũng được: nhân viên kết nối, người phụ trách liên hệ, đầu mối.",
+    "**咨询 (zīxún) lịch sự hơn 问 (wèn).** Thay vì 我想问一下 (wǒ xiǎng wèn yíxià), nói **我想咨询一下** (wǒ xiǎng zīxún yíxià, tôi muốn hỏi chút thông tin). 咨询 giống 问 nhưng cụ thể hơn: hỏi thông tin hoặc xin tư vấn về một vấn đề.",
+    "**询盘 (xúnpán) = yêu cầu báo giá**: **发送询盘** (fāsòng xúnpán, gửi yêu cầu báo giá), **收到询盘** (shōudào xúnpán, nhận yêu cầu báo giá).",
+    "**当时 ≠ 那时** (nhiều bạn nhầm).\n- **当时** (dāngshí): \"lúc đó\" **trong quá khứ**, khi kể lại chuyện đã qua: 当时我很害怕 (*dāngshí wǒ hěn hàipà*, lúc đó tôi rất sợ).\n- **那时** (nàshí): \"lúc đó\" **trong tương lai**: cuối năm gặp nhau, **那时**我教你们一些学中文的方法 (*nàshí wǒ jiāo nǐmen yìxiē xué Zhōngwén de fāngfǎ*). *(câu ví dụ tôi viết lại theo ý cô)*",
+    "**Đang gọi điện thì không nói 这是我的名片** (zhè shì wǒ de míngpiàn, đây là danh thiếp của tôi), vì không đưa danh thiếp qua điện thoại được. Nói đúng tình huống.",
+    "**Nhắc lại số điện thoại**: đọc số rõ ràng rồi **nhờ lễ tân đọc lại** để đối chiếu. Ví dụ câu cô chọn: 麻烦您跟我核对一下我刚读的电话号码。 (*Máfan nín gēn wǒ héduì yíxià wǒ gāng dú de diànhuà hàomǎ.*)",
+    "**Được gọi lại thì cảm ơn và nói ngay mục đích**: 感谢您给我回电话…… (*gǎnxiè nín gěi wǒ huí diànhuà…*) rồi nói rõ gọi đến để làm gì.",
+    "**推销电话** (tuīxiāo diànhuà) = **cuộc gọi chào hàng, làm phiền**. Bên kia nghe ra là chào hàng sẽ cúp máy ngay; gọi tiếp có thể bị cho vào danh sách đen. Vì vậy phải nói rõ mình là **nhà cung cấp**, có mục đích hợp tác cụ thể.",
+    "**离职** (lízhí) = nghỉ việc; **负责人换了** (fùzérén huàn le) = đã đổi người phụ trách. Khi đó hỏi **现在由谁负责？** (*xiànzài yóu shéi fùzé?*) rồi nhờ chuyển máy.",
+    "**联系方式** (liánxì fāngshì) = cách liên lạc. Có thể là **Zalo**, **微信** (Wēixìn, WeChat) hoặc **电话号码** (diànhuà hàomǎ)."
+  ],
+  "comparisons": [
+    {
+      "title": "So sánh 打电话 và 拨打",
+      "head": [
+        "",
+        "打电话",
+        "拨打"
+      ],
+      "rows": [
+        [
+          "Pinyin",
+          "dǎ diànhuà",
+          "bōdǎ"
+        ],
+        [
+          "Nghĩa",
+          "gọi điện (hành động chung)",
+          "bấm số, quay số để gọi"
+        ],
+        [
+          "Sắc thái",
+          "văn nói, hằng ngày",
+          "văn viết, trang trọng (thông báo, tổng đài, dịch vụ)"
+        ],
+        [
+          "Theo sau là",
+          "không có tân ngữ là người; người đứng trước: 给 + ai + 打电话 (gěi + ai + dǎ diànhuà)",
+          "một con số hoặc một đường dây: 拨打总机, 拨打服务热线, 拨打199 (bōdǎ zǒngjī, bōdǎ fúwù rèxiàn, bōdǎ yāo jiǔ jiǔ)"
+        ],
+        [
+          "Câu mẫu",
+          "我明天再给他打电话。 (Wǒ míngtiān zài gěi tā dǎ diànhuà.)",
+          "如果电话占线，您可以稍后再拨。 (Rúguǒ diànhuà zhànxiàn, nín kěyǐ shāohòu zài bō.)"
+        ]
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "title": "Bài khóa (一): chuyển máy thành công",
+      "lines": [
+        {
+          "who": "A · 前台",
+          "hanzi": "您好，这里是南方公司，我是前台小张。请问有什么可以帮您？",
+          "pinyin": "Nín hǎo, zhèlǐ shì Nánfāng gōngsī, wǒ shì qiántái Xiǎo Zhāng. Qǐngwèn yǒu shénme kěyǐ bāng nín?",
+          "hl": []
+        },
+        {
+          "who": "B · 阿美",
+          "hanzi": "您好！我是越南龙升公司的阿美。请问贵公司哪位负责原材料采购呢？我想联系一下贵公司的负责人。",
+          "pinyin": "Nín hǎo! Wǒ shì Yuènán Lóngshēng gōngsī de Āměi. Qǐngwèn guì gōngsī nǎ wèi fùzé yuáncáiliào cǎigòu ne? Wǒ xiǎng liánxì yíxià guì gōngsī de fùzérén.",
+          "hl": [
+            "请问贵公司哪位负责原材料采购呢？",
+            "联系",
+            "负责人"
+          ]
+        },
+        {
+          "who": "A",
+          "hanzi": "原材料采购是由采购部的范经理负责的。他是这方面的负责人。请问您有什么事吗？",
+          "pinyin": "Yuáncáiliào cǎigòu shì yóu cǎigòubù de Fàn jīnglǐ fùzé de. Tā shì zhè fāngmiàn de fùzérén. Qǐngwèn nín yǒu shénme shì ma?",
+          "hl": [
+            "由",
+            "负责"
+          ]
+        },
+        {
+          "who": "B",
+          "hanzi": "我们公司主要销售橡胶原材料，我想跟范经理进行初步对接，看看有没有合作的机会？麻烦您帮我转接一下分机，谢谢！",
+          "pinyin": "Wǒmen gōngsī zhǔyào xiāoshòu xiàngjiāo yuáncáiliào, wǒ xiǎng gēn Fàn jīnglǐ jìnxíng chūbù duìjiē, kànkan yǒu méiyǒu hézuò de jīhuì? Máfan nín bāng wǒ zhuǎnjiē yíxià fēnjī, xièxie!",
+          "hl": [
+            "销售",
+            "初步对接",
+            "合作的机会",
+            "麻烦您帮我转接一下分机"
+          ]
+        },
+        {
+          "who": "A",
+          "hanzi": "好的，我马上帮您转接范经理的分机。请稍等。分机已经转过去了。范经理会直接跟您洽谈。",
+          "pinyin": "Hǎo de, wǒ mǎshàng bāng nín zhuǎnjiē Fàn jīnglǐ de fēnjī. Qǐng shāo děng. Fēnjī yǐjīng zhuǎn guòqu le. Fàn jīnglǐ huì zhíjiē gēn nín qiàtán.",
+          "hl": [
+            "转接",
+            "分机",
+            "洽谈"
+          ]
+        },
+        {
+          "who": "B",
+          "hanzi": "太感谢了！",
+          "pinyin": "Tài gǎnxiè le!",
+          "hl": []
+        },
+        {
+          "who": "A",
+          "hanzi": "不客气！",
+          "pinyin": "Bú kèqi!",
+          "hl": []
+        }
+      ]
+    },
+    {
+      "title": "Bài khóa (二): máy bận, để lại liên lạc",
+      "lines": [
+        {
+          "who": "A · 前台",
+          "hanzi": "您好，这里是南方公司，我是前台小张。请问有什么可以帮您？",
+          "pinyin": "Nín hǎo, zhèlǐ shì Nánfāng gōngsī, wǒ shì qiántái Xiǎo Zhāng. Qǐngwèn yǒu shénme kěyǐ bāng nín?",
+          "hl": []
+        },
+        {
+          "who": "B · 阿美",
+          "hanzi": "您好！我是越南龙升公司的阿美。请问贵公司哪位负责原材料采购呢？",
+          "pinyin": "Nín hǎo! Wǒ shì Yuènán Lóngshēng gōngsī de Āměi. Qǐngwèn guì gōngsī nǎ wèi fùzé yuáncáiliào cǎigòu ne?",
+          "hl": [
+            "请问贵公司哪位负责原材料采购呢？"
+          ]
+        },
+        {
+          "who": "A",
+          "hanzi": "原材料采购是由采购部的范经理负责的。请问您有什么事吗？",
+          "pinyin": "Yuáncáiliào cǎigòu shì yóu cǎigòubù de Fàn jīnglǐ fùzé de. Qǐngwèn nín yǒu shénme shì ma?",
+          "hl": []
+        },
+        {
+          "who": "B",
+          "hanzi": "我们公司是专业的橡胶原材料供应商，主要销售橡胶产品。想跟范经理了解一下贵公司的采购需求。麻烦您帮我转接一下分机，谢谢！",
+          "pinyin": "Wǒmen gōngsī shì zhuānyè de xiàngjiāo yuáncáiliào gōngyìngshāng, zhǔyào xiāoshòu xiàngjiāo chǎnpǐn. Xiǎng gēn Fàn jīnglǐ liǎojiě yíxià guì gōngsī de cǎigòu xūqiú. Máfan nín bāng wǒ zhuǎnjiē yíxià fēnjī, xièxie!",
+          "hl": [
+            "供应商",
+            "了解",
+            "采购需求",
+            "麻烦您帮我转接一下分机"
+          ]
+        },
+        {
+          "who": "A",
+          "hanzi": "好的，请稍等，我帮您转接……（响铃）……不好意思，张经理的分机占线了。",
+          "pinyin": "Hǎo de, qǐng shāo děng, wǒ bāng nín zhuǎnjiē…… (xiǎng líng)…… bù hǎoyìsi, Zhāng jīnglǐ de fēnjī zhànxiàn le.",
+          "hl": [
+            "分机占线"
+          ]
+        },
+        {
+          "who": "B",
+          "hanzi": "好的，没关系。那我留个联系方式，请他方便时给我回个电话好吗？",
+          "pinyin": "Hǎo de, méi guānxi. Nà wǒ liú ge liánxì fāngshì, qǐng tā fāngbiàn shí gěi wǒ huí ge diànhuà hǎo ma?",
+          "hl": [
+            "联系方式",
+            "请他方便时给我回个电话"
+          ]
+        },
+        {
+          "who": "A",
+          "hanzi": "没问题，请说一下您的联系方式，我帮您转告张经理。",
+          "pinyin": "Méi wèntí, qǐng shuō yíxià nín de liánxì fāngshì, wǒ bāng nín zhuǎngào Zhāng jīnglǐ.",
+          "hl": [
+            "转告"
+          ]
+        },
+        {
+          "who": "B",
+          "hanzi": "我的微信号是84919774869。谢谢您！再见！",
+          "pinyin": "Wǒ de wēixìnhào shì bā sì jiǔ yāo jiǔ qī qī sì bā liù jiǔ. Xièxie nín! Zàijiàn!",
+          "hl": []
+        },
+        {
+          "who": "A",
+          "hanzi": "好的，已经记下了。等会我会告诉他。不客气！再见！",
+          "pinyin": "Hǎo de, yǐjīng jì xià le. Děng huì wǒ huì gàosu tā. Bú kèqi! Zàijiàn!",
+          "hl": []
+        }
+      ]
+    }
+  ]
+}

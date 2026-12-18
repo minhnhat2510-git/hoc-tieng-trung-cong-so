@@ -1,0 +1,1013 @@
+{
+  "id": "b6-2",
+  "lesson": 6,
+  "session": 2,
+  "date": "2026-12-16",
+  "title": "交换联系方式",
+  "titlePinyin": "Jiāohuàn liánxì fāngshì",
+  "titleVi": "Trao đổi thông tin liên lạc",
+  "topic": "gửi tài liệu, nhắc kiểm tra và theo dõi phản hồi (发送资料并跟进 fāsòng zīliào bìng gēnjìn)",
+  "vocab": [
+    {
+      "hanzi": "发送",
+      "pinyin": "fāsòng",
+      "vi": "gửi đi (trang trọng)",
+      "colloc": [
+        {
+          "hanzi": "发送资料",
+          "pinyin": "fāsòng zīliào",
+          "star": false
+        },
+        {
+          "hanzi": "发送邮件",
+          "pinyin": "fāsòng yóujiàn",
+          "star": true
+        },
+        {
+          "hanzi": "发送报价单",
+          "pinyin": "fāsòng bàojiàdān",
+          "star": true
+        }
+      ]
+    },
+    {
+      "hanzi": "收到",
+      "pinyin": "shōudào",
+      "vi": "nhận được",
+      "colloc": [
+        {
+          "hanzi": "收到文件",
+          "pinyin": "shōudào wénjiàn",
+          "star": false
+        },
+        {
+          "hanzi": "收到邮件",
+          "pinyin": "shōudào yóujiàn",
+          "star": false
+        },
+        {
+          "hanzi": "收到通知",
+          "pinyin": "shōudào tōngzhī",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "附件",
+      "pinyin": "fùjiàn",
+      "vi": "tệp đính kèm",
+      "colloc": [
+        {
+          "hanzi": "查看附件",
+          "pinyin": "chákàn fùjiàn",
+          "star": false
+        },
+        {
+          "hanzi": "添加附件",
+          "pinyin": "tiānjiā fùjiàn",
+          "star": true
+        },
+        {
+          "hanzi": "下载附件",
+          "pinyin": "xiàzài fùjiàn",
+          "star": true
+        },
+        {
+          "hanzi": "发附件",
+          "pinyin": "fā fùjiàn",
+          "star": true
+        },
+        {
+          "hanzi": "附件打不开",
+          "pinyin": "fùjiàn dǎ bu kāi",
+          "star": true
+        }
+      ]
+    },
+    {
+      "hanzi": "抄送",
+      "pinyin": "chāosòng",
+      "vi": "gửi bản sao (CC)",
+      "colloc": [
+        {
+          "hanzi": "抄送项目组",
+          "pinyin": "chāosòng xiàngmùzǔ",
+          "star": false
+        },
+        {
+          "hanzi": "抄送给……",
+          "pinyin": "chāosòng gěi …",
+          "star": false
+        },
+        {
+          "hanzi": "同时抄送",
+          "pinyin": "tóngshí chāosòng",
+          "star": true
+        }
+      ]
+    },
+    {
+      "hanzi": "查收",
+      "pinyin": "cháshōu",
+      "vi": "kiểm tra và nhận",
+      "colloc": [
+        {
+          "hanzi": "请查收",
+          "pinyin": "qǐng cháshōu",
+          "star": false
+        },
+        {
+          "hanzi": "查收邮件",
+          "pinyin": "cháshōu yóujiàn",
+          "star": false
+        },
+        {
+          "hanzi": "及时查收",
+          "pinyin": "jíshí cháshōu",
+          "star": false
+        },
+        {
+          "hanzi": "请注意查收",
+          "pinyin": "qǐng zhùyì cháshōu",
+          "star": true
+        }
+      ]
+    },
+    {
+      "hanzi": "提醒",
+      "pinyin": "tíxǐng",
+      "vi": "nhắc nhở",
+      "colloc": [
+        {
+          "hanzi": "A提醒B",
+          "pinyin": "A tíxǐng B",
+          "star": false
+        },
+        {
+          "hanzi": "提醒一下",
+          "pinyin": "tíxǐng yíxià",
+          "star": true
+        },
+        {
+          "hanzi": "温馨提醒",
+          "pinyin": "wēnxīn tíxǐng",
+          "star": true
+        }
+      ]
+    },
+    {
+      "hanzi": "保持",
+      "pinyin": "bǎochí",
+      "vi": "duy trì, giữ",
+      "colloc": [
+        {
+          "hanzi": "保持联系",
+          "pinyin": "bǎochí liánxì",
+          "star": false
+        },
+        {
+          "hanzi": "保持沟通",
+          "pinyin": "bǎochí gōutōng",
+          "star": false
+        },
+        {
+          "hanzi": "保持信息畅通",
+          "pinyin": "bǎochí xìnxī chàngtōng",
+          "star": false
+        }
+      ]
+    }
+  ],
+  "extra": [
+    {
+      "hanzi": "请问怎么称呼您？",
+      "pinyin": "Qǐngwèn zěnme chēnghu nín?",
+      "vi": "Xin hỏi tôi xưng hô với anh thế nào? (lịch sự hơn hỏi tên)",
+      "colloc": []
+    },
+    {
+      "hanzi": "负责销售",
+      "pinyin": "fùzé xiāoshòu",
+      "vi": "phụ trách bán hàng. Không nói 负责销售员 (fùzé xiāoshòuyuán)",
+      "colloc": []
+    },
+    {
+      "hanzi": "这次我们联系是因为想合作",
+      "pinyin": "zhè cì wǒmen liánxì shì yīnwèi xiǎng hézuò",
+      "vi": "Lần này chúng tôi liên hệ vì muốn hợp tác. Đang gọi điện thì không nói 开会 (kāihuì)",
+      "colloc": []
+    },
+    {
+      "hanzi": "请您通过一下",
+      "pinyin": "qǐng nín tōngguò yíxià",
+      "vi": "Mời anh chấp nhận kết bạn (nói sau khi quét mã QR)",
+      "colloc": []
+    },
+    {
+      "hanzi": "仓库",
+      "pinyin": "cāngkù",
+      "vi": "kho",
+      "colloc": []
+    },
+    {
+      "hanzi": "预定的货物",
+      "pinyin": "yùdìng de huòwù",
+      "vi": "hàng hóa đặt trước",
+      "colloc": []
+    },
+    {
+      "hanzi": "一批",
+      "pinyin": "yì pī",
+      "vi": "một lô (lượng từ của 货物 huòwù)",
+      "colloc": []
+    },
+    {
+      "hanzi": "指定的地址",
+      "pinyin": "zhǐdìng de dìzhǐ",
+      "vi": "địa chỉ được chỉ định",
+      "colloc": []
+    },
+    {
+      "hanzi": "合同条款",
+      "pinyin": "hétong tiáokuǎn",
+      "vi": "điều khoản hợp đồng",
+      "colloc": []
+    },
+    {
+      "hanzi": "仔细阅读",
+      "pinyin": "zǐxì yuèdú",
+      "vi": "đọc kỹ",
+      "colloc": []
+    },
+    {
+      "hanzi": "整理",
+      "pinyin": "zhěnglǐ",
+      "vi": "sắp xếp, tổng hợp",
+      "colloc": []
+    },
+    {
+      "hanzi": "供应商",
+      "pinyin": "gōngyìngshāng",
+      "vi": "nhà cung ứng",
+      "colloc": []
+    },
+    {
+      "hanzi": "财务",
+      "pinyin": "cáiwù",
+      "vi": "(bộ phận) tài vụ, kế toán",
+      "colloc": []
+    },
+    {
+      "hanzi": "发票",
+      "pinyin": "fāpiào",
+      "vi": "hóa đơn",
+      "colloc": []
+    },
+    {
+      "hanzi": "上传",
+      "pinyin": "shàngchuán",
+      "vi": "tải lên",
+      "colloc": []
+    },
+    {
+      "hanzi": "项目组",
+      "pinyin": "xiàngmùzǔ",
+      "vi": "tổ dự án",
+      "colloc": []
+    },
+    {
+      "hanzi": "各自",
+      "pinyin": "gèzì",
+      "vi": "từng bên, bên nào bên nấy",
+      "colloc": []
+    },
+    {
+      "hanzi": "法务部门",
+      "pinyin": "fǎwù bùmén",
+      "vi": "bộ phận pháp chế",
+      "colloc": []
+    },
+    {
+      "hanzi": "交期",
+      "pinyin": "jiāoqī",
+      "vi": "thời hạn giao hàng",
+      "colloc": []
+    },
+    {
+      "hanzi": "需求变化",
+      "pinyin": "xūqiú biànhuà",
+      "vi": "thay đổi trong nhu cầu",
+      "colloc": []
+    },
+    {
+      "hanzi": "重发",
+      "pinyin": "chóng fā",
+      "vi": "gửi lại",
+      "colloc": []
+    },
+    {
+      "hanzi": "约定下一步",
+      "pinyin": "yuēdìng xià yí bù",
+      "vi": "hẹn bước tiếp theo",
+      "colloc": []
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-kgrc3u",
+      "hanzi": "我今天下午给您发送资料。",
+      "pinyin": "Wǒ jīntiān xiàwǔ gěi nín fāsòng zīliào.",
+      "vi": "Chiều nay tôi sẽ gửi tài liệu cho anh.",
+      "hl": [
+        "给您发送资料"
+      ],
+      "word": "发送",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1wqfjyy",
+      "hanzi": "你确认一下，昨天发送的产品样品客户那边有没有收到？",
+      "pinyin": "Nǐ quèrèn yíxià, zuótiān fāsòng de chǎnpǐn yàngpǐn kèhù nàbiān yǒu méiyǒu shōudào?",
+      "vi": "Bạn xác nhận lại xem hàng mẫu gửi hôm qua bên khách đã nhận được chưa.",
+      "hl": [
+        "发送",
+        "收到"
+      ],
+      "word": "发送",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1e1ui3j",
+      "hanzi": "仓库今天下午会把这批预定的货物发送到客户指定的地址。",
+      "pinyin": "Cāngkù jīntiān xiàwǔ huì bǎ zhè pī yùdìng de huòwù fāsòng dào kèhù zhǐdìng de dìzhǐ.",
+      "vi": "Chiều nay kho sẽ gửi lô hàng đặt trước này đến địa chỉ khách chỉ định.",
+      "hl": [
+        "把",
+        "发送到"
+      ],
+      "word": "发送",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1o1izez",
+      "hanzi": "请问您收到文件了吗？附件里有最新的报价单。",
+      "pinyin": "Qǐngwèn nín shōudào wénjiàn le ma? Fùjiàn li yǒu zuìxīn de bàojiàdān.",
+      "vi": "Xin hỏi anh đã nhận được tài liệu chưa? Trong tệp đính kèm có báo giá mới nhất.",
+      "hl": [
+        "收到文件"
+      ],
+      "word": "收到",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-b7xmrz",
+      "hanzi": "我们已经收到邮件了，正在仔细阅读合同条款。",
+      "pinyin": "Wǒmen yǐjīng shōudào yóujiàn le, zhèngzài zǐxì yuèdú hétong tiáokuǎn.",
+      "vi": "Chúng tôi đã nhận được email, đang đọc kỹ các điều khoản hợp đồng.",
+      "hl": [
+        "收到邮件"
+      ],
+      "word": "收到",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1lva26c",
+      "hanzi": "你发的会议通知我已经收到，当天我会提前15分钟到场。",
+      "pinyin": "Nǐ fā de huìyì tōngzhī wǒ yǐjīng shōudào, dàngtiān wǒ huì tíqián shíwǔ fēnzhōng dàochǎng.",
+      "vi": "Thông báo họp bạn gửi tôi đã nhận, hôm đó tôi sẽ có mặt trước 15 phút.",
+      "hl": [
+        "收到"
+      ],
+      "word": "收到",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-zusa5o",
+      "hanzi": "详细的参数和报价请您查看附件。",
+      "pinyin": "Xiángxì de cānshù hé bàojià qǐng nín chákàn fùjiàn.",
+      "vi": "Thông số và báo giá chi tiết mời anh xem tệp đính kèm.",
+      "hl": [
+        "查看附件"
+      ],
+      "word": "附件",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-d961xk",
+      "hanzi": "请打开附件查看，里面是我们整理好的供应商资质材料。",
+      "pinyin": "Qǐng dǎkāi fùjiàn chákàn, lǐmiàn shì wǒmen zhěnglǐ hǎo de gōngyìngshāng zīzhì cáiliào.",
+      "vi": "Mời mở tệp đính kèm để xem, bên trong là hồ sơ năng lực nhà cung ứng chúng tôi đã tổng hợp xong.",
+      "hl": [
+        "打开附件"
+      ],
+      "word": "附件",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1teze0i",
+      "hanzi": "财务要求所有报销申请，都要把发票照片作为附件上传。",
+      "pinyin": "Cáiwù yāoqiú suǒyǒu bàoxiāo shēnqǐng, dōu yào bǎ fāpiào zhàopiàn zuòwéi fùjiàn shàngchuán.",
+      "vi": "Bộ phận tài vụ yêu cầu mọi đề nghị thanh toán đều phải tải ảnh hóa đơn lên dưới dạng tệp đính kèm.",
+      "hl": [
+        "作为附件上传"
+      ],
+      "word": "附件",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-k6v6q",
+      "hanzi": "收到客户的需求邮件后，请第一时间抄送项目组的所有成员。",
+      "pinyin": "Shōudào kèhù de xūqiú yóujiàn hòu, qǐng dì yī shíjiān chāosòng xiàngmùzǔ de suǒyǒu chéngyuán.",
+      "vi": "Sau khi nhận email yêu cầu của khách, hãy CC ngay cho tất cả thành viên tổ dự án.",
+      "hl": [
+        "第一时间抄送"
+      ],
+      "word": "抄送",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-j436ym",
+      "hanzi": "确认好线下展会的安排后，把通知抄送所有参与筹备的同事。",
+      "pinyin": "Quèrèn hǎo xiànxià zhǎnhuì de ānpái hòu, bǎ tōngzhī chāosòng suǒyǒu cānyù chóubèi de tóngshì.",
+      "vi": "Sau khi chốt lịch hội chợ trực tiếp, hãy CC thông báo cho tất cả đồng nghiệp tham gia công tác chuẩn bị.",
+      "hl": [
+        "抄送"
+      ],
+      "word": "抄送",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1gx50d",
+      "hanzi": "关于合同细节的沟通邮件，双方都要抄送各自的法务部门。",
+      "pinyin": "Guānyú hétong xìjié de gōutōng yóujiàn, shuāngfāng dōu yào chāosòng gèzì de fǎwù bùmén.",
+      "vi": "Với các email trao đổi chi tiết hợp đồng, hai bên đều phải CC cho bộ phận pháp chế của bên mình.",
+      "hl": [
+        "抄送"
+      ],
+      "word": "抄送",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1kvxhe6",
+      "hanzi": "报价单已发到您的邮箱了，请查收。",
+      "pinyin": "Bàojiàdān yǐ fā dào nín de yóuxiāng le, qǐng cháshōu.",
+      "vi": "Báo giá đã gửi đến hộp thư của anh, mời anh kiểm tra.",
+      "hl": [
+        "请查收"
+      ],
+      "word": "查收",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-a243t7",
+      "hanzi": "我们已经把修改后的合同发给您，请查收并确认一下。",
+      "pinyin": "Wǒmen yǐjīng bǎ xiūgǎi hòu de hétong fā gěi nín, qǐng cháshōu bìng quèrèn yíxià.",
+      "vi": "Chúng tôi đã gửi anh bản hợp đồng sau khi sửa, mời anh kiểm tra và xác nhận.",
+      "hl": [
+        "请查收并确认一下"
+      ],
+      "word": "查收",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-vb3w91",
+      "hanzi": "相关文件已经发送到您的邮箱，请及时查收，以免影响后续工作。",
+      "pinyin": "Xiāngguān wénjiàn yǐjīng fāsòng dào nín de yóuxiāng, qǐng jíshí cháshōu, yǐmiǎn yǐngxiǎng hòuxù gōngzuò.",
+      "vi": "Tài liệu liên quan đã gửi đến hộp thư của anh, mời kiểm tra kịp thời để tránh ảnh hưởng công việc tiếp theo.",
+      "hl": [
+        "请及时查收"
+      ],
+      "word": "查收",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1ke3uwu",
+      "hanzi": "请提醒我明天给客户发报价单。",
+      "pinyin": "Qǐng tíxǐng wǒ míngtiān gěi kèhù fā bàojiàdān.",
+      "vi": "Hãy nhắc tôi ngày mai gửi báo giá cho khách.",
+      "hl": [
+        "提醒我"
+      ],
+      "word": "提醒",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1oqs3ya",
+      "hanzi": "我发完邮件后会发个微信提醒对方查收。",
+      "pinyin": "Wǒ fāwán yóujiàn hòu huì fā ge Wēixìn tíxǐng duìfāng cháshōu.",
+      "vi": "Gửi email xong tôi sẽ nhắn WeChat nhắc bên kia kiểm tra.",
+      "hl": [
+        "提醒对方查收"
+      ],
+      "word": "提醒",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-y78p7v",
+      "hanzi": "为了避免影响交期，我们需要提前提醒供应商安排生产。",
+      "pinyin": "Wèile bìmiǎn yǐngxiǎng jiāoqī, wǒmen xūyào tíqián tíxǐng gōngyìngshāng ānpái shēngchǎn.",
+      "vi": "Để tránh ảnh hưởng thời hạn giao hàng, chúng ta cần nhắc trước nhà cung ứng sắp xếp sản xuất.",
+      "hl": [
+        "提前提醒"
+      ],
+      "word": "提醒",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-175utt9",
+      "hanzi": "我们会和客户保持联系，及时了解他们的需求变化。",
+      "pinyin": "Wǒmen huì hé kèhù bǎochí liánxì, jíshí liǎojiě tāmen de xūqiú biànhuà.",
+      "vi": "Chúng tôi sẽ giữ liên lạc với khách, kịp thời nắm những thay đổi trong nhu cầu của họ.",
+      "hl": [
+        "保持联系"
+      ],
+      "word": "保持",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-ks2qgk",
+      "hanzi": "为了保证项目顺利进行，双方需要保持密切沟通。",
+      "pinyin": "Wèile bǎozhèng xiàngmù shùnlì jìnxíng, shuāngfāng xūyào bǎochí mìqiè gōutōng.",
+      "vi": "Để bảo đảm dự án tiến hành thuận lợi, hai bên cần giữ trao đổi chặt chẽ.",
+      "hl": [
+        "保持密切沟通"
+      ],
+      "word": "保持",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-mo21o5",
+      "hanzi": "如果订单有任何变化，请及时通知我们，并保持信息畅通。",
+      "pinyin": "Rúguǒ dìngdān yǒu rènhé biànhuà, qǐng jíshí tōngzhī wǒmen, bìng bǎochí xìnxī chàngtōng.",
+      "vi": "Nếu đơn hàng có bất kỳ thay đổi nào, hãy kịp thời báo chúng tôi và giữ thông tin thông suốt.",
+      "hl": [
+        "保持信息畅通"
+      ],
+      "word": "保持",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1f98tzp",
+      "hanzi": "我们会把产品目录和详细介绍发给您，您可以先了解一下。",
+      "pinyin": "Wǒmen huì bǎ chǎnpǐn mùlù hé xiángxì jièshào fā gěi nín, nín kěyǐ xiān liǎojiě yíxià.",
+      "vi": "Chúng tôi sẽ gửi catalogue và bản giới thiệu chi tiết cho anh, anh có thể tìm hiểu trước.",
+      "hl": [
+        "把产品目录和详细介绍发给您"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-1ydlstn",
+      "hanzi": "您确认产品数量以后，我再把最新的报价发给您。",
+      "pinyin": "Nín quèrèn chǎnpǐn shùliàng yǐhòu, wǒ zài bǎ zuìxīn de bàojià fā gěi nín.",
+      "vi": "Sau khi anh xác nhận số lượng, tôi sẽ gửi anh báo giá mới nhất.",
+      "hl": [
+        "把最新的报价发给您"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-1jb2nay",
+      "hanzi": "请您确认一下收货地址，我们会把样品寄给您。",
+      "pinyin": "Qǐng nín quèrèn yíxià shōuhuò dìzhǐ, wǒmen huì bǎ yàngpǐn jì gěi nín.",
+      "vi": "Mời anh xác nhận địa chỉ nhận hàng, chúng tôi sẽ gửi hàng mẫu cho anh.",
+      "hl": [
+        "把样品寄给您"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-17stj3y",
+      "hanzi": "你们大锅的产品目录能发给我看看吗？",
+      "pinyin": "Nǐmen dàguō de chǎnpǐn mùlù néng fā gěi wǒ kànkan ma?",
+      "vi": "",
+      "hl": [
+        "发给我"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-1g92uao",
+      "hanzi": "没问题，我五分钟以内把产品目录发到您的邮箱，发完在微信上提醒您查收。",
+      "pinyin": "Méi wèntí, wǒ wǔ fēnzhōng yǐnèi bǎ chǎnpǐn mùlù fā dào nín de yóuxiāng, fāwán zài Wēixìn shang tíxǐng nín cháshōu.",
+      "vi": "",
+      "hl": [
+        "把产品目录发到您的邮箱"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-eh330z",
+      "hanzi": "添加微信后，请您把电子名片发送给我。",
+      "pinyin": "Tiānjiā Wēixìn hòu, qǐng nín bǎ diànzǐ míngpiàn fāsòng gěi wǒ.",
+      "vi": "Sau khi kết bạn WeChat, vui lòng gửi cho tôi danh thiếp điện tử của bạn nhé.",
+      "hl": [
+        "电子名片发送给我"
+      ],
+      "word": null,
+      "group": "Câu cô cho dịch trong giờ"
+    },
+    {
+      "id": "s-g4n1yn",
+      "hanzi": "我已经把产品资料发送到您的邮箱了，请您查收。",
+      "pinyin": "Wǒ yǐjīng bǎ chǎnpǐn zīliào fāsòng dào nín de yóuxiāng le, qǐng nín cháshōu.",
+      "vi": "Tôi đã gửi tài liệu sản phẩm vào email của ngài rồi, mời ngài kiểm tra.",
+      "hl": [
+        "把产品资料发送到您的邮箱"
+      ],
+      "word": null,
+      "group": "Câu cô cho dịch trong giờ"
+    },
+    {
+      "id": "s-anfj33",
+      "hanzi": "这份附件不能下载，麻烦您重发一遍。",
+      "pinyin": "Zhè fèn fùjiàn bù néng xiàzài, máfan nín chóng fā yí biàn.",
+      "vi": "Tệp đính kèm này không tải xuống được, phiền bạn gửi lại cho tôi.",
+      "hl": [
+        "不能下载",
+        "重发一遍"
+      ],
+      "word": null,
+      "group": "Câu cô cho dịch trong giờ"
+    },
+    {
+      "id": "s-qss7b3",
+      "hanzi": "不好意思，我刚才忘记添加附件了。我重新发一遍，麻烦您查看附件。",
+      "pinyin": "Bù hǎoyìsi, wǒ gāngcái wàngjì tiānjiā fùjiàn le. Wǒ chóngxīn fā yí biàn, máfan nín chákàn fùjiàn.",
+      "vi": "Ngại quá, khi nãy tôi quên đính kèm tệp. Tôi gửi lại một lần nữa, mời bạn xem tệp đính kèm.",
+      "hl": [
+        "忘记添加附件",
+        "查看附件"
+      ],
+      "word": null,
+      "group": "Câu cô cho dịch trong giờ"
+    },
+    {
+      "id": "s-m64jjb",
+      "hanzi": "您发的附件，我们这边打不开。",
+      "pinyin": "Nín fā de fùjiàn, wǒmen zhèbiān dǎ bu kāi.",
+      "vi": "Tệp anh gửi, bên chúng tôi không mở được.",
+      "hl": [
+        "打不开"
+      ],
+      "word": null,
+      "group": "Câu cô cho dịch trong giờ"
+    },
+    {
+      "id": "s-y0cgkd",
+      "hanzi": "给客户发送报价单时，请您同时抄送给王经理。",
+      "pinyin": "Gěi kèhù fāsòng bàojiàdān shí, qǐng nín tóngshí chāosòng gěi Wáng jīnglǐ.",
+      "vi": "Khi gửi báo giá cho khách hàng, vui lòng đồng thời CC cho giám đốc Vương.",
+      "hl": [
+        "同时抄送给王经理"
+      ],
+      "word": null,
+      "group": "Câu cô cho dịch trong giờ"
+    },
+    {
+      "id": "s-u861ti",
+      "hanzi": "麻烦您提醒我把这份报价单抄送给王经理。",
+      "pinyin": "Máfan nín tíxǐng wǒ bǎ zhè fèn bàojiàdān chāosòng gěi Wáng jīnglǐ.",
+      "vi": "Phiền bạn nhắc tôi CC bản báo giá này cho giám đốc Vương nhé.",
+      "hl": [
+        "提醒我把",
+        "抄送给王经理"
+      ],
+      "word": null,
+      "group": "Câu cô cho dịch trong giờ"
+    },
+    {
+      "id": "s-1dwqjhg",
+      "hanzi": "请问您收到邮件了吗？",
+      "pinyin": "Qǐngwèn nín shōudào yóujiàn le ma?",
+      "vi": "",
+      "hl": [
+        "收到"
+      ],
+      "word": null,
+      "group": "Bài tập nhỏ 小练习 (xiǎo liànxí)"
+    },
+    {
+      "id": "s-1b36uty",
+      "hanzi": "报价单在附件里。",
+      "pinyin": "Bàojiàdān zài fùjiàn li.",
+      "vi": "",
+      "hl": [
+        "附件"
+      ],
+      "word": null,
+      "group": "Bài tập nhỏ 小练习 (xiǎo liànxí)"
+    },
+    {
+      "id": "s-1yqdwxm",
+      "hanzi": "请发送资料，同时抄送给黄经理。",
+      "pinyin": "Qǐng fāsòng zīliào, tóngshí chāosòng gěi Huáng jīnglǐ.",
+      "vi": "",
+      "hl": [
+        "发送",
+        "抄送"
+      ],
+      "word": null,
+      "group": "Bài tập nhỏ 小练习 (xiǎo liànxí)"
+    },
+    {
+      "id": "s-1jyaaki",
+      "hanzi": "报价单已经发了，请查收。",
+      "pinyin": "Bàojiàdān yǐjīng fā le, qǐng cháshōu.",
+      "vi": "",
+      "hl": [
+        "查收"
+      ],
+      "word": null,
+      "group": "Bài tập nhỏ 小练习 (xiǎo liànxí)"
+    },
+    {
+      "id": "s-1c4s3rh",
+      "hanzi": "请提醒我明天发邮件。",
+      "pinyin": "Qǐng tíxǐng wǒ míngtiān fā yóujiàn.",
+      "vi": "",
+      "hl": [
+        "提醒"
+      ],
+      "word": null,
+      "group": "Bài tập nhỏ 小练习 (xiǎo liànxí)"
+    },
+    {
+      "id": "s-7ed4ju",
+      "hanzi": "我们会和客户保持联系。",
+      "pinyin": "Wǒmen huì hé kèhù bǎochí liánxì.",
+      "vi": "",
+      "hl": [
+        "保持"
+      ],
+      "word": null,
+      "group": "Bài tập nhỏ 小练习 (xiǎo liànxí)"
+    },
+    {
+      "id": "s-4b48zy",
+      "hanzi": "名片右下角印有公司官微的微信二维码。",
+      "pinyin": "Míngpiàn yòuxiàjiǎo yìnyǒu gōngsī guānwēi de Wēixìn èrwéimǎ.",
+      "vi": "",
+      "hl": [
+        "二维码"
+      ],
+      "word": null,
+      "group": "Trò chơi điền từ 游戏 · 抢答 (yóuxì · qiǎngdá)"
+    },
+    {
+      "id": "s-aejwni",
+      "hanzi": "我会把修改后的报价单发到您的邮箱。",
+      "pinyin": "Wǒ huì bǎ xiūgǎi hòu de bàojiàdān fā dào nín de yóuxiāng.",
+      "vi": "",
+      "hl": [
+        "邮箱"
+      ],
+      "word": null,
+      "group": "Trò chơi điền từ 游戏 · 抢答 (yóuxì · qiǎngdá)"
+    },
+    {
+      "id": "s-gvkufx",
+      "hanzi": "初次见面时，双方互相交换名片是基本的商务礼仪。",
+      "pinyin": "Chūcì jiànmiàn shí, shuāngfāng hùxiāng jiāohuàn míngpiàn shì jīběn de shāngwù lǐyí.",
+      "vi": "",
+      "hl": [
+        "名片"
+      ],
+      "word": null,
+      "group": "Trò chơi điền từ 游戏 · 抢答 (yóuxì · qiǎngdá)"
+    }
+  ],
+  "structures": [
+    {
+      "id": "g-16wnsih",
+      "pattern": "把 + 资料 / 报价单 + 发给 + 人 / 发到 + 邮箱",
+      "pinyin": "bǎ + zīliào / bàojiàdān + fā gěi + rén / fā dào + yóuxiāng",
+      "meaning": "gửi tài liệu cho ai / đến đâu",
+      "notes": [
+        "Câu chữ **把** (bǎ) dùng để nói một **đồ vật bị tác động** nên **thay đổi** trạng thái hoặc vị trí.",
+        "Thứ tự: **ai + 把 + đồ vật + hành động + cho ai / đến đâu**. Ở bài này đồ vật là 报价单 (bàojiàdān), 产品目录 (chǎnpǐn mùlù), 合同 (hétong), 样品 (yàngpǐn)…",
+        "Vì sao nên dùng: nghe đến sau chữ 把 là người ta **biết ngay món đồ quan trọng** cần để ý là gì. Câu dài có nhiều người, nhiều hành động thì cứ dùng 把 cho đỡ rối.",
+        "Câu ôn đầu giờ: 你**把资料放在我的桌子上**。 (*Nǐ bǎ zīliào fàng zài wǒ de zhuōzi shang.*: Bạn để tài liệu lên bàn tôi.)"
+      ],
+      "examples": [
+        "s-1f98tzp",
+        "s-1ydlstn",
+        "s-1jb2nay",
+        "s-17stj3y",
+        "s-1g92uao"
+      ],
+      "tables": [
+        {
+          "head": [
+            "Đuôi câu",
+            "Pinyin",
+            "Theo sau là",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "发给",
+              "fā gěi",
+              "người",
+              "发给您 fā gěi nín"
+            ],
+            [
+              "发到 / 发送到",
+              "fā dào / fāsòng dào",
+              "hộp thư, địa chỉ",
+              "发到您的邮箱 fā dào nín de yóuxiāng"
+            ],
+            [
+              "抄送给",
+              "chāosòng gěi",
+              "người được CC",
+              "抄送给王经理 chāosòng gěi Wáng jīnglǐ"
+            ],
+            [
+              "寄给",
+              "jì gěi",
+              "người, gửi đồ thật (hàng mẫu)",
+              "寄给您 jì gěi nín"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "pattern": "提醒 + ai + làm gì",
+      "pinyin": "tíxǐng + … + …",
+      "vi": "nhắc ai làm việc gì"
+    },
+    {
+      "pattern": "正在 + động từ",
+      "pinyin": "zhèngzài + …",
+      "vi": "đang làm gì"
+    },
+    {
+      "pattern": "……，以免影响……",
+      "pinyin": "…, yǐmiǎn yǐngxiǎng …",
+      "vi": "…, để tránh ảnh hưởng …"
+    },
+    {
+      "pattern": "为了避免影响……，……",
+      "pinyin": "wèile bìmiǎn yǐngxiǎng …, …",
+      "vi": "để tránh ảnh hưởng …, …"
+    },
+    {
+      "pattern": "请查收并……",
+      "pinyin": "qǐng cháshōu bìng …",
+      "vi": "mời kiểm tra và đồng thời …"
+    },
+    {
+      "pattern": "把……作为附件上传",
+      "pinyin": "bǎ … zuòwéi fùjiàn shàngchuán",
+      "vi": "tải … lên dưới dạng tệp đính kèm"
+    },
+    {
+      "pattern": "……的同时，麻烦……",
+      "pinyin": "… de tóngshí, máfan …",
+      "vi": "đồng thời với việc …, phiền …"
+    }
+  ],
+  "notes": [
+    "**发 vs 发送** (fā / fāsòng). Cùng nghĩa \"gửi\". **发** linh hoạt, dùng hằng ngày: 发信息 (fā xìnxī), 发红包 (fā hóngbāo), 发个微信 (fā ge Wēixìn). **发送** trang trọng hơn, dùng trong thương mại và email: 发送资料 (fāsòng zīliào), 发送邮件 (fāsòng yóujiàn), 发送报价单 (fāsòng bàojiàdān).",
+    "**收到 ≠ 接到** (shōudào / jiēdào). Đều là \"nhận được\". **收到** cho đồ vật, văn bản, email, tin nhắn, bưu kiện. **接到** cho cuộc gọi, liên lạc, thông báo. Xem bảng so sánh ở mục 8.",
+    "**收到 đứng một mình = \"đã rõ\"**. Sếp nhắn \"mai 8 giờ họp\" thì trả lời **收到** (shōudào): tôi đã nhận được thông tin.",
+    "**发送到您的邮箱**, không bỏ chữ **到** (dào), và nơi nhận là **邮箱** (yóuxiāng, hộp thư), không phải 邮件 (yóujiàn, lá thư). Cô nhắc lại chỗ này từ buổi trước.",
+    "**Bộ động từ đi với 附件** (fùjiàn): **添加** (tiānjiā, thêm) · **下载** (xiàzài, tải xuống) · **发** (fā, gửi) · **查看** (chákàn, xem) · **打不开** (dǎ bu kāi, không mở được). Nếu không mở được thì phải **báo lại** cho người gửi.",
+    "**To / CC / BCC trong email**: **收件人** (shōujiànrén, người nhận chính) · **抄送** (chāosòng, CC) · **密送** (mìsòng, BCC, gửi kín). Ai dùng máy cài tiếng Trung nên nhớ ba từ này.",
+    "**抄送 đã là \"gửi bản sao\" rồi**, không ghép thêm 发给 (fā gěi). Nói **抄送给王经理** (chāosòng gěi Wáng jīnglǐ) hoặc **抄送王经理** (chāosòng Wáng jīnglǐ), không nói 抄送发给. Nhiều bạn sai chỗ này.",
+    "**第一时间 ≠ \"thời gian đầu tiên\"** (dì yī shíjiān). Nghĩa là **ngay lập tức**, giống **马上** (mǎshàng): 有新产品我第一时间发您 (yǒu xīn chǎnpǐn wǒ dì yī shíjiān fā nín). Cô nhắc hai lần.",
+    "**提醒** (tíxǐng) thường có người theo sau: **提醒客户** (tíxǐng kèhù), **提醒同事** (tíxǐng tóngshì). Muốn nhắc nhẹ, thân tình hơn 提醒一下 (tíxǐng yíxià) thì viết **温馨提醒：……** (wēnxīn tíxǐng), hay dùng ở **cuối email**. Chữ 馨 (xīn) ở đây không phải 心 (xīn, trái tim) hay 新 (xīn, mới).\nLúc giảng cô gõ lên slide 提示 SO 做什么 (tíshì … zuò shénme, nhắc ai làm gì). Các câu ví dụ của bài đều dùng **提醒**.",
+    "**请注意查收** (qǐng zhùyì cháshōu): thêm **注意** (zhùyì) hoặc **留意** (liúyì) đều được, nghĩa là mời để ý kiểm tra.",
+    "**及时 vs 并.** **及时** (jíshí) = kịp thời. **并** (bìng) = và đồng thời làm luôn việc kia: 请查收**并**确认一下 (qǐng cháshōu bìng quèrèn yíxià).",
+    "**当天** (dàngtiān) = **ngày hôm đó**. **到场** (dàochǎng) = **có mặt tại địa điểm**, không chỉ là \"đến\".",
+    "**参数** (cānshù) = thông số; **产品参数** (chǎnpǐn cānshù) = thông số sản phẩm. **资质材料** (zīzhì cáiliào) = hồ sơ năng lực.",
+    "**报销** (bàoxiāo) = hoàn ứng, thanh toán lại. Ví dụ cô kể: đi công tác về, nộp vé xe và hóa đơn khách sạn cho công ty, công ty trả lại tiền. **报销申请** (bàoxiāo shēnqǐng) = đề nghị thanh toán.",
+    "**线下** (xiànxià) = trực tiếp, ngược với **线上** (xiànshàng, online). **筹备** (chóubèi) = làm công tác chuẩn bị, ví dụ tổ chuẩn bị cho hội chợ.",
+    "**安排** (ānpái) = **sắp xếp**, đừng dịch là \"kế hoạch\".",
+    "**密切** (mìqiè) = chặt chẽ, thân thiết. **畅通** (chàngtōng) = thông suốt, liên lạc không bị gián đoạn.",
+    "**疑问** (yíwèn) = thắc mắc, nghi vấn.",
+    "**Kết email bằng 保持** (bǎochí): có vấn đề gì cứ liên hệ, rồi **我们保持联系** (wǒmen bǎochí liánxì) hoặc **我们保持沟通** (wǒmen bǎochí gōutōng)."
+  ],
+  "comparisons": [
+    {
+      "title": "So sánh 收到 và 接到",
+      "head": [
+        "",
+        "收到",
+        "接到"
+      ],
+      "rows": [
+        [
+          "Pinyin",
+          "shōudào",
+          "jiēdào"
+        ],
+        [
+          "Nghĩa",
+          "nhận được (đã đến tay)",
+          "tiếp nhận (liên lạc, thông báo)"
+        ],
+        [
+          "Hay đi với",
+          "文件 (wénjiàn), 邮件 (yóujiàn), 信息 (xìnxī), 样品 (yàngpǐn)",
+          "电话 (diànhuà), 通知 (tōngzhī), 任务 (rènwu)"
+        ],
+        [
+          "Sắc thái",
+          "dùng rộng, hằng ngày lẫn công việc",
+          "thông báo thường mang tính hành chính"
+        ],
+        [
+          "Đứng một mình",
+          "收到！ = đã rõ",
+          "không dùng như vậy"
+        ]
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "title": "Bài khóa (二): gửi báo giá và nhắc kiểm tra",
+      "lines": [
+        {
+          "who": "A · 阿明",
+          "hanzi": "张经理，您好！我上午跟您说要给您发邮件。我现在就把报价单和产品目录发送到您的邮箱。",
+          "pinyin": "Zhāng jīnglǐ, nín hǎo! Wǒ shàngwǔ gēn nín shuō yào gěi nín fā yóujiàn. Wǒ xiànzài jiù bǎ bàojiàdān hé chǎnpǐn mùlù fāsòng dào nín de yóuxiāng.",
+          "hl": [
+            "把报价单和产品目录发送到您的邮箱"
+          ]
+        },
+        {
+          "who": "B · 张经理",
+          "hanzi": "好的，谢谢！你发我的同时麻烦抄送一份给我们采购部的黄经理。",
+          "pinyin": "Hǎo de, xièxie! Nǐ fā wǒ de tóngshí máfan chāosòng yí fèn gěi wǒmen cǎigòubù de Huáng jīnglǐ.",
+          "hl": [
+            "抄送一份给"
+          ]
+        },
+        {
+          "who": "A",
+          "hanzi": "没问题！我发完邮件后会发微信提醒一下您。请您查收！如果有疑问随时联系我。",
+          "pinyin": "Méi wèntí! Wǒ fāwán yóujiàn hòu huì fā Wēixìn tíxǐng yíxià nín. Qǐng nín cháshōu! Rúguǒ yǒu yíwèn suíshí liánxì wǒ.",
+          "hl": [
+            "提醒一下您",
+            "查收"
+          ]
+        },
+        {
+          "who": "B",
+          "hanzi": "好的！",
+          "pinyin": "Hǎo de!",
+          "hl": []
+        },
+        {
+          "who": "A",
+          "hanzi": "我刚发过去了。您方便的时候看一下。",
+          "pinyin": "Wǒ gāng fā guòqù le. Nín fāngbiàn de shíhou kàn yíxià.",
+          "hl": []
+        },
+        {
+          "who": "",
+          "hanzi": "一个小时后，微信消息",
+          "pinyin": "Yí ge xiǎoshí hòu, Wēixìn xiāoxi",
+          "vi": "một tiếng sau, tin nhắn WeChat",
+          "hl": []
+        },
+        {
+          "who": "B",
+          "hanzi": "收到了，谢谢你。",
+          "pinyin": "Shōudào le, xièxie nǐ.",
+          "hl": [
+            "收到了"
+          ]
+        },
+        {
+          "who": "A",
+          "hanzi": "您客气了！我们保持联系。有新产品我第一时间发您。",
+          "pinyin": "Nín kèqi le! Wǒmen bǎochí liánxì. Yǒu xīn chǎnpǐn wǒ dì yī shíjiān fā nín.",
+          "hl": [
+            "保持联系",
+            "第一时间"
+          ]
+        },
+        {
+          "who": "B",
+          "hanzi": "好的！保持联系。",
+          "pinyin": "Hǎo de! Bǎochí liánxì.",
+          "hl": [
+            "保持联系"
+          ]
+        }
+      ]
+    }
+  ]
+}

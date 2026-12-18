@@ -1,0 +1,44 @@
+export interface Colloc { hanzi: string; pinyin: string; star?: boolean }
+export interface VocabEntry { hanzi: string; pinyin: string; vi: string; colloc: Colloc[]; ex?: string }
+export interface Sentence { id: string; hanzi: string; pinyin: string; vi: string; hl: string[]; word: string | null; group: string }
+export interface Table { head: string[]; rows: string[][] }
+export interface Structure { id: string; pattern: string; pinyin: string; meaning: string; notes: string[]; examples: string[]; tables: Table[] }
+export interface Pattern { pattern: string; pinyin: string; vi: string }
+export interface DialogLine { who: string; hanzi: string; pinyin: string; vi?: string; hl: string[] }
+export interface Dialogue { title: string; lines: DialogLine[] }
+export type Note = string | { table: Table }
+
+export interface Session {
+  id: string
+  lesson: number
+  session: number
+  date: string
+  title: string
+  titlePinyin: string
+  titleVi: string
+  topic: string
+  vocab: VocabEntry[]
+  extra: VocabEntry[]
+  sentences: Sentence[]
+  structures: Structure[]
+  patterns: Pattern[]
+  notes: Note[]
+  comparisons: (Table & { title: string })[]
+  dialogues: Dialogue[]
+}
+
+/** Một từ đã gộp qua các buổi (khóa = chữ Hán). */
+export interface Word {
+  key: string
+  hanzi: string
+  pinyin: string
+  vi: string
+  colloc: Colloc[]
+  core: boolean
+  sessions: string[]
+  lesson: number
+  order: number
+}
+
+export type CardKind = 'rec' | 'prod'
+export interface Card { id: string; kind: CardKind; word: Word }

@@ -1,0 +1,724 @@
+{
+  "id": "b3-2",
+  "lesson": 3,
+  "session": 2,
+  "date": "2026-11-25",
+  "title": "我对你们的新产品很感兴趣",
+  "titlePinyin": "Wǒ duì nǐmen de xīn chǎnpǐn hěn gǎn xìngqù",
+  "titleVi": "Tôi rất quan tâm đến sản phẩm mới của các bạn",
+  "topic": "giải thích đặc điểm cốt lõi và hiệu quả kinh tế của sản phẩm",
+  "vocab": [
+    {
+      "hanzi": "性能",
+      "pinyin": "xìngnéng",
+      "vi": "tính năng, hiệu năng",
+      "colloc": [
+        {
+          "hanzi": "性能+(很/非常/不…)稳定",
+          "pinyin": "xìngnéng + (hěn/fēicháng/bù…) wěndìng",
+          "star": false
+        },
+        {
+          "hanzi": "安全性能",
+          "pinyin": "ānquán xìngnéng",
+          "star": false
+        },
+        {
+          "hanzi": "性能测试报告",
+          "pinyin": "xìngnéng cèshì bàogào",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "材质",
+      "pinyin": "cáizhì",
+      "vi": "chất liệu",
+      "colloc": [
+        {
+          "hanzi": "产品材质",
+          "pinyin": "chǎnpǐn cáizhì",
+          "star": false
+        },
+        {
+          "hanzi": "环保材质",
+          "pinyin": "huánbǎo cáizhì",
+          "star": false
+        },
+        {
+          "hanzi": "采用……材质",
+          "pinyin": "cǎiyòng… cáizhì",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "效率",
+      "pinyin": "xiàolǜ",
+      "vi": "hiệu suất",
+      "colloc": [
+        {
+          "hanzi": "提高效率",
+          "pinyin": "tígāo xiàolǜ",
+          "star": false
+        },
+        {
+          "hanzi": "工作效率",
+          "pinyin": "gōngzuò xiàolǜ",
+          "star": false
+        },
+        {
+          "hanzi": "生产效率",
+          "pinyin": "shēngchǎn xiàolǜ",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "成本",
+      "pinyin": "chéngběn",
+      "vi": "chi phí",
+      "colloc": [
+        {
+          "hanzi": "降低成本",
+          "pinyin": "jiàngdī chéngběn",
+          "star": false
+        },
+        {
+          "hanzi": "运营成本",
+          "pinyin": "yùnyíng chéngběn",
+          "star": false
+        },
+        {
+          "hanzi": "生产成本",
+          "pinyin": "shēngchǎn chéngběn",
+          "star": false
+        },
+        {
+          "hanzi": "原材料成本",
+          "pinyin": "yuáncáiliào chéngběn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "推荐",
+      "pinyin": "tuījiàn",
+      "vi": "tiến cử, giới thiệu",
+      "colloc": [
+        {
+          "hanzi": "向您推荐",
+          "pinyin": "xiàng nín tuījiàn",
+          "star": false
+        },
+        {
+          "hanzi": "重点推荐",
+          "pinyin": "zhòngdiǎn tuījiàn",
+          "star": false
+        },
+        {
+          "hanzi": "为您推荐",
+          "pinyin": "wèi nín tuījiàn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "耐用",
+      "pinyin": "nàiyòng",
+      "vi": "bền, bền bỉ",
+      "colloc": [
+        {
+          "hanzi": "结实耐用",
+          "pinyin": "jiēshi nàiyòng",
+          "star": false
+        },
+        {
+          "hanzi": "非常耐用",
+          "pinyin": "fēicháng nàiyòng",
+          "star": false
+        },
+        {
+          "hanzi": "经久耐用",
+          "pinyin": "jīngjiǔ nàiyòng",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "节能",
+      "pinyin": "jiénéng",
+      "vi": "tiết kiệm năng lượng",
+      "colloc": [
+        {
+          "hanzi": "节能技术",
+          "pinyin": "jiénéng jìshù",
+          "star": false
+        },
+        {
+          "hanzi": "节能环保",
+          "pinyin": "jiénéng huánbǎo",
+          "star": false
+        },
+        {
+          "hanzi": "节能型产品",
+          "pinyin": "jiénéngxíng chǎnpǐn",
+          "star": false
+        }
+      ]
+    }
+  ],
+  "extra": [
+    {
+      "hanzi": "专为……设计",
+      "pinyin": "zhuān wèi… shèjì",
+      "vi": "thiết kế riêng cho… (cô khen khi chữa bài)",
+      "colloc": []
+    },
+    {
+      "hanzi": "功能齐全",
+      "pinyin": "gōngnéng qíquán",
+      "vi": "đầy đủ chức năng (cô khen)",
+      "colloc": []
+    },
+    {
+      "hanzi": "价格合理",
+      "pinyin": "jiàgé hélǐ",
+      "vi": "giá cả hợp lý (cô khen)",
+      "colloc": []
+    },
+    {
+      "hanzi": "外观 / 外观设计时尚",
+      "pinyin": "wàiguān / wàiguān shèjì shíshàng",
+      "vi": "ngoại hình / thiết kế bên ngoài thời thượng",
+      "colloc": []
+    },
+    {
+      "hanzi": "全程冷链保鲜",
+      "pinyin": "quánchéng lěngliàn bǎoxiān",
+      "vi": "giữ tươi bằng chuỗi lạnh suốt quá trình",
+      "colloc": []
+    },
+    {
+      "hanzi": "操作界面简洁",
+      "pinyin": "cāozuò jièmiàn jiǎnjié",
+      "vi": "giao diện thao tác gọn gàng",
+      "colloc": []
+    },
+    {
+      "hanzi": "键盘 / 按键 / 灵敏",
+      "pinyin": "jiànpán / ànjiàn / língmǐn",
+      "vi": "bàn phím / phím bấm / nhạy",
+      "colloc": []
+    },
+    {
+      "hanzi": "空气炸锅",
+      "pinyin": "kōngqì zháguō",
+      "vi": "nồi chiên không dầu",
+      "colloc": []
+    },
+    {
+      "hanzi": "不用油",
+      "pinyin": "bú yòng yóu",
+      "vi": "không cần dầu (đặc điểm chung, không nên chọn)",
+      "colloc": []
+    },
+    {
+      "hanzi": "不粘锅",
+      "pinyin": "bù zhān guō",
+      "vi": "chống dính",
+      "colloc": []
+    },
+    {
+      "hanzi": "操作简单",
+      "pinyin": "cāozuò jiǎndān",
+      "vi": "thao tác đơn giản",
+      "colloc": []
+    },
+    {
+      "hanzi": "清洗方便",
+      "pinyin": "qīngxǐ fāngbiàn",
+      "vi": "dễ vệ sinh, dễ rửa",
+      "colloc": []
+    },
+    {
+      "hanzi": "双篮设计",
+      "pinyin": "shuāng lán shèjì",
+      "vi": "thiết kế hai ngăn (hai giỏ)",
+      "colloc": []
+    },
+    {
+      "hanzi": "不串味",
+      "pinyin": "bú chuàn wèi",
+      "vi": "không lẫn mùi",
+      "colloc": []
+    },
+    {
+      "hanzi": "衬衫",
+      "pinyin": "chènshān",
+      "vi": "áo sơ mi",
+      "colloc": []
+    },
+    {
+      "hanzi": "面料",
+      "pinyin": "miànliào",
+      "vi": "chất vải",
+      "colloc": []
+    },
+    {
+      "hanzi": "不容易皱",
+      "pinyin": "bù róngyì zhòu",
+      "vi": "không dễ nhăn",
+      "colloc": []
+    },
+    {
+      "hanzi": "吸汗 / 有吸汗效果",
+      "pinyin": "xīhàn / yǒu xīhàn xiàoguǒ",
+      "vi": "thấm hút mồ hôi / có tác dụng thấm hút mồ hôi",
+      "colloc": []
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-1c0q19c",
+      "hanzi": "如果贵公司需要，我们可以提供产品的性能测试报告。",
+      "pinyin": "Rúguǒ guì gōngsī xūyào, wǒmen kěyǐ tígōng chǎnpǐn de xìngnéng cèshì bàogào.",
+      "vi": "",
+      "hl": [
+        "性能测试报告"
+      ],
+      "word": "性能",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-mpo4si",
+      "hanzi": "新机型的安全性能已经通过了权威机构的认证。",
+      "pinyin": "Xīn jīxíng de ānquán xìngnéng yǐjīng tōngguò le quánwēi jīgòu de rènzhèng.",
+      "vi": "",
+      "hl": [
+        "安全性能"
+      ],
+      "word": "性能",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1t0thpl",
+      "hanzi": "这款降噪耳机的性能稳定，非常适合长时间在线开会。",
+      "pinyin": "Zhè kuǎn jiàngzào ěrjī de xìngnéng wěndìng, fēicháng shìhé cháng shíjiān zàixiàn kāihuì.",
+      "vi": "",
+      "hl": [
+        "性能稳定"
+      ],
+      "word": "性能",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-s0uch3",
+      "hanzi": "产品材质直接影响产品的质量和性能。",
+      "pinyin": "Chǎnpǐn cáizhì zhíjiē yǐngxiǎng chǎnpǐn de zhìliàng hé xìngnéng.",
+      "vi": "",
+      "hl": [
+        "产品材质"
+      ],
+      "word": "材质",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1xo4m80",
+      "hanzi": "这款饭盒采用环保材质，日常使用安全放心。",
+      "pinyin": "Zhè kuǎn fànhé cǎiyòng huánbǎo cáizhì, rìcháng shǐyòng ānquán fàngxīn.",
+      "vi": "",
+      "hl": [
+        "环保材质"
+      ],
+      "word": "材质",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1p0rgf9",
+      "hanzi": "随着人们越来越意识到保护环境的重要性，绿色环保材料变得越来越流行。",
+      "pinyin": "Suízhe rénmen yuè lái yuè yìshí dào bǎohù huánjìng de zhòngyàoxìng, lǜsè huánbǎo cáiliào biàn de yuè lái yuè liúxíng.",
+      "vi": "",
+      "hl": [
+        "绿色环保材料"
+      ],
+      "word": "材质",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1jlyxtw",
+      "hanzi": "引入自动封口机后，生产效率提高了很多。",
+      "pinyin": "Yǐnrù zìdòng fēngkǒujī hòu, shēngchǎn xiàolǜ tígāo le hěn duō.",
+      "vi": "",
+      "hl": [
+        "生产效率提高"
+      ],
+      "word": "效率",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1xk9zqa",
+      "hanzi": "优化生产流程能显著提高员工的工作效率与出货速度。",
+      "pinyin": "Yōuhuà shēngchǎn liúchéng néng xiǎnzhù tígāo yuángōng de gōngzuò xiàolǜ yǔ chūhuò sùdù.",
+      "vi": "",
+      "hl": [
+        "提高",
+        "工作效率"
+      ],
+      "word": "效率",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-l9jlu",
+      "hanzi": "在保证产品质量的前提下，如何提高生产效率是我们目前需要重点解决的问题。",
+      "pinyin": "Zài bǎozhèng chǎnpǐn zhìliàng de qiántí xià, rúhé tígāo shēngchǎn xiàolǜ shì wǒmen mùqián xūyào zhòngdiǎn jiějué de wèntí.",
+      "vi": "",
+      "hl": [
+        "提高生产效率"
+      ],
+      "word": "效率",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-v3xkc0",
+      "hanzi": "通过优化生产流程，公司成功降低了生产成本。",
+      "pinyin": "Tōngguò yōuhuà shēngchǎn liúchéng, gōngsī chénggōng jiàngdī le shēngchǎn chéngběn.",
+      "vi": "",
+      "hl": [
+        "降低了生产成本"
+      ],
+      "word": "成本",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-137xrb7",
+      "hanzi": "如果原材料成本继续上涨，我们可能需要调整产品价格。",
+      "pinyin": "Rúguǒ yuáncáiliào chéngběn jìxù shàngzhǎng, wǒmen kěnéng xūyào tiáozhěng chǎnpǐn jiàgé.",
+      "vi": "",
+      "hl": [
+        "原材料成本"
+      ],
+      "word": "成本",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-fpuvyo",
+      "hanzi": "减少耗电量能直接降低企业的日常运营成本。",
+      "pinyin": "Jiǎnshǎo hàodiànliàng néng zhíjiē jiàngdī qǐyè de rìcháng yùnyíng chéngběn.",
+      "vi": "",
+      "hl": [
+        "降低",
+        "运营成本"
+      ],
+      "word": "成本",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-ts7kve",
+      "hanzi": "这款产品性能稳定、价格合理，是我们重点推荐的产品之一。",
+      "pinyin": "Zhè kuǎn chǎnpǐn xìngnéng wěndìng, jiàgé hélǐ, shì wǒmen zhòngdiǎn tuījiàn de chǎnpǐn zhī yī.",
+      "vi": "",
+      "hl": [
+        "重点推荐"
+      ],
+      "word": "推荐",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1irwiim",
+      "hanzi": "经过市场调查，我们向客户推荐了三种不同的合作方案。",
+      "pinyin": "Jīngguò shìchǎng diàochá, wǒmen xiàng kèhù tuījiàn le sān zhǒng bùtóng de hézuò fāng'àn.",
+      "vi": "",
+      "hl": [
+        "向客户推荐"
+      ],
+      "word": "推荐",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-vjnovl",
+      "hanzi": "根据您的需求，我专门为您推荐这款性价比最高的型号。",
+      "pinyin": "Gēnjù nín de xūqiú, wǒ zhuānmén wèi nín tuījiàn zhè kuǎn xìngjiàbǐ zuì gāo de xínghào.",
+      "vi": "",
+      "hl": [
+        "为您推荐"
+      ],
+      "word": "推荐",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-kh2aeb",
+      "hanzi": "办公室采购的这款键盘特别耐用，用了5年了按键还是很灵敏。",
+      "pinyin": "Bàngōngshì cǎigòu de zhè kuǎn jiànpán tèbié nàiyòng, yòng le 5 nián le ànjiàn háishi hěn língmǐn.",
+      "vi": "",
+      "hl": [
+        "特别耐用"
+      ],
+      "word": "耐用",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1jzf8b5",
+      "hanzi": "客户反馈这款机械零部件非常耐用，故障率极低。",
+      "pinyin": "Kèhù fǎnkuì zhè kuǎn jīxiè língbùjiàn fēicháng nàiyòng, gùzhànglǜ jí dī.",
+      "vi": "",
+      "hl": [
+        "非常耐用"
+      ],
+      "word": "耐用",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-18vz795",
+      "hanzi": "耐用的产品品质帮买家节省了大量后续维修费用。",
+      "pinyin": "Nàiyòng de chǎnpǐn pǐnzhì bāng mǎijiā jiéshěng le dàliàng hòuxù wéixiū fèiyòng.",
+      "vi": "",
+      "hl": [
+        "耐用的产品品质"
+      ],
+      "word": "耐用",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1q8l60f",
+      "hanzi": "这款冷柜采用了行业领先的节能技术，省电达20%。",
+      "pinyin": "Zhè kuǎn lěngguì cǎiyòng le hángyè lǐngxiān de jiénéng jìshù, shěng diàn dá èrshí bǎifēnzhī.",
+      "vi": "",
+      "hl": [
+        "节能技术"
+      ],
+      "word": "节能",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-u9qlf",
+      "hanzi": "绿色节能环保是未来家用电器发展的必然趋势。",
+      "pinyin": "Lǜsè jiénéng huánbǎo shì wèilái jiāyòng diànqì fāzhǎn de bìrán qūshì.",
+      "vi": "",
+      "hl": [
+        "节能环保"
+      ],
+      "word": "节能",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-u3fboq",
+      "hanzi": "节能型产品在海外市场上越来越受消费者青睐。",
+      "pinyin": "Jiénéngxíng chǎnpǐn zài hǎiwài shìchǎng shang yuè lái yuè shòu xiāofèizhě qīnglài.",
+      "vi": "",
+      "hl": [
+        "节能型产品"
+      ],
+      "word": "节能",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-14pfbtf",
+      "hanzi": "产品有两个核心特点：第一是省电20%，第二是外观设计时尚。",
+      "pinyin": "Chǎnpǐn yǒu liǎng gè héxīn tèdiǎn: dì-yī shì shěng diàn èrshí bǎifēnzhī, dì-èr shì wàiguān shèjì shíshàng.",
+      "vi": "",
+      "hl": [
+        "有两个核心特点：第一是",
+        "第二是"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-1hkwh0m",
+      "hanzi": "我们的冷冻榴莲有两个核心特点：第一是果肉香甜口感佳，第二是全程冷链保鲜。",
+      "pinyin": "Wǒmen de lěngdòng liúlián yǒu liǎng gè héxīn tèdiǎn: dì-yī shì guǒròu xiāngtián kǒugǎn jiā, dì-èr shì quánchéng lěngliàn bǎoxiān.",
+      "vi": "",
+      "hl": [
+        "有两个核心特点：第一是",
+        "第二是"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-1x93x1p",
+      "hanzi": "系统有两个核心特点：第一是操作界面简洁，第二是数据安全稳定。",
+      "pinyin": "Xìtǒng yǒu liǎng gè héxīn tèdiǎn: dì-yī shì cāozuò jièmiàn jiǎnjié, dì-èr shì shùjù ānquán wěndìng.",
+      "vi": "",
+      "hl": [
+        "有两个核心特点：第一是",
+        "第二是"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    }
+  ],
+  "structures": [
+    {
+      "id": "g-leaw6b",
+      "pattern": "有两个核心特点：第一是……，第二是……",
+      "pinyin": "",
+      "meaning": "Có hai đặc điểm cốt lõi: thứ nhất là…, thứ hai là…",
+      "notes": [
+        "**Mở đầu:** nói có mấy đặc điểm → 有两个核心特点 / 突出特点 (yǒu liǎng gè héxīn tèdiǎn / tūchū tèdiǎn)",
+        "**Triển khai:** 第一是……，第二是…… (dì-yī shì…, dì-èr shì…), nếu có thì nói tiếp 第三是…… (dì-sān shì…)"
+      ],
+      "examples": [
+        "s-14pfbtf",
+        "s-1hkwh0m",
+        "s-1x93x1p"
+      ],
+      "tables": []
+    },
+    {
+      "id": "g-ed7hqt",
+      "pattern": "Khung tổng kết cả Bài 3 (slide \"Tổng kết\")",
+      "pinyin": "",
+      "meaning": "",
+      "notes": [],
+      "examples": [],
+      "tables": [
+        {
+          "head": [
+            "Bước",
+            "Mẫu",
+            "Pinyin"
+          ],
+          "rows": [
+            [
+              "01 · Mã sản phẩm",
+              "主推型号是……",
+              "Zhǔtuī xínghào shì…"
+            ],
+            [
+              "02 · Công dụng",
+              "主要用于……",
+              "Zhǔyào yòngyú…"
+            ],
+            [
+              "03 · Đặc điểm",
+              "有两个特点：第一是……，第二是……",
+              "Yǒu liǎng gè tèdiǎn: dì-yī shì…, dì-èr shì…"
+            ],
+            [
+              "04 · Đối tượng",
+              "非常适合……",
+              "Fēicháng shìhé…"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "pattern": "采用……（技术/材质）",
+      "pinyin": "cǎiyòng… (jìshù / cáizhì)",
+      "vi": "sử dụng, áp dụng (công nghệ/chất liệu)"
+    },
+    {
+      "pattern": "比同类产品更……",
+      "pinyin": "bǐ tónglèi chǎnpǐn gèng…",
+      "vi": "…hơn các sản phẩm cùng loại"
+    },
+    {
+      "pattern": "已通过……认证",
+      "pinyin": "yǐ tōngguò… rènzhèng",
+      "vi": "đã đạt chứng nhận…"
+    },
+    {
+      "pattern": "有助于……",
+      "pinyin": "yǒuzhùyú…",
+      "vi": "giúp ích cho…, góp phần…"
+    },
+    {
+      "pattern": "在……的前提下",
+      "pinyin": "zài… de qiántí xià",
+      "vi": "với điều kiện tiên quyết là…"
+    },
+    {
+      "pattern": "……之一",
+      "pinyin": "… zhī yī",
+      "vi": "một trong những…"
+    },
+    {
+      "pattern": "受……青睐",
+      "pinyin": "shòu… qīnglài",
+      "vi": "được… ưa chuộng"
+    }
+  ],
+  "notes": [
+    "**性能 xìngnéng ≠ 功能 gōngnéng** (nhắc lại từ buổi trước): **性能** là hiệu năng, độ ổn định, độ bền của sản phẩm. **功能** là sản phẩm dùng vào mục đích gì.",
+    "**在线 zàixiàn vs 线上 xiànshàng:** cả hai đều là \"online\".\n- **在线** nhấn mạnh **hành động đang diễn ra** trên mạng: 在线开会 (zàixiàn kāihuì, họp online), 在线学习 (zàixiàn xuéxí, học online).\n- **线上** nhấn mạnh **hình thức, tính chất** trực tuyến: vd nói lớp học bá là lớp học 100% online thì dùng 线上 (线上课程 xiànshàng kèchéng).",
+    "**效率 xiàolǜ:** 效 (xiào) = hiệu quả, 率 (lǜ) = tỉ lệ. Chú ý đọc 率 là **lǜ** (âm ü). Cùng chữ này: **故障率** (gùzhànglǜ) = tỉ lệ hư hỏng.",
+    "**成本 chéngběn = chi phí, không phải \"vốn\".** Khi khách trả giá, người bán hay nói 我们的成本也很高 (wǒmen de chéngběn yě hěn gāo, chi phí của chúng tôi cũng rất cao). **降低** (jiàngdī) = hạ xuống. **运营成本** (yùnyíng chéngběn) = chi phí vận hành, chi phí kinh doanh.",
+    "**Câu cô cho luyện dịch:** \"Mặc dù chi phí của chúng tôi cao, nhưng chúng tôi luôn khống chế giá ở mức vừa phải.\"\n- 虽然我们的成本比较高，但是我们一直**把价格控制在适中范围**。\n*Suīrán wǒmen de chéngběn bǐjiào gāo, dànshì wǒmen yìzhí bǎ jiàgé kòngzhì zài shìzhōng fànwéi.*\n- Từ cô cho: **控制** (kòngzhì, khống chế, kiểm soát), **适中** (shìzhōng, vừa phải), **范围** (fànwéi, phạm vi). Cô khuyên dùng **câu chữ 把** (bǎ): **把价格/把成本控制在……** (bǎ jiàgé / bǎ chéngběn kòngzhì zài…) thì tốt hơn.",
+    "**推荐 tuījiàn: \"giới thiệu cho ai\" thì trật tự ngược tiếng Việt.** Phải là **向 + người + 推荐 + vật** (xiàng… tuījiàn…). Trong ngữ cảnh thương mại, dùng **向** (xiàng) **thay cho 给** (gěi).\n- Câu mở đầu bài giới thiệu (cô gợi ý ý này, câu chữ do tôi viết lại): 今天我很高兴**向贵公司推荐**我们新研发的产品。\n*Jīntiān wǒ hěn gāoxìng xiàng guì gōngsī tuījiàn wǒmen xīn yánfā de chǎnpǐn.*\n- **重点推荐** (zhòngdiǎn tuījiàn) = sản phẩm nổi bật, đề xuất nổi bật (hay thấy trong catalog).\n- **之一** (zhī yī) = một trong những…; **性价比** (xìngjiàbǐ) = giá cả phải chăng so với chất lượng.",
+    "**推荐 tuījiàn vs 推介 tuījiè** (học viên hỏi): nghĩa gần nhau. **推荐** dùng được cả văn nói hằng ngày lẫn lúc trang trọng (giới thiệu sản phẩm, đối tác). **推介** còn mang nghĩa **quảng bá**, hay dùng trong truyền thông, marketing. *(Đoạn này âm thanh không rõ, tôi suy theo ngữ cảnh.)*",
+    "**买家 mǎijiā / 卖家 màijiā không phải \"mua nhà\".** 家 ở đây là \"bên\": 买家 = bên mua, 卖家 = bên bán. Mua nhà phải nói **买房子** (mǎi fángzi).",
+    "**Ba loại tủ lạnh/tủ đông:**\n- **冰箱** (bīngxiāng): tủ lạnh dùng trong gia đình.\n- **冷柜** (lěngguì): tủ đông/tủ mát đứng, cửa mở, hay thấy ở siêu thị, cửa hàng.\n- **冰柜** (bīngguì): tủ đông dạng thùng, nắp lật lên, hay dùng ở xưởng.",
+    "**卓越 zhuóyuè** = vượt trội. Nghĩa giống 好 nhưng cao cấp hơn: **性能卓越** (xìngnéng zhuóyuè) = hiệu năng vượt trội. **结实** (jiēshi) = chắc chắn; **经久耐用** (jīngjiǔ nàiyòng) = bền lâu.",
+    "**通过……认证** (tōngguò… rènzhèng) = **đạt được** chứng nhận, không phải \"thông qua\". **Mã số chứng nhận thì đọc từng chữ số:** ISO 50001 → wǔ líng líng líng yāo.",
+    "**空气炸锅** (kōngqì zháguō, nồi chiên không dầu): chữ 炸 ở đây đọc **zhá** (chiên), không đọc zhà (nổ). \"Không dầu\" ở đây là **空气** (kōngqì, không khí), không dịch từng chữ thành 空油.",
+    "**Từ cô giải thích thêm trong câu ví dụ:**\n- **机型** (jīxíng) = dòng máy (khác 型号 xínghào = mã sản phẩm).\n- **权威机构** (quánwēi jīgòu) = cơ quan có thẩm quyền, tổ chức uy tín.\n- **引入** (yǐnrù) = đưa vào, áp dụng; **自动封口机** (zìdòng fēngkǒujī) = máy đóng gói (hàn miệng túi) tự động.\n- **优化** (yōuhuà) = tối ưu hóa; **显著** (xiǎnzhù) = rõ rệt; **出货速度** (chūhuò sùdù) = tốc độ xuất hàng, giao hàng.\n- **零部件** (língbùjiàn) = linh kiện, phụ tùng; **极低** (jí dī) = cực thấp.\n- **家用电器** (jiāyòng diànqì) = đồ điện gia dụng (nồi cơm điện, bàn là, lò nướng…).\n- **受……青睐** (shòu… qīnglài) = được… ưa chuộng."
+  ],
+  "comparisons": [],
+  "dialogues": [
+    {
+      "title": "Bài khóa",
+      "lines": [
+        {
+          "who": "史密斯",
+          "hanzi": "我看了您发来的资料。请问这款 Green-500 有什么突出特点呢？",
+          "pinyin": "Wǒ kàn le nín fālái de zīliào. Qǐngwèn zhè kuǎn Green-500 yǒu shénme tūchū tèdiǎn ne?",
+          "hl": [
+            "突出特点"
+          ]
+        },
+        {
+          "who": "王经理",
+          "hanzi": "有两个核心特点：第一是采用先进的节能技术，比同类产品更省电大概20%，已通过ISO 50001认证；第二是设计非常人性化，操作界面简洁美观。",
+          "pinyin": "Yǒu liǎng gè héxīn tèdiǎn: dì-yī shì cǎiyòng xiānjìn de jiénéng jìshù, bǐ tónglèi chǎnpǐn gèng shěng diàn dàgài èrshí bǎifēnzhī, yǐ tōngguò ISO 50001 rènzhèng; dì-èr shì shèjì fēicháng rénxìnghuà, cāozuò jièmiàn jiǎnjié měiguān.",
+          "hl": [
+            "有两个核心特点：第一是",
+            "节能技术",
+            "第二是"
+          ]
+        },
+        {
+          "who": "史密斯",
+          "hanzi": "材质和性能方面怎么样？耐用吗？",
+          "pinyin": "Cáizhì hé xìngnéng fāngmiàn zěnmeyàng? Nàiyòng ma?",
+          "hl": [
+            "材质",
+            "性能",
+            "耐用"
+          ]
+        },
+        {
+          "who": "王经理",
+          "hanzi": "全部采用环保不锈钢材质，性能卓越、运行稳定，经久耐用。这有助于客户降低运营成本，提高运营效率。",
+          "pinyin": "Quánbù cǎiyòng huánbǎo búxiùgāng cáizhì, xìngnéng zhuóyuè, yùnxíng wěndìng, jīngjiǔ nàiyòng. Zhè yǒuzhùyú kèhù jiàngdī yùnyíng chéngběn, tígāo yùnyíng xiàolǜ.",
+          "hl": [
+            "材质",
+            "性能卓越",
+            "运行稳定",
+            "经久耐用",
+            "降低运营成本",
+            "提高运营效率"
+          ]
+        },
+        {
+          "who": "史密斯",
+          "hanzi": "您能给我样品试用一下吗？",
+          "pinyin": "Nín néng gěi wǒ yàngpǐn shìyòng yíxià ma?",
+          "hl": []
+        },
+        {
+          "who": "王经理",
+          "hanzi": "当然可以。我非常推荐您试用。",
+          "pinyin": "Dāngrán kěyǐ. Wǒ fēicháng tuījiàn nín shìyòng.",
+          "hl": [
+            "推荐"
+          ]
+        }
+      ]
+    }
+  ]
+}

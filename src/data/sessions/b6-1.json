@@ -1,0 +1,1046 @@
+{
+  "id": "b6-1",
+  "lesson": 6,
+  "session": 1,
+  "date": "2026-12-11",
+  "title": "交换联系方式",
+  "titlePinyin": "Jiāohuàn liánxì fāngshì",
+  "titleVi": "Trao đổi thông tin liên lạc",
+  "topic": "xin WeChat, xin email và xác nhận lại cho đúng (交换微信、邮箱，发送资料 jiāohuàn Wēixìn, yóuxiāng, fāsòng zīliào)",
+  "vocab": [
+    {
+      "hanzi": "联系方式",
+      "pinyin": "liánxì fāngshì",
+      "vi": "thông tin liên hệ, cách liên lạc",
+      "colloc": [
+        {
+          "hanzi": "留下联系方式",
+          "pinyin": "liúxià liánxì fāngshì",
+          "star": false
+        },
+        {
+          "hanzi": "备用联系方式",
+          "pinyin": "bèiyòng liánxì fāngshì",
+          "star": false
+        },
+        {
+          "hanzi": "添加联系方式",
+          "pinyin": "tiānjiā liánxì fāngshì",
+          "star": true
+        }
+      ]
+    },
+    {
+      "hanzi": "微信",
+      "pinyin": "Wēixìn",
+      "vi": "WeChat",
+      "colloc": [
+        {
+          "hanzi": "加微信",
+          "pinyin": "jiā Wēixìn",
+          "star": false
+        },
+        {
+          "hanzi": "微信号",
+          "pinyin": "Wēixìnhào",
+          "star": false
+        },
+        {
+          "hanzi": "通过微信联系",
+          "pinyin": "tōngguò Wēixìn liánxì",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "邮箱",
+      "pinyin": "yóuxiāng",
+      "vi": "hộp thư (email)",
+      "colloc": [
+        {
+          "hanzi": "确认邮箱",
+          "pinyin": "quèrèn yóuxiāng",
+          "star": false
+        },
+        {
+          "hanzi": "企业邮箱",
+          "pinyin": "qǐyè yóuxiāng",
+          "star": false
+        },
+        {
+          "hanzi": "邮箱地址",
+          "pinyin": "yóuxiāng dìzhǐ",
+          "star": false
+        },
+        {
+          "hanzi": "个人邮箱",
+          "pinyin": "gèrén yóuxiāng",
+          "star": true
+        },
+        {
+          "hanzi": "工作邮箱",
+          "pinyin": "gōngzuò yóuxiāng",
+          "star": true
+        }
+      ]
+    },
+    {
+      "hanzi": "名片",
+      "pinyin": "míngpiàn",
+      "vi": "danh thiếp",
+      "colloc": [
+        {
+          "hanzi": "交换名片",
+          "pinyin": "jiāohuàn míngpiàn",
+          "star": false
+        },
+        {
+          "hanzi": "电子名片",
+          "pinyin": "diànzǐ míngpiàn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "添加",
+      "pinyin": "tiānjiā",
+      "vi": "thêm",
+      "colloc": [
+        {
+          "hanzi": "添加微信",
+          "pinyin": "tiānjiā Wēixìn",
+          "star": false
+        },
+        {
+          "hanzi": "添加好友",
+          "pinyin": "tiānjiā hǎoyǒu",
+          "star": false
+        },
+        {
+          "hanzi": "添加附件",
+          "pinyin": "tiānjiā fùjiàn",
+          "star": true
+        },
+        {
+          "hanzi": "添加备注",
+          "pinyin": "tiānjiā bèizhù",
+          "star": true
+        }
+      ]
+    },
+    {
+      "hanzi": "二维码",
+      "pinyin": "èrwéimǎ",
+      "vi": "mã QR",
+      "colloc": [
+        {
+          "hanzi": "扫描二维码",
+          "pinyin": "sǎomiáo èrwéimǎ",
+          "star": false
+        },
+        {
+          "hanzi": "微信二维码",
+          "pinyin": "Wēixìn èrwéimǎ",
+          "star": false
+        },
+        {
+          "hanzi": "生成二维码",
+          "pinyin": "shēngchéng èrwéimǎ",
+          "star": true
+        }
+      ]
+    }
+  ],
+  "extra": [
+    {
+      "hanzi": "电子邮件",
+      "pinyin": "diànzǐ yóujiàn",
+      "vi": "email, thư điện tử",
+      "colloc": []
+    },
+    {
+      "hanzi": "紧急情况",
+      "pinyin": "jǐnjí qíngkuàng",
+      "vi": "tình huống khẩn cấp",
+      "colloc": []
+    },
+    {
+      "hanzi": "及时通知",
+      "pinyin": "jíshí tōngzhī",
+      "vi": "kịp thời thông báo",
+      "colloc": []
+    },
+    {
+      "hanzi": "任何问题",
+      "pinyin": "rènhé wèntí",
+      "vi": "bất kỳ vấn đề nào",
+      "colloc": []
+    },
+    {
+      "hanzi": "展会",
+      "pinyin": "zhǎnhuì",
+      "vi": "hội chợ, triển lãm",
+      "colloc": []
+    },
+    {
+      "hanzi": "误解",
+      "pinyin": "wùjiě",
+      "vi": "hiểu lầm",
+      "colloc": []
+    },
+    {
+      "hanzi": "道歉",
+      "pinyin": "dàoqiàn",
+      "vi": "xin lỗi",
+      "colloc": []
+    },
+    {
+      "hanzi": "诚意",
+      "pinyin": "chéngyì",
+      "vi": "thành ý",
+      "colloc": []
+    },
+    {
+      "hanzi": "商务礼仪",
+      "pinyin": "shāngwù lǐyí",
+      "vi": "phép lịch sự trong kinh doanh",
+      "colloc": []
+    },
+    {
+      "hanzi": "初次见面",
+      "pinyin": "chūcì jiànmiàn",
+      "vi": "gặp mặt lần đầu",
+      "colloc": []
+    },
+    {
+      "hanzi": "互相",
+      "pinyin": "hùxiāng",
+      "vi": "lẫn nhau",
+      "colloc": []
+    },
+    {
+      "hanzi": "职位",
+      "pinyin": "zhíwèi",
+      "vi": "chức vụ",
+      "colloc": []
+    },
+    {
+      "hanzi": "符合需求",
+      "pinyin": "fúhé xūqiú",
+      "vi": "phù hợp nhu cầu",
+      "colloc": []
+    },
+    {
+      "hanzi": "附件",
+      "pinyin": "fùjiàn",
+      "vi": "tệp đính kèm",
+      "colloc": []
+    },
+    {
+      "hanzi": "查收",
+      "pinyin": "cháshōu",
+      "vi": "kiểm tra và nhận",
+      "colloc": []
+    },
+    {
+      "hanzi": "备注",
+      "pinyin": "bèizhù",
+      "vi": "ghi chú",
+      "colloc": []
+    },
+    {
+      "hanzi": "附上",
+      "pinyin": "fùshàng",
+      "vi": "đính kèm",
+      "colloc": []
+    },
+    {
+      "hanzi": "官微",
+      "pinyin": "guānwēi",
+      "vi": "WeChat chính thức",
+      "colloc": []
+    },
+    {
+      "hanzi": "公众号",
+      "pinyin": "gōngzhònghào",
+      "vi": "tài khoản công khai (OA)",
+      "colloc": []
+    },
+    {
+      "hanzi": "关注",
+      "pinyin": "guānzhù",
+      "vi": "theo dõi",
+      "colloc": []
+    },
+    {
+      "hanzi": "参会人",
+      "pinyin": "cānhuìrén",
+      "vi": "người dự họp",
+      "colloc": []
+    },
+    {
+      "hanzi": "直播间",
+      "pinyin": "zhíbōjiān",
+      "vi": "phòng trực tuyến, phòng livestream",
+      "colloc": []
+    },
+    {
+      "hanzi": "合作意向",
+      "pinyin": "hézuò yìxiàng",
+      "vi": "ý định hợp tác",
+      "colloc": []
+    },
+    {
+      "hanzi": "合作细节",
+      "pinyin": "hézuò xìjié",
+      "vi": "chi tiết hợp tác",
+      "colloc": []
+    },
+    {
+      "hanzi": "尽快",
+      "pinyin": "jǐnkuài",
+      "vi": "nhanh nhất có thể",
+      "colloc": []
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-16k6mmr",
+      "hanzi": "请您留下联系方式。",
+      "pinyin": "Qǐng nín liúxià liánxì fāngshì.",
+      "vi": "",
+      "hl": [
+        "留下联系方式"
+      ],
+      "word": "联系方式",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-j70so9",
+      "hanzi": "这是我的联系方式，有任何问题都可以联系我。",
+      "pinyin": "Zhè shì wǒ de liánxì fāngshì, yǒu rènhé wèntí dōu kěyǐ liánxì wǒ.",
+      "vi": "",
+      "hl": [
+        "联系方式",
+        "有任何问题都可以联系我"
+      ],
+      "word": "联系方式",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1tlum4t",
+      "hanzi": "为确保紧急情况下能及时通知到您，麻烦您留一个备用联系方式。",
+      "pinyin": "Wèi quèbǎo jǐnjí qíngkuàng xià néng jíshí tōngzhī dào nín, máfan nín liú yí ge bèiyòng liánxì fāngshì.",
+      "vi": "Để bảo đảm trong tình huống khẩn cấp có thể kịp thời báo cho anh, phiền anh để lại một cách liên lạc dự phòng.",
+      "hl": [
+        "备用联系方式"
+      ],
+      "word": "联系方式",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1igr37f",
+      "hanzi": "我们可以加个微信，方便以后联系。",
+      "pinyin": "Wǒmen kěyǐ jiā ge Wēixìn, fāngbiàn yǐhòu liánxì.",
+      "vi": "",
+      "hl": [
+        "加个微信"
+      ],
+      "word": "微信",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1noqjft",
+      "hanzi": "您可以通过微信跟我联系，有问题随时可以问我。",
+      "pinyin": "Nín kěyǐ tōngguò Wēixìn gēn wǒ liánxì, yǒu wèntí suíshí kěyǐ wèn wǒ.",
+      "vi": "",
+      "hl": [
+        "通过微信",
+        "随时"
+      ],
+      "word": "微信",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-7id1zy",
+      "hanzi": "如果您方便的话，我们可以加个微信，方便以后联系。",
+      "pinyin": "Rúguǒ nín fāngbiàn dehuà, wǒmen kěyǐ jiā ge Wēixìn, fāngbiàn yǐhòu liánxì.",
+      "vi": "",
+      "hl": [
+        "如果您方便的话"
+      ],
+      "word": "微信",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1ic76vl",
+      "hanzi": "请跟对方确认一下邮箱地址，避免发错了。",
+      "pinyin": "Qǐng gēn duìfāng quèrèn yíxià yóuxiāng dìzhǐ, bìmiǎn fācuò le.",
+      "vi": "Hãy xác nhận lại địa chỉ email với đối phương để tránh gửi nhầm.",
+      "hl": [
+        "确认一下邮箱地址",
+        "避免"
+      ],
+      "word": "邮箱",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1won7a2",
+      "hanzi": "问：您的邮箱是什么？",
+      "pinyin": "Wèn: nín de yóuxiāng shì shénme?",
+      "vi": "",
+      "hl": [
+        "邮箱"
+      ],
+      "word": "邮箱",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1uzhxv4",
+      "hanzi": "我们一般使用企业邮箱联系客户，请您把报价单寄到这个邮箱zhang\\_trade165@company.com，谢谢。",
+      "pinyin": "Wǒmen yìbān shǐyòng qǐyè yóuxiāng liánxì kèhù, qǐng nín bǎ bàojiàdān jì dào zhège yóuxiāng zhang xiàhuàxiàn trade yāo liù wǔ àitè company diǎn com, xièxie.",
+      "vi": "",
+      "hl": [
+        "企业邮箱"
+      ],
+      "word": "邮箱",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-gvkufx",
+      "hanzi": "初次见面时，双方互相交换名片是基本的商务礼仪。",
+      "pinyin": "Chūcì jiànmiàn shí, shuāngfāng hùxiāng jiāohuàn míngpiàn shì jīběn de shāngwù lǐyí.",
+      "vi": "Lần đầu gặp mặt, hai bên trao danh thiếp cho nhau là phép lịch sự cơ bản trong kinh doanh.",
+      "hl": [
+        "互相交换名片",
+        "商务礼仪"
+      ],
+      "word": "名片",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1maxqpf",
+      "hanzi": "您扫一下我名片上的二维码就可以添加好友了。",
+      "pinyin": "Nín sǎo yíxià wǒ míngpiàn shang de èrwéimǎ jiù kěyǐ tiānjiā hǎoyǒu le.",
+      "vi": "",
+      "hl": [
+        "扫一下",
+        "添加好友"
+      ],
+      "word": "名片",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-11354a9",
+      "hanzi": "你可以随时修改电子名片上的职位或电话，非常方便。",
+      "pinyin": "Nǐ kěyǐ suíshí xiūgǎi diànzǐ míngpiàn shang de zhíwèi huò diànhuà, fēicháng fāngbiàn.",
+      "vi": "",
+      "hl": [
+        "修改",
+        "职位"
+      ],
+      "word": "名片",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-rftv69",
+      "hanzi": "我可以添加一下您的微信吗？以后报价和产品信息我会发给您。",
+      "pinyin": "Wǒ kěyǐ tiānjiā yíxià nín de Wēixìn ma? Yǐhòu bàojià hé chǎnpǐn xìnxī wǒ huì fā gěi nín.",
+      "vi": "",
+      "hl": [
+        "添加一下您的微信"
+      ],
+      "word": "添加",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-cfrv6d",
+      "hanzi": "为了方便后续合作，我们添加好友好吗？有新的消息我们会及时通知您。",
+      "pinyin": "Wèile fāngbiàn hòuxù hézuò, wǒmen tiānjiā hǎoyǒu hǎo ma? Yǒu xīn de xiāoxi wǒmen huì jíshí tōngzhī nín.",
+      "vi": "",
+      "hl": [
+        "为了方便后续合作",
+        "及时通知您"
+      ],
+      "word": "添加",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-zn708q",
+      "hanzi": "如果您觉得这个产品符合您的需求，方便的话您添加一下我的微信，我们可以进一步谈谈合作。",
+      "pinyin": "Rúguǒ nín juéde zhège chǎnpǐn fúhé nín de xūqiú, fāngbiàn dehuà nín tiānjiā yíxià wǒ de Wēixìn, wǒmen kěyǐ jìn yí bù tántan hézuò.",
+      "vi": "",
+      "hl": [
+        "符合您的需求",
+        "进一步谈谈合作"
+      ],
+      "word": "添加",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-13t3svx",
+      "hanzi": "请您扫描二维码添加我的工作微信。",
+      "pinyin": "Qǐng nín sǎomiáo èrwéimǎ tiānjiā wǒ de gōngzuò Wēixìn.",
+      "vi": "",
+      "hl": [
+        "扫描二维码",
+        "工作微信"
+      ],
+      "word": "二维码",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-4b48zy",
+      "hanzi": "名片右下角印有公司官微的微信二维码。",
+      "pinyin": "Míngpiàn yòuxiàjiǎo yìnyǒu gōngsī guānwēi de Wēixìn èrwéimǎ.",
+      "vi": "Góc dưới bên phải danh thiếp có in mã QR WeChat chính thức của công ty.",
+      "hl": [
+        "右下角印有",
+        "官微"
+      ],
+      "word": "二维码",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-124qvj4",
+      "hanzi": "线上会议的通知邮件里附上会议二维码，参会人扫码就能直接进入直播间。",
+      "pinyin": "Xiànshàng huìyì de tōngzhī yóujiàn li fùshàng huìyì èrwéimǎ, cānhuìrén sǎomǎ jiù néng zhíjiē jìnrù zhíbōjiān.",
+      "vi": "Trong email thông báo họp online có kèm mã QR cuộc họp, người dự họp quét mã là vào thẳng phòng trực tuyến.",
+      "hl": [
+        "扫码"
+      ],
+      "word": "二维码",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-supl03",
+      "hanzi": "为了方便后续沟通，方便加一下您的微信吗？",
+      "pinyin": "Wèile fāngbiàn hòuxù gōutōng, fāngbiàn jiā yíxià nín de Wēixìn ma?",
+      "vi": "",
+      "hl": [
+        "方便加一下您的微信吗？"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-1w9p8zb",
+      "hanzi": "如果您对我们的产品感兴趣，方便留下您的联系方式吗？我们会尽快给您发送详细资料。",
+      "pinyin": "Rúguǒ nín duì wǒmen de chǎnpǐn gǎn xìngqù, fāngbiàn liúxià nín de liánxì fāngshì ma? Wǒmen huì jǐnkuài gěi nín fāsòng xiángxì zīliào.",
+      "vi": "",
+      "hl": [
+        "方便留下您的联系方式吗？"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-zb4s59",
+      "hanzi": "如果您有合作的意向，方便留一下您的联系方式吗？我们之后可以进一步讨论合作细节。",
+      "pinyin": "Rúguǒ nín yǒu hézuò de yìxiàng, fāngbiàn liú yíxià nín de liánxì fāngshì ma? Wǒmen zhīhòu kěyǐ jìn yí bù tǎolùn hézuò xìjié.",
+      "vi": "",
+      "hl": [
+        "方便留一下您的联系方式吗？"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-1ak624j",
+      "hanzi": "为了方便发报价单，方便加一下您的微信吗？",
+      "pinyin": "Wèile fāngbiàn fā bàojiàdān, fāngbiàn jiā yíxià nín de Wēixìn ma?",
+      "vi": "",
+      "hl": [
+        "方便加一下您的微信吗？"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-2qkv6e",
+      "hanzi": "可以，我的微信号是LGX2026。",
+      "pinyin": "Kěyǐ, wǒ de Wēixìnhào shì L-G-X èr líng èr liù.",
+      "vi": "",
+      "hl": [],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-dkg13c",
+      "hanzi": "好的，L-G-X-2026，对吗？我马上加您。",
+      "pinyin": "Hǎo de, L-G-X èr líng èr liù, duì ma? Wǒ mǎshàng jiā nín.",
+      "vi": "",
+      "hl": [
+        "对吗？"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-1u3tvtp",
+      "hanzi": "zhang\\_trade@163.com → 读作：zhang 下划线 trade 艾特 163 点 com。",
+      "pinyin": "Dúzuò: zhang xiàhuàxiàn trade àitè yāo liù sān diǎn com.",
+      "vi": "",
+      "hl": [
+        "下划线",
+        "艾特",
+        "点"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-1cc4bqo",
+      "hanzi": "linh-export\\_2026@gmail.com → 读作：linh 杠 export 下划线 2026 艾特 gmail 点 com。",
+      "pinyin": "Dúzuò: linh gàng export xiàhuàxiàn èr líng èr liù àitè gmail diǎn com.",
+      "vi": "",
+      "hl": [
+        "杠",
+        "下划线",
+        "艾特",
+        "点"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-ja8mxb",
+      "hanzi": "abc.sales@company.cn → 读作：abc 点 sales 艾特 company 点 cn。",
+      "pinyin": "Dúzuò: abc diǎn sales àitè company diǎn cn.",
+      "vi": "",
+      "hl": [
+        "点",
+        "艾特",
+        "点"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-u0ozo1",
+      "hanzi": "我的邮箱是 caigou 点 dept 下划线 2026 艾特 shunfeng 点 cn。",
+      "pinyin": "Wǒ de yóuxiāng shì caigou diǎn dept xiàhuàxiàn èr líng èr liù àitè shunfeng diǎn cn.",
+      "vi": "",
+      "hl": [
+        "点",
+        "下划线",
+        "艾特",
+        "点"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-4aczcp",
+      "hanzi": "我再读一遍：caigou.dept\\_2026@shunfeng.cn，对吗？",
+      "pinyin": "Wǒ zài dú yí biàn: caigou diǎn dept xiàhuàxiàn èr líng èr liù àitè shunfeng diǎn cn, duì ma?",
+      "vi": "",
+      "hl": [
+        "我再读一遍",
+        "对吗？"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-1kkb7uy",
+      "hanzi": "对，没错。",
+      "pinyin": "Duì, méi cuò.",
+      "vi": "",
+      "hl": [],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-18sc5yc",
+      "hanzi": "邮箱：zhang\\_trade@163.com",
+      "pinyin": "Yóuxiāng: zhang xiàhuàxiàn trade àitè yāo liù sān diǎn com",
+      "vi": "",
+      "hl": [],
+      "word": null,
+      "group": "Khởi động (slide 热身 · 10秒挑战：用中文读邮箱)"
+    },
+    {
+      "id": "s-e9nltd",
+      "hanzi": "任务：开麦用中文读出这个邮箱，10秒内完成，不能停顿，也不能用英语读\"at\"\"dot\"。",
+      "pinyin": "Rènwu: kāimài yòng Zhōngwén dúchū zhège yóuxiāng, shí miǎo nèi wánchéng, bù néng tíngdùn, yě bù néng yòng Yīngyǔ dú \"at\" \"dot\".",
+      "vi": "",
+      "hl": [],
+      "word": null,
+      "group": "Khởi động (slide 热身 · 10秒挑战：用中文读邮箱)"
+    },
+    {
+      "id": "s-1l97qhr",
+      "hanzi": "我们可以加个微信吗？",
+      "pinyin": "Wǒmen kěyǐ jiā ge Wēixìn ma?",
+      "vi": "Cô khuyên nói thêm mục đích, ví dụ 方便以后联系 (fāngbiàn yǐhòu liánxì).",
+      "hl": [
+        "微信"
+      ],
+      "word": null,
+      "group": "Bài tập nhỏ 小练习 (xiǎo liànxí): điền từ"
+    },
+    {
+      "id": "s-1ct93ep",
+      "hanzi": "请告诉我您的邮箱地址。",
+      "pinyin": "Qǐng gàosu wǒ nín de yóuxiāng dìzhǐ.",
+      "vi": "",
+      "hl": [
+        "邮箱"
+      ],
+      "word": null,
+      "group": "Bài tập nhỏ 小练习 (xiǎo liànxí): điền từ"
+    },
+    {
+      "id": "s-m337pq",
+      "hanzi": "这是我的名片。",
+      "pinyin": "Zhè shì wǒ de míngpiàn.",
+      "vi": "",
+      "hl": [
+        "名片"
+      ],
+      "word": null,
+      "group": "Bài tập nhỏ 小练习 (xiǎo liànxí): điền từ"
+    },
+    {
+      "id": "s-16xluge",
+      "hanzi": "我可以添加您的微信吗？",
+      "pinyin": "Wǒ kěyǐ tiānjiā nín de Wēixìn ma?",
+      "vi": "",
+      "hl": [
+        "添加"
+      ],
+      "word": null,
+      "group": "Bài tập nhỏ 小练习 (xiǎo liànxí): điền từ"
+    },
+    {
+      "id": "s-16qil4m",
+      "hanzi": "请您扫描这个二维码。",
+      "pinyin": "Qǐng nín sǎomiáo zhège èrwéimǎ.",
+      "vi": "",
+      "hl": [
+        "二维码"
+      ],
+      "word": null,
+      "group": "Bài tập nhỏ 小练习 (xiǎo liànxí): điền từ"
+    },
+    {
+      "id": "s-1yhrsz",
+      "hanzi": "今天跟您聊得很愉快，方便留下您的联系方式吗？",
+      "pinyin": "Jīntiān gēn nín liáo de hěn yúkuài, fāngbiàn liúxià nín de liánxì fāngshì ma?",
+      "vi": "Hôm nay nói chuyện với anh rất vui. Anh có tiện để lại thông tin liên lạc không?",
+      "hl": [
+        "方便留下您的联系方式吗？"
+      ],
+      "word": null,
+      "group": "Câu cô cho dịch trong giờ"
+    },
+    {
+      "id": "s-t5131a",
+      "hanzi": "王经理，您好！我是某某公司的……。为了方便后续沟通，方便添加一下您的微信吗？",
+      "pinyin": "Wáng jīnglǐ, nín hǎo! Wǒ shì mǒumǒu gōngsī de…… Wèile fāngbiàn hòuxù gōutōng, fāngbiàn tiānjiā yíxià nín de Wēixìn ma?",
+      "vi": "Tôi là nhân viên công ty …, muốn thêm WeChat của giám đốc Vương.",
+      "hl": [
+        "方便添加一下您的微信吗？"
+      ],
+      "word": null,
+      "group": "Câu cô cho dịch trong giờ"
+    },
+    {
+      "id": "s-1mj5d1q",
+      "hanzi": "王经理，我已经把报价单发到您的邮箱了，请您查收附件。",
+      "pinyin": "Wáng jīnglǐ, wǒ yǐjīng bǎ bàojiàdān fā dào nín de yóuxiāng le, qǐng nín cháshōu fùjiàn.",
+      "vi": "Báo cho khách là đã gửi email kèm báo giá.",
+      "hl": [
+        "发到您的邮箱",
+        "请您查收附件"
+      ],
+      "word": null,
+      "group": "Câu cô cho dịch trong giờ"
+    },
+    {
+      "id": "s-vfv1du",
+      "hanzi": "如果公司更新报价单，我会及时通知您。",
+      "pinyin": "Rúguǒ gōngsī gēngxīn bàojiàdān, wǒ huì jíshí tōngzhī nín.",
+      "vi": "Có báo giá mới, hoặc công ty cập nhật báo giá, tôi sẽ kịp thời báo anh.",
+      "hl": [
+        "更新报价单",
+        "及时通知您"
+      ],
+      "word": null,
+      "group": "Câu cô cho dịch trong giờ"
+    },
+    {
+      "id": "s-10nnuvz",
+      "hanzi": "名片背面印有公司的公众号二维码，欢迎大家扫码关注。",
+      "pinyin": "Míngpiàn bèimiàn yìnyǒu gōngsī de gōngzhònghào èrwéimǎ, huānyíng dàjiā sǎomǎ guānzhù.",
+      "vi": "Mặt sau danh thiếp có in mã QR tài khoản công khai của công ty, hoan nghênh mọi người quét mã theo dõi.",
+      "hl": [
+        "背面印有",
+        "公众号二维码",
+        "扫码关注"
+      ],
+      "word": null,
+      "group": "Câu cô cho dịch trong giờ"
+    },
+    {
+      "id": "s-h1ex9i",
+      "hanzi": "进入会议之前，请大家扫描屏幕上的二维码签到。",
+      "pinyin": "Jìnrù huìyì zhīqián, qǐng dàjiā sǎomiáo píngmù shang de èrwéimǎ qiāndào.",
+      "vi": "Trước khi vào họp, mời mọi người quét mã QR trên màn hình để điểm danh.",
+      "hl": [
+        "签到"
+      ],
+      "word": null,
+      "group": "Câu cô cho dịch trong giờ"
+    }
+  ],
+  "structures": [
+    {
+      "id": "g-1okub37",
+      "pattern": "……，方便 + 动词（短语）+ 吗？",
+      "pinyin": "…, fāngbiàn + dòngcí (duǎnyǔ) + ma?",
+      "meaning": "…, anh/chị có tiện … không?",
+      "notes": [
+        "**方便** (fāngbiàn) + động từ = **tiện làm việc gì**. Đặt trong câu hỏi với **吗** (ma) thành \"có tiện làm … không?\". Sau 方便 là một động từ, cụm động từ hoặc một câu ngắn.",
+        "Trong câu 1 có **hai chữ 方便 khác vai**: 为了**方便**后续沟通 (wèile fāngbiàn hòuxù gōutōng) = **để thuận tiện cho** việc trao đổi sau này; **方便**加……吗 (fāngbiàn jiā … ma) = **có tiện** thêm … không.",
+        "Câu 3: **之后** (zhīhòu) = **sau này, về sau**, không phải \"trước đó\" (之前 zhīqián).",
+        "Khi đọc **L-G-X-2026**, các gạch ngang chỉ để **đọc chậm từng chữ**, không phải dấu \"-\" trong ID. Vì vậy không đọc 减号 (jiǎnhào)."
+      ],
+      "examples": [
+        "s-supl03",
+        "s-1w9p8zb",
+        "s-zb4s59",
+        "s-1ak624j",
+        "s-2qkv6e",
+        "s-dkg13c"
+      ],
+      "tables": []
+    },
+    {
+      "id": "g-1p4ustd",
+      "pattern": "Đọc ký hiệu trong email – 邮箱符号读法",
+      "pinyin": "yóuxiāng fúhào dúfǎ",
+      "meaning": "",
+      "notes": [],
+      "examples": [
+        "s-1u3tvtp",
+        "s-1cc4bqo",
+        "s-ja8mxb",
+        "s-u0ozo1",
+        "s-4aczcp",
+        "s-1kkb7uy"
+      ],
+      "tables": [
+        {
+          "head": [
+            "Ký hiệu",
+            "Slide ngữ pháp",
+            "Cách gọi khác cô dạy"
+          ],
+          "rows": [
+            [
+              "@",
+              "艾特 àitè",
+              "圈A quān A (\"chữ A có vòng tròn\", người Trung Quốc hay gọi)"
+            ],
+            [
+              ".",
+              "点 diǎn",
+              ""
+            ],
+            [
+              "\\_",
+              "下划线 xiàhuàxiàn",
+              ""
+            ],
+            [
+              "-",
+              "杠 gàng",
+              "短横线 duǎnhéngxiàn (gạch ngang ngắn) · 减号 jiǎnhào (dấu trừ) · 连字符 liánzìfú (dấu nối)"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "pattern": "对……感兴趣",
+      "pinyin": "duì … gǎn xìngqù",
+      "vi": "có hứng thú với …"
+    },
+    {
+      "pattern": "为了方便后续……",
+      "pinyin": "wèile fāngbiàn hòuxù …",
+      "vi": "để tiện cho việc … sau này: 沟通, 合作 (gōutōng, hézuò)"
+    },
+    {
+      "pattern": "……，方便以后联系",
+      "pinyin": "…, fāngbiàn yǐhòu liánxì",
+      "vi": "…, để sau này tiện liên lạc"
+    },
+    {
+      "pattern": "通过 + 微信 / 邮箱 + 跟我联系",
+      "pinyin": "tōngguò + Wēixìn / yóuxiāng + gēn wǒ liánxì",
+      "vi": "liên lạc với tôi qua WeChat / email"
+    },
+    {
+      "pattern": "为确保……",
+      "pinyin": "wèi quèbǎo …",
+      "vi": "để bảo đảm …"
+    },
+    {
+      "pattern": "……，避免……",
+      "pinyin": "…, bìmiǎn …",
+      "vi": "…, để tránh …"
+    },
+    {
+      "pattern": "……印有……",
+      "pinyin": "… yìnyǒu …",
+      "vi": "(chỗ nào) có in …"
+    },
+    {
+      "pattern": "欢迎大家扫码关注",
+      "pinyin": "huānyíng dàjiā sǎomǎ guānzhù",
+      "vi": "mời mọi người quét mã theo dõi"
+    }
+  ],
+  "notes": [
+    "**Đọc email phải rõ từng chữ.** Nếu không chắc người nghe biết từ đó, đọc **từng chữ cái tiếng Anh**. Email của người Trung Quốc thường viết bằng pinyin, nghe cả âm rất dễ ghi sai. Nếu đã biết tên nhau, hoặc là từ tiếng Anh thông dụng như *company*, thì đọc cả từ được.",
+    "**Số trong email đọc từng số một**, và **số 1 đọc là yāo** (không đọc yī): 165 → yāo liù wǔ.",
+    "**邮箱 ≠ 邮件** (yóuxiāng / yóujiàn). **邮箱** là **hộp thư**, **邮件** là **lá thư**. Gửi email là **发送邮件** (fāsòng yóujiàn), không nói 发送邮箱. Địa chỉ email là **邮箱地址** (yóuxiāng dìzhǐ). Nhiều bạn nhầm chỗ này. Xem bảng so sánh ở mục 8.",
+    "**Các loại 邮箱** (yóuxiāng): **企业邮箱** (qǐyè yóuxiāng, email doanh nghiệp), **工作邮箱** (gōngzuò yóuxiāng, email công việc), **个人邮箱** (gèrén yóuxiāng, email cá nhân).",
+    "**备用 (bèiyòng) = dự phòng**, không phải \"hay dùng\" (常用 chángyòng). 备用联系方式 (bèiyòng liánxì fāngshì) = cách liên lạc dự phòng.",
+    "**Khách nước nào dùng ứng dụng nào**: Trung Quốc chủ yếu dùng **微信** (Wēixìn); Đài Loan hay dùng **LINE**; Hàn Quốc dùng **KakaoTalk**. Ngoài ra có Zalo, 电话号码 (diànhuà hàomǎ), 电子邮件 (diànzǐ yóujiàn), 脸书 (liǎnshū, Facebook), WhatsApp.",
+    "**Khi nào gọi điện thay vì nhắn WeChat hay gửi email?** Cô nêu mấy trường hợp:\n- **紧急情况** (jǐnjí qíngkuàng): tình huống khẩn cấp.\n- Nội dung **复杂** (fùzá, phức tạp), viết chữ dễ gây **误解** (wùjiě, hiểu lầm).\n- **道歉** (dàoqiàn, xin lỗi), ví dụ hàng bán ra có vấn đề chất lượng: gọi trực tiếp **更有诚意** (gèng yǒu chéngyì, có thành ý hơn).\n- Cô nói đây là lý thuyết, còn thực tế tùy công việc của mình.",
+    "**Xin WeChat phải nói kèm lý do.** Cô kể: đi phiên dịch ở **展会** (zhǎnhuì, hội chợ) mà khách chỉ nói \"kết bạn WeChat được không\" thì thường bị từ chối; nếu khách nói để sau này có việc tiện liên lạc thì cô đồng ý.",
+    "**添加 vs 加.** Cùng nghĩa \"thêm\". **添加** (tiānjiā) trang trọng hơn, dùng khi nhắn cho **đối tác** hoặc **mới gặp lần đầu**: 添加好友 (tiānjiā hǎoyǒu). **加** (jiā) dùng với **bạn bè**: 加好友 (jiā hǎoyǒu).",
+    "**添加 đi được với nhiều thứ**: 添加联系方式 (tiānjiā liánxì fāngshì, thêm cách liên lạc), **添加附件** (tiānjiā fùjiàn, đính kèm tệp), **添加备注** (tiānjiā bèizhù, thêm ghi chú). Câu dùng trong email: **邮件已添加附件，请查收。** (*Yóujiàn yǐ tiānjiā fùjiàn, qǐng cháshōu.*: Email đã đính kèm tệp, mời anh/chị kiểm tra.) *(câu này tôi viết lại theo ý cô)*",
+    "**名称 ≠ 名字** (míngchēng / míngzi). Tên **công ty** dùng **公司名称** (gōngsī míngchēng). Tên **người** trên danh thiếp dùng **姓名** (xìngmíng).",
+    "**扫 vs 扫描.** **扫** (sǎo) là quét, kể cả quét nhà; **扫描** (sǎomiáo) là quét bằng máy. Với mã QR dùng từ nào cũng được: 扫二维码 = 扫描二维码 (sǎo / sǎomiáo èrwéimǎ). Nói gọn là **扫码** (sǎomǎ).",
+    "**某某 (mǒumǒu) = … nào đó**, dùng khi không muốn nói tên cụ thể: **某某公司** (mǒumǒu gōngsī) = một công ty nào đó. Cô còn viết 某王先生 (mǒu Wáng xiānsheng, một anh Vương nào đó). Trên báo hay gặp dạng 王某 (Wáng mǒu) *(tôi bổ sung)*.",
+    "**随时联系我 hay hơn 随时找我.** Với khách mới gặp nên nói **随时联系我** (suíshí liánxì wǒ). 随时找我 (suíshí zhǎo wǒ) không sai, nhưng kém lịch sự hơn.",
+    "**Hạn chế lặp 可以……吗？** (kěyǐ … ma?). Không sai, nhưng cô khuyên dùng **方便……吗？** (fāngbiàn … ma?) cho lịch sự.",
+    "**更新** (gēngxīn) = cập nhật (update): 更新报价单 (gēngxīn bàojiàdān) = cập nhật báo giá.",
+    "**Góc trên danh thiếp**: **右下角** (yòuxiàjiǎo) = góc dưới bên phải; **右上角** (yòushàngjiǎo) = góc trên bên phải. **印** (yìn) = in.",
+    "**官微 và 公众号.** **官微** (guānwēi) = WeChat chính thức của công ty. **公众号** (gōngzhònghào) = tài khoản công khai, giống **Zalo OA** của mình. Công ty có sản phẩm mới thì đăng lên 公众号.",
+    "**Các loại 码 (mǎ)**:\n- **生成二维码** (shēngchéng èrwéimǎ): tạo mã QR.\n- **付款码** (fùkuǎnmǎ): mã thanh toán. Trên slide cô gõ nhầm thành 付款吗.\n- **条形码** (tiáoxíngmǎ): mã vạch trên hàng hóa.\n- **验证码** (yànzhèngmǎ): mã xác nhận, mã OTP.",
+    "**背面 (bèimiàn) = mặt sau.** Khác 背后 (bèihòu, phía sau lưng). Trật tự đúng là **公司名片的背面** (gōngsī míngpiàn de bèimiàn), không nói 背面的公司名片.",
+    "**点名 ≠ 签到** (diǎnmíng / qiāndào). **点名**: giáo viên **gọi tên** từng người. **签到**: mình **tự xác nhận có mặt**, ví dụ quét mã QR. Quét mã điểm danh trước khi họp thì dùng **签到**.",
+    "**Đưa danh thiếp bằng hai tay** khi nói 这是我的名片 (zhè shì wǒ de míngpiàn). Cô nói đưa một tay cũng không sao."
+  ],
+  "comparisons": [
+    {
+      "title": "So sánh 邮箱 và 邮件",
+      "head": [
+        "",
+        "邮箱",
+        "邮件"
+      ],
+      "rows": [
+        [
+          "Pinyin",
+          "yóuxiāng",
+          "yóujiàn"
+        ],
+        [
+          "Nghĩa",
+          "hộp thư",
+          "lá thư, email"
+        ],
+        [
+          "Hay đi với",
+          "邮箱地址 (yóuxiāng dìzhǐ), 确认邮箱 (quèrèn yóuxiāng), 企业邮箱 (qǐyè yóuxiāng), 发到……邮箱 (fā dào … yóuxiāng)",
+          "发送邮件 (fāsòng yóujiàn), 收到邮件 (shōudào yóujiàn), 通知邮件 (tōngzhī yóujiàn)"
+        ],
+        [
+          "Câu hỏi",
+          "您的邮箱是什么？ (Nín de yóuxiāng shì shénme?)",
+          "您收到邮件了吗？ (Nín shōudào yóujiàn le ma?)"
+        ]
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "title": "Bài khóa (一): xin WeChat và email sau khi nói chuyện",
+      "lines": [
+        {
+          "who": "A · 阿明",
+          "hanzi": "张经理，刚才跟您聊得很愉快。为了方便后续沟通，方便加一下您的微信吗？",
+          "pinyin": "Zhāng jīnglǐ, gāngcái gēn nín liáo de hěn yúkuài. Wèile fāngbiàn hòuxù gōutōng, fāngbiàn jiā yíxià nín de Wēixìn ma?",
+          "hl": [
+            "为了方便后续沟通，方便加一下您的微信吗？"
+          ]
+        },
+        {
+          "who": "B · 张经理",
+          "hanzi": "好的，没问题。这是二维码，你扫一下添加好友吧。对了，我把我的电子名片发给你，上面有我所有的联系方式。",
+          "pinyin": "Hǎo de, méi wèntí. Zhè shì èrwéimǎ, nǐ sǎo yíxià tiānjiā hǎoyǒu ba. Duì le, wǒ bǎ wǒ de diànzǐ míngpiàn fā gěi nǐ, shàngmiàn yǒu wǒ suǒyǒu de liánxì fāngshì.",
+          "hl": [
+            "二维码",
+            "扫一下添加好友",
+            "电子名片",
+            "联系方式"
+          ]
+        },
+        {
+          "who": "A",
+          "hanzi": "好的，我添加您了，我的微信名字是\"ABC-阿明\"。另外，可以告诉我您的邮箱地址吗？我把产品目录和报价单发给您。",
+          "pinyin": "Hǎo de, wǒ tiānjiā nín le, wǒ de Wēixìn míngzi shì \"ABC-Āmíng\". Lìngwài, kěyǐ gàosu wǒ nín de yóuxiāng dìzhǐ ma? Wǒ bǎ chǎnpǐn mùlù hé bàojiàdān fā gěi nín.",
+          "hl": [
+            "添加",
+            "邮箱地址"
+          ]
+        },
+        {
+          "who": "B",
+          "hanzi": "行，请发到这个企业邮箱 zhang\\_trade165@company.com。",
+          "pinyin": "Xíng, qǐng fā dào zhège qǐyè yóuxiāng zhang xiàhuàxiàn trade yāo liù wǔ àitè company diǎn com.",
+          "hl": [
+            "企业邮箱"
+          ]
+        },
+        {
+          "who": "A",
+          "hanzi": "我核对一下：zhang 下划线 trade 165 艾特 company 点 com，对吗？",
+          "pinyin": "Wǒ héduì yíxià: zhang xiàhuàxiàn trade yāo liù wǔ àitè company diǎn com, duì ma?",
+          "hl": [
+            "我核对一下",
+            "下划线",
+            "艾特",
+            "点",
+            "对吗？"
+          ]
+        },
+        {
+          "who": "B",
+          "hanzi": "完全正确！你发到这个邮箱吧。",
+          "pinyin": "Wánquán zhèngquè! Nǐ fā dào zhège yóuxiāng ba.",
+          "hl": []
+        },
+        {
+          "who": "A",
+          "hanzi": "好的！以后有新产品我第一时间联系您。谢谢张经理。",
+          "pinyin": "Hǎo de! Yǐhòu yǒu xīn chǎnpǐn wǒ dì yī shíjiān liánxì nín. Xièxie Zhāng jīnglǐ.",
+          "hl": [
+            "第一时间联系您"
+          ]
+        },
+        {
+          "who": "B",
+          "hanzi": "好的，合作愉快！再见！",
+          "pinyin": "Hǎo de, hézuò yúkuài! Zàijiàn!",
+          "hl": []
+        },
+        {
+          "who": "A",
+          "hanzi": "合作愉快！再见！",
+          "pinyin": "Hézuò yúkuài! Zàijiàn!",
+          "hl": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+import { useEffect, useState } from 'preact/hooks'
+import { exportJSON, importJSON, setState, useStore } from '../store'
+import { speak, ttsSupported, zhVoices } from '../tts'
+import { Header } from '../ui'
+
+async function shareOrDownload(name: string, text: string) {
+  const file = new File([text], name, { type: 'application/json' })
+  const nav = navigator as Navigator & { canShare?: (d: ShareData) => boolean }
+  if (nav.canShare?.({ files: [file] })) {
+    try { await navigator.share({ files: [file], title: name }); return } catch (e) { if ((e as Error).name === 'AbortError') return }
+  }
+  const a = document.createElement('a')
+  a.href = URL.createObjectURL(file)
+  a.download = name
+  a.click()
+  setTimeout(() => URL.revokeObjectURL(a.href), 5000)
+}
+
+export function Settings() {
+  const st = useStore()
+  const s = st.settings
+  const [voices, setVoices] = useState<SpeechSynthesisVoice[]>([])
+  useEffect(() => {
+    setVoices(zhVoices())
+    const t = setTimeout(() => setVoices(zhVoices()), 800)
+    return () => clearTimeout(t)
+  }, [])
+  const set = <K extends keyof typeof s>(k: K, v: (typeof s)[K]) => setState((x) => { x.settings[k] = v })
+  const flags = Object.entries(st.flags)
+  const stamp = new Date().toISOString().slice(0, 10)
+
+  return (
+    <div class="screen">
+      <Header title="Cài đặt" />
+      <div class="pad form">
+        <h3>Nhịp học</h3>
+        <label>Từ mới mỗi ngày
+          <input type="number" min={0} max={100} value={s.newPerDay} onChange={(e) => set('newPerDay', Math.max(0, Number((e.target as HTMLInputElement).value) || 0))} />
+        </label>
+        <label>Thẻ ôn tối đa mỗi ngày
+          <input type="number" min={10} max={999} value={s.revPerDay} onChange={(e) => set('revPerDay', Math.max(10, Number((e.target as HTMLInputElement).value) || 100))} />
+        </label>
+        <label class="check"><input type="checkbox" checked={s.includeExtra} onChange={(e) => set('includeExtra', (e.target as HTMLInputElement).checked)} /> Học cả từ mở rộng (sau từ chính của mỗi bài)</label>
+
+        <h3>Hiển thị và âm thanh</h3>
+        <label class="check"><input type="checkbox" checked={s.showPinyin} onChange={(e) => set('showPinyin', (e.target as HTMLInputElement).checked)} /> Hiện pinyin dưới câu (chạm vào pinyin để ẩn/hiện từng câu)</label>
+        <label class="check"><input type="checkbox" checked={s.autoSpeak} onChange={(e) => set('autoSpeak', (e.target as HTMLInputElement).checked)} /> Tự đọc từ khi lật thẻ mới</label>
+        {ttsSupported ? (
+          <>
+            <label>Tốc độ đọc: {s.rate.toFixed(2)}
+              <input type="range" min={0.5} max={1.2} step={0.05} value={s.rate} onInput={(e) => set('rate', Number((e.target as HTMLInputElement).value))} />
+            </label>
+            <label>Giọng đọc
+              <select value={s.voiceURI} onChange={(e) => set('voiceURI', (e.target as HTMLSelectElement).value)}>
+                <option value="">Tự chọn</option>
+                {voices.map((v) => <option value={v.voiceURI}>{v.name} ({v.lang})</option>)}
+              </select>
+            </label>
+            <button class="btn" onClick={() => speak('您好，我是阿明。请查收报价单。')}>🔊 Nghe thử</button>
+            {voices.length === 0 && <p class="warn small">Không thấy giọng tiếng Trung. Trên iPhone: Cài đặt → Trợ năng → Nội dung được đọc → Giọng nói → Tiếng Trung, tải một giọng (nên chọn bản Nâng cao).</p>}
+            <p class="muted small">Mẹo: giọng "Nâng cao/Enhanced" nghe tự nhiên hơn nhiều.</p>
+          </>
+        ) : <p class="warn small">Trình duyệt này không hỗ trợ đọc.</p>}
+
+        <h3>Sao lưu tiến độ</h3>
+        <p class="muted small">Tiến độ chỉ lưu trên máy này. Xóa app khỏi màn hình chính là mất. Nên sao lưu mỗi tuần (lưu vào Tệp hoặc gửi cho chính mình).</p>
+        <div class="row-btns">
+          <button class="btn primary" onClick={() => shareOrDownload(`tq-ontap-${stamp}.json`, exportJSON())}>⬆️ Sao lưu</button>
+          <label class="btn file-btn">⬇️ Khôi phục
+            <input type="file" accept="application/json,.json" onChange={async (e) => {
+              const f = (e.target as HTMLInputElement).files?.[0]
+              if (!f) return
+              try {
+                const text = await f.text()
+                if (confirm('Khôi phục sẽ thay toàn bộ tiến độ hiện tại bằng file này. Tiếp tục?')) { importJSON(text); alert('Đã khôi phục.') }
+              } catch (err) { alert('Lỗi: ' + (err as Error).message) }
+              (e.target as HTMLInputElement).value = ''
+            }} />
+          </label>
+        </div>
+
+        <h3>Mục đã báo sai ({flags.length})</h3>
+        {flags.length === 0 ? <p class="muted small">Chưa có. Bấm "⚐ Báo sai" trên thẻ hoặc câu để đánh dấu.</p> : (
+          <>
+            <ul class="flag-list">
+              {flags.sort((a, b) => b[1].at - a[1].at).map(([id, f]) => (
+                <li>
+                  <div>{f.label}</div>
+                  {f.note && <div class="muted small">↳ {f.note}</div>}
+                  <button class="link" onClick={() => setState((x) => { delete x.flags[id] })}>Bỏ</button>
+                </li>
+              ))}
+            </ul>
+            <p class="muted small">Gửi file sao lưu cho Claude khi "cập nhật app" để sửa các mục này.</p>
+          </>
+        )}
+
+        <h3>Khác</h3>
+        <button class="btn danger" onClick={() => { if (confirm('Xóa toàn bộ tiến độ học? (Không xóa cài đặt.) Nên sao lưu trước.')) setState((x) => { x.cards = {}; x.log = {} }) }}>Xóa tiến độ</button>
+        <p class="muted small center">中文 Công sở · dữ liệu Bài 3–6 · bản {__BUILD__}</p>
+      </div>
+    </div>
+  )
+}
