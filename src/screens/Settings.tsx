@@ -40,6 +40,12 @@ export function Settings() {
         <label>Thẻ ôn tối đa mỗi ngày
           <input type="number" min={10} max={999} value={s.revPerDay} onChange={(e) => set('revPerDay', Math.max(10, Number((e.target as HTMLInputElement).value) || 100))} />
         </label>
+        <label class="check"><input type="checkbox" checked={s.sentCards} onChange={(e) => set('sentCards', (e.target as HTMLInputElement).checked)} /> Thêm thẻ dịch câu Việt → Trung vào "Ôn hôm nay"</label>
+        {s.sentCards && (
+          <label>Câu mới mỗi ngày
+            <input type="number" min={0} max={50} value={s.sentPerDay} onChange={(e) => set('sentPerDay', Math.max(0, Number((e.target as HTMLInputElement).value) || 0))} />
+          </label>
+        )}
         <label class="check"><input type="checkbox" checked={s.includeExtra} onChange={(e) => set('includeExtra', (e.target as HTMLInputElement).checked)} /> Học cả từ mở rộng (sau từ chính của mỗi bài)</label>
 
         <h3>Hiển thị và âm thanh</h3>
@@ -97,7 +103,7 @@ export function Settings() {
 
         <h3>Khác</h3>
         <button class="btn danger" onClick={() => { if (confirm('Xóa toàn bộ tiến độ học? (Không xóa cài đặt.) Nên sao lưu trước.')) setState((x) => { x.cards = {}; x.log = {} }) }}>Xóa tiến độ</button>
-        <p class="muted small center">中文 Công sở · dữ liệu Bài 3–6 · bản {__BUILD__}</p>
+        <p class="muted small center">中文 Công sở · dữ liệu Bài 1–6 · bản {__BUILD__}</p>
       </div>
     </div>
   )

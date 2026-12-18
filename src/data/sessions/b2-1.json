@@ -1,0 +1,579 @@
+{
+  "lesson": 2,
+  "title": "参观工厂",
+  "titlePinyin": "Cānguān gōngchǎng",
+  "titleVi": "Tham quan nhà máy",
+  "source": "pptx",
+  "id": "b2-1",
+  "session": 1,
+  "date": "",
+  "topic": "giới thiệu ngành nghề, lĩnh vực kinh doanh chính, trụ sở và thời điểm thành lập",
+  "vocab": [
+    {
+      "hanzi": "行业",
+      "pinyin": "hángyè",
+      "vi": "ngành nghề",
+      "colloc": [
+        {
+          "hanzi": "相关行业",
+          "pinyin": "xiāngguān hángyè",
+          "star": false
+        },
+        {
+          "hanzi": "服装行业",
+          "pinyin": "fúzhuāng hángyè",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "主营",
+      "pinyin": "zhǔyíng",
+      "vi": "kinh doanh chính",
+      "colloc": [
+        {
+          "hanzi": "主营业务",
+          "pinyin": "zhǔyíng yèwù",
+          "star": false
+        },
+        {
+          "hanzi": "主营产品",
+          "pinyin": "zhǔyíng chǎnpǐn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "业务范围",
+      "pinyin": "yèwù fànwéi",
+      "vi": "phạm vi kinh doanh",
+      "colloc": [
+        {
+          "hanzi": "拓展业务范围",
+          "pinyin": "tuòzhǎn yèwù fànwéi",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "产品",
+      "pinyin": "chǎnpǐn",
+      "vi": "sản phẩm",
+      "colloc": [
+        {
+          "hanzi": "主导产品",
+          "pinyin": "zhǔdǎo chǎnpǐn",
+          "star": false
+        },
+        {
+          "hanzi": "核心产品",
+          "pinyin": "héxīn chǎnpǐn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "服务",
+      "pinyin": "fúwù",
+      "vi": "dịch vụ, phục vụ",
+      "colloc": [
+        {
+          "hanzi": "提供服务",
+          "pinyin": "tígōng fúwù",
+          "star": false
+        },
+        {
+          "hanzi": "售后服务",
+          "pinyin": "shòuhòu fúwù",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "成立",
+      "pinyin": "chénglì",
+      "vi": "thành lập",
+      "colloc": [
+        {
+          "hanzi": "成立于……",
+          "pinyin": "chénglì yú…",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "总部",
+      "pinyin": "zǒngbù",
+      "vi": "tổng bộ, trụ sở chính",
+      "colloc": [
+        {
+          "hanzi": "总部设在……",
+          "pinyin": "zǒngbù shè zài…",
+          "star": false
+        },
+        {
+          "hanzi": "公司总部",
+          "pinyin": "gōngsī zǒngbù",
+          "star": false
+        }
+      ]
+    }
+  ],
+  "extra": [],
+  "sentences": [
+    {
+      "id": "s-157k3ux",
+      "hanzi": "我们公司在服装行业积累了十五年的专业生产经验。",
+      "pinyin": "Wǒmen gōngsī zài fúzhuāng hángyè jīlěi le shíwǔ nián de zhuānyè shēngchǎn jīngyàn.",
+      "vi": "Công ty chúng tôi đã tích lũy 15 năm kinh nghiệm sản xuất chuyên nghiệp trong ngành may mặc.",
+      "hl": [
+        "行业"
+      ],
+      "word": "行业",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1dey9lu",
+      "hanzi": "行业竞争日趋激烈，企业必须不断创新。",
+      "pinyin": "Hángyè jìngzhēng rìqū jīliè, qǐyè bìxū búduàn chuàngxīn.",
+      "vi": "Cạnh tranh trong ngành ngày càng gay gắt, doanh nghiệp phải không ngừng đổi mới.",
+      "hl": [
+        "行业"
+      ],
+      "word": "行业",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-pk7ji6",
+      "hanzi": "了解相关行业的发展动态有利于制定精准的营销策略。",
+      "pinyin": "Liǎojiě xiāngguān hángyè de fāzhǎn dòngtài yǒulìyú zhìdìng jīngzhǔn de yíngxiāo cèlüè.",
+      "vi": "Nắm được xu hướng phát triển của các ngành liên quan giúp xây dựng chiến lược marketing chính xác.",
+      "hl": [
+        "行业"
+      ],
+      "word": "行业",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-ai2r6d",
+      "hanzi": "我们公司的主营业务是热带水果的加工与出口。",
+      "pinyin": "Wǒmen gōngsī de zhǔyíng yèwù shì rèdài shuǐguǒ de jiāgōng yǔ chūkǒu.",
+      "vi": "Mảng kinh doanh chính của công ty chúng tôi là chế biến và xuất khẩu trái cây nhiệt đới.",
+      "hl": [
+        "主营"
+      ],
+      "word": "主营",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1c35tjg",
+      "hanzi": "他们是一家主营服装代工出口的跨国贸易企业。",
+      "pinyin": "Tāmen shì yì jiā zhǔyíng fúzhuāng dàigōng chūkǒu de kuàguó màoyì qǐyè.",
+      "vi": "Họ là một doanh nghiệp thương mại đa quốc gia, kinh doanh chính là gia công may mặc xuất khẩu.",
+      "hl": [
+        "主营"
+      ],
+      "word": "主营",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-18myiby",
+      "hanzi": "请问贵公司的主营产品包含智能厨房设备吗？",
+      "pinyin": "Qǐngwèn guì gōngsī de zhǔyíng chǎnpǐn bāohán zhìnéng chúfáng shèbèi ma?",
+      "vi": "Xin hỏi sản phẩm chính của quý công ty có bao gồm thiết bị nhà bếp thông minh không?",
+      "hl": [
+        "主营"
+      ],
+      "word": "主营",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1v1u6bg",
+      "hanzi": "我们公司的业务范围覆盖东南亚及中国华南市场。",
+      "pinyin": "Wǒmen gōngsī de yèwù fànwéi fùgài Dōngnányà jí Zhōngguó Huánán shìchǎng.",
+      "vi": "Phạm vi kinh doanh của công ty chúng tôi bao phủ Đông Nam Á và thị trường Hoa Nam, Trung Quốc.",
+      "hl": [
+        "业务范围"
+      ],
+      "word": "业务范围",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-166xvxi",
+      "hanzi": "这家公司业务范围涵盖了多个行业，包括能源、金融等等。",
+      "pinyin": "Zhè jiā gōngsī yèwù fànwéi hángài le duō ge hángyè, bāokuò néngyuán, jīnróng děngděng.",
+      "vi": "Phạm vi kinh doanh của công ty này bao gồm nhiều ngành như năng lượng, tài chính, v.v.",
+      "hl": [
+        "业务范围"
+      ],
+      "word": "业务范围",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-125dvck",
+      "hanzi": "为了拓展海外市场，我们正在找有经验的国际业务合作伙伴。",
+      "pinyin": "Wèile tuòzhǎn hǎiwài shìchǎng, wǒmen zhèngzài zhǎo yǒu jīngyàn de guójì yèwù hézuò huǒbàn.",
+      "vi": "Để mở rộng thị trường nước ngoài, chúng tôi đang tìm đối tác kinh doanh quốc tế có kinh nghiệm.",
+      "hl": [],
+      "word": "业务范围",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-zdkzp6",
+      "hanzi": "高品质的产品赢得了海外客户的一致好评。",
+      "pinyin": "Gāo pǐnzhì de chǎnpǐn yíngdé le hǎiwài kèhù de yízhì hǎopíng.",
+      "vi": "Sản phẩm chất lượng cao đã nhận được đánh giá tốt từ khách hàng nước ngoài.",
+      "hl": [
+        "产品"
+      ],
+      "word": "产品",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1jqyzp8",
+      "hanzi": "越南冷冻榴莲是我们面向中国市场的主导产品。",
+      "pinyin": "Yuènán lěngdòng liúlián shì wǒmen miànxiàng Zhōngguó shìchǎng de zhǔdǎo chǎnpǐn.",
+      "vi": "Sầu riêng đông lạnh Việt Nam là sản phẩm chủ lực của chúng tôi cho thị trường Trung Quốc.",
+      "hl": [
+        "产品"
+      ],
+      "word": "产品",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-eejyc6",
+      "hanzi": "这款新研发的智能音箱是公司的核心产品。",
+      "pinyin": "Zhè kuǎn xīn yánfā de zhìnéng yīnxiāng shì gōngsī de héxīn chǎnpǐn.",
+      "vi": "Mẫu loa thông minh mới phát triển này là sản phẩm cốt lõi của công ty.",
+      "hl": [
+        "产品"
+      ],
+      "word": "产品",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-5cz53y",
+      "hanzi": "我们的服务范围涵盖了各个领域，以满足不同客户的需求。",
+      "pinyin": "Wǒmen de fúwù fànwéi hángài le gège lǐngyù, yǐ mǎnzú bùtóng kèhù de xūqiú.",
+      "vi": "Phạm vi dịch vụ của chúng tôi bao trùm nhiều lĩnh vực để đáp ứng nhu cầu của các khách hàng khác nhau.",
+      "hl": [
+        "服务"
+      ],
+      "word": "服务",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-zfvgj7",
+      "hanzi": "我们致力于为全球客户提供服务，包括定制与配送。",
+      "pinyin": "Wǒmen zhìlìyú wèi quánqiú kèhù tígōng fúwù, bāokuò dìngzhì yǔ pèisòng.",
+      "vi": "Chúng tôi nỗ lực cung cấp dịch vụ cho khách hàng toàn cầu, bao gồm đặt làm riêng và giao hàng.",
+      "hl": [
+        "服务"
+      ],
+      "word": "服务",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-zx7lti",
+      "hanzi": "完善的售后服务是我们区别于其他竞争对手的关键。",
+      "pinyin": "Wánshàn de shòuhòu fúwù shì wǒmen qūbié yú qítā jìngzhēng duìshǒu de guānjiàn.",
+      "vi": "Dịch vụ hậu mãi hoàn thiện là điểm then chốt giúp chúng tôi khác biệt với đối thủ.",
+      "hl": [
+        "服务"
+      ],
+      "word": "服务",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1ugzip4",
+      "hanzi": "我们打算在今年年底成立一个专门的客服部门。",
+      "pinyin": "Wǒmen dǎsuàn zài jīnnián niándǐ chénglì yí ge zhuānmén de kèfù bùmén.",
+      "vi": "Chúng tôi dự định cuối năm nay thành lập một bộ phận chăm sóc khách hàng riêng.",
+      "hl": [
+        "成立"
+      ],
+      "word": "成立",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-pb9pz3",
+      "hanzi": "我们正在考虑成立一个独立的部门来管理售后服务。",
+      "pinyin": "Wǒmen zhèngzài kǎolǜ chénglì yí ge dúlì de bùmén lái guǎnlǐ shòuhòu fúwù.",
+      "vi": "Chúng tôi đang cân nhắc thành lập một bộ phận độc lập để quản lý dịch vụ hậu mãi.",
+      "hl": [
+        "成立"
+      ],
+      "word": "成立",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-dz6so7",
+      "hanzi": "华为是一家成立于1987年的中国科技公司，现在业务遍及全世界。",
+      "pinyin": "Huáwéi shì yì jiā chénglì yú yī jiǔ bā qī nián de Zhōngguó kējì gōngsī, xiànzài yèwù biànjí quán shìjiè.",
+      "vi": "Huawei là công ty công nghệ Trung Quốc thành lập năm 1987, nay hoạt động khắp thế giới.",
+      "hl": [
+        "成立"
+      ],
+      "word": "成立",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1w8sfft",
+      "hanzi": "我需要去总部开会，大概三天后才能回来。",
+      "pinyin": "Wǒ xūyào qù zǒngbù kāihuì, dàgài sān tiān hòu cái néng huílai.",
+      "vi": "Tôi phải lên trụ sở chính họp, khoảng ba ngày sau mới về được.",
+      "hl": [
+        "总部"
+      ],
+      "word": "总部",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-fpwanu",
+      "hanzi": "这家银行在全球有上千家分行，总部在伦敦。",
+      "pinyin": "Zhè jiā yínháng zài quánqiú yǒu shàng qiān jiā fēnháng, zǒngbù zài Lúndūn.",
+      "vi": "Ngân hàng này có hơn nghìn chi nhánh trên toàn cầu, trụ sở chính ở London.",
+      "hl": [
+        "总部"
+      ],
+      "word": "总部",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1gmy711",
+      "hanzi": "这家跨国公司的总部设在美国，但在中国有很多工厂。",
+      "pinyin": "Zhè jiā kuàguó gōngsī de zǒngbù shè zài Měiguó, dàn zài Zhōngguó yǒu hěn duō gōngchǎng.",
+      "vi": "Trụ sở chính của công ty đa quốc gia này đặt ở Mỹ, nhưng có nhiều nhà máy ở Trung Quốc.",
+      "hl": [
+        "总部"
+      ],
+      "word": "总部",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-eejyk0",
+      "hanzi": "我们公司主要生产、出口智能家用电器。",
+      "pinyin": "Wǒmen gōngsī zhǔyào shēngchǎn, chūkǒu zhìnéng jiāyòng diànqì.",
+      "vi": "Công ty chúng tôi chủ yếu sản xuất và xuất khẩu thiết bị điện gia dụng thông minh.",
+      "hl": [
+        "主要"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-1912r3w",
+      "hanzi": "我们主要做热带水果冻干与浓缩果汁加工。",
+      "pinyin": "Wǒmen zhǔyào zuò rèdài shuǐguǒ dònggān yǔ nóngsuō guǒzhī jiāgōng.",
+      "vi": "Chúng tôi chủ yếu làm sấy lạnh trái cây nhiệt đới và chế biến nước ép cô đặc.",
+      "hl": [
+        "主要"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-i3e48v",
+      "hanzi": "我们的产品主要销往中国华南和华东地区。",
+      "pinyin": "Wǒmen de chǎnpǐn zhǔyào xiāowǎng Zhōngguó Huánán hé Huádōng dìqū.",
+      "vi": "Sản phẩm của chúng tôi chủ yếu tiêu thụ ở khu vực Hoa Nam và Hoa Đông, Trung Quốc.",
+      "hl": [
+        "主要"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-rti1b1",
+      "hanzi": "我们是一家总部在韩国、专注于软件开发的外资企业。",
+      "pinyin": "Wǒmen shì yì jiā zǒngbù zài Hánguó, zhuānzhù yú ruǎnjiàn kāifā de wàizī qǐyè.",
+      "vi": "Chúng tôi là một doanh nghiệp vốn nước ngoài có trụ sở ở Hàn Quốc, chuyên về phát triển phần mềm.",
+      "hl": [
+        "是一家"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-1xxkvoz",
+      "hanzi": "我们是一家成立十五年、主营纺织品出口的公司。",
+      "pinyin": "Wǒmen shì yì jiā chénglì shíwǔ nián, zhǔyíng fǎngzhīpǐn chūkǒu de gōngsī.",
+      "vi": "Chúng tôi là một công ty đã thành lập 15 năm, kinh doanh chính là xuất khẩu hàng dệt may.",
+      "hl": [
+        "是一家"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-1lgqzl4",
+      "hanzi": "我们是一家跨国经营、业务覆盖东南亚的综合贸易公司。",
+      "pinyin": "Wǒmen shì yì jiā kuàguó jīngyíng, yèwù fùgài Dōngnányà de zōnghé màoyì gōngsī.",
+      "vi": "Chúng tôi là một công ty thương mại tổng hợp kinh doanh đa quốc gia, hoạt động phủ khắp Đông Nam Á.",
+      "hl": [
+        "是一家"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-kfnydo",
+      "hanzi": "我们公司很大，做很多东西，你们可以看看。",
+      "pinyin": "Wǒmen gōngsī hěn dà, zuò hěn duō dōngxi, nǐmen kěyǐ kànkan.",
+      "vi": "Cách A (mơ hồ): Công ty chúng tôi rất lớn, làm nhiều thứ lắm, các anh xem thử đi.",
+      "hl": [],
+      "word": null,
+      "group": "Đối chiếu: hai cách giới thiệu công ty"
+    },
+    {
+      "id": "s-82anzw",
+      "hanzi": "我们是一家成立于2015年、主营纺织品代工的公司，总部在胡志明市。",
+      "pinyin": "Wǒmen shì yì jiā chénglì yú èr líng yī wǔ nián, zhǔyíng fǎngzhīpǐn dàigōng de gōngsī, zǒngbù zài Húzhìmíng Shì.",
+      "vi": "Cách B (chuyên nghiệp): Chúng tôi là công ty thành lập năm 2015, kinh doanh chính là gia công hàng dệt may, trụ sở ở TP. Hồ Chí Minh.",
+      "hl": [],
+      "word": null,
+      "group": "Đối chiếu: hai cách giới thiệu công ty"
+    },
+    {
+      "id": "s-ymkqgg",
+      "hanzi": "黎经理的公司总部在哪里？",
+      "pinyin": "Lí jīnglǐ de gōngsī zǒngbù zài nǎlǐ?",
+      "vi": "Trụ sở chính công ty của giám đốc Lê ở đâu?",
+      "hl": [],
+      "word": null,
+      "group": "Nghe & đáp"
+    },
+    {
+      "id": "s-mxs3zr",
+      "hanzi": "总部在越南河内。",
+      "pinyin": "Zǒngbù zài Yuènán Hénèi.",
+      "vi": "Trụ sở chính ở Hà Nội, Việt Nam.",
+      "hl": [],
+      "word": null,
+      "group": "Nghe & đáp"
+    },
+    {
+      "id": "s-1tus7ws",
+      "hanzi": "他们在什么地方设有分公司？",
+      "pinyin": "Tāmen zài shénme dìfang shè yǒu fēngōngsī?",
+      "vi": "Họ có chi nhánh ở đâu?",
+      "hl": [],
+      "word": null,
+      "group": "Nghe & đáp"
+    },
+    {
+      "id": "s-111hrq3",
+      "hanzi": "在中国广州设有分公司。",
+      "pinyin": "Zài Zhōngguó Guǎngzhōu shè yǒu fēngōngsī.",
+      "vi": "Có chi nhánh ở Quảng Châu, Trung Quốc.",
+      "hl": [],
+      "word": null,
+      "group": "Nghe & đáp"
+    },
+    {
+      "id": "s-1xlsmoh",
+      "hanzi": "这家公司成立多久了？主营什么业务？",
+      "pinyin": "Zhè jiā gōngsī chénglì duō jiǔ le? Zhǔyíng shénme yèwù?",
+      "vi": "Công ty này thành lập bao lâu rồi? Kinh doanh chính mảng gì?",
+      "hl": [],
+      "word": null,
+      "group": "Nghe & đáp"
+    },
+    {
+      "id": "s-2jid4r",
+      "hanzi": "成立已有八年，主营家用电器研发与出口。",
+      "pinyin": "Chénglì yǐ yǒu bā nián, zhǔyíng jiāyòng diànqì yánfā yǔ chūkǒu.",
+      "vi": "Đã thành lập 8 năm, kinh doanh chính là nghiên cứu phát triển và xuất khẩu đồ điện gia dụng.",
+      "hl": [],
+      "word": null,
+      "group": "Nghe & đáp"
+    },
+    {
+      "id": "s-196vzqa",
+      "hanzi": "你们工厂有多大？能接五十万件的订单吗？",
+      "pinyin": "Nǐmen gōngchǎng yǒu duō dà? Néng jiē wǔshí wàn jiàn de dìngdān ma?",
+      "vi": "Nhà máy các anh rộng bao nhiêu? Có nhận được đơn 500 nghìn chiếc không?",
+      "hl": [],
+      "word": null,
+      "group": "Thẻ biến số"
+    }
+  ],
+  "structures": [
+    {
+      "id": "g-lxjeeu",
+      "pattern": "主要 + 生产 / 做 / 销往……",
+      "pinyin": "zhǔyào + shēngchǎn / zuò / xiāowǎng…",
+      "meaning": "chủ yếu sản xuất / làm / tiêu thụ sang… (giới thiệu hoạt động kinh doanh chính)",
+      "notes": [
+        "**主要生产 / 做……**: giới thiệu sản phẩm hoặc dịch vụ kinh doanh chính.",
+        "**主要销往……**: giới thiệu thị trường tiêu thụ chính."
+      ],
+      "tables": [],
+      "examples": [
+        "s-eejyk0",
+        "s-1912r3w",
+        "s-i3e48v"
+      ]
+    },
+    {
+      "id": "g-140f0x8",
+      "pattern": "是一家……的公司",
+      "pinyin": "shì yì jiā … de gōngsī",
+      "meaning": "là một công ty… (khái quát tình hình công ty)",
+      "notes": [
+        "Giữa 一家 và 的公司 là **định ngữ**: thời gian thành lập, trụ sở chính, lĩnh vực kinh doanh chính.",
+        "Thành phần trung tâm có thể là 公司 / 企业 / 工厂."
+      ],
+      "tables": [],
+      "examples": [
+        "s-rti1b1",
+        "s-1xxkvoz",
+        "s-1lgqzl4"
+      ]
+    }
+  ],
+  "patterns": [],
+  "notes": [
+    "**Cách giới thiệu tốt** (slide Đối chiếu): có **thời gian thành lập + lĩnh vực kinh doanh chính + trụ sở chính**, ngắn gọn, chuyên nghiệp, đáng tin. Tránh kiểu mơ hồ \"công ty rất lớn, làm nhiều thứ\".",
+    "**Chốt P1 – 01**: nói **ngành nghề và lĩnh vực kinh doanh chính** trước, để khách biết ngay bạn làm gì.",
+    "**Chốt P1 – 02**: dùng **thời gian thành lập, trụ sở chính và quy mô** để tăng độ tin cậy.",
+    "**Chốt P1 – 03**: thông tin phải chính xác, **con số phải rõ ràng**.",
+    "*(Bài này chưa có bản tóm tắt buổi học. Nội dung lấy từ slide, bản dịch do Claude dịch.)*"
+  ],
+  "comparisons": [],
+  "dialogues": [
+    {
+      "title": "Hội thoại: 史密斯 và 黎经理",
+      "lines": [
+        {
+          "who": "A · 史密斯",
+          "hanzi": "黎经理，您好！看了你们展位的样品，我想了解一下，贵公司主要做什么业务？",
+          "pinyin": "Lí jīnglǐ, nín hǎo! Kàn le nǐmen zhǎnwèi de yàngpǐn, wǒ xiǎng liǎojiě yíxià, guì gōngsī zhǔyào zuò shénme yèwù?",
+          "vi": "Chào giám đốc Lê! Xem hàng mẫu ở gian hàng của các anh, tôi muốn tìm hiểu quý công ty chủ yếu kinh doanh mảng gì?",
+          "hl": []
+        },
+        {
+          "who": "B · 黎经理",
+          "hanzi": "史密斯先生，您好！我们是一家主营家用电器研发与出口的跨国公司。总部在越南河内，在中国广州设有分公司。",
+          "pinyin": "Shǐmìsī xiānsheng, nín hǎo! Wǒmen shì yì jiā zhǔyíng jiāyòng diànqì yánfā yǔ chūkǒu de kuàguó gōngsī. Zǒngbù zài Yuènán Hénèi, zài Zhōngguó Guǎngzhōu shè yǒu fēngōngsī.",
+          "vi": "Chào ông Smith! Chúng tôi là công ty đa quốc gia, kinh doanh chính là nghiên cứu phát triển và xuất khẩu đồ điện gia dụng. Trụ sở chính ở Hà Nội, có chi nhánh ở Quảng Châu, Trung Quốc.",
+          "hl": []
+        },
+        {
+          "who": "A · 史密斯",
+          "hanzi": "公司规模真大啊！请问你们成立多久了？主要市场在哪里？",
+          "pinyin": "Gōngsī guīmó zhēn dà a! Qǐngwèn nǐmen chénglì duō jiǔ le? Zhǔyào shìchǎng zài nǎlǐ?",
+          "vi": "Quy mô công ty lớn thật! Xin hỏi các anh thành lập bao lâu rồi? Thị trường chính ở đâu?",
+          "hl": []
+        },
+        {
+          "who": "B · 黎经理",
+          "hanzi": "我们公司成立已有八年，业务范围主要覆盖东南亚和中国市场。",
+          "pinyin": "Wǒmen gōngsī chénglì yǐ yǒu bā nián, yèwù fànwéi zhǔyào fùgài Dōngnányà hé Zhōngguó shìchǎng.",
+          "vi": "Công ty chúng tôi đã thành lập 8 năm, phạm vi kinh doanh chủ yếu bao phủ Đông Nam Á và thị trường Trung Quốc.",
+          "hl": []
+        }
+      ]
+    }
+  ]
+}

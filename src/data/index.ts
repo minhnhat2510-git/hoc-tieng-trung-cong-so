@@ -51,8 +51,28 @@ export function cardsFor(includeExtra: boolean): Card[] {
   return out
 }
 
+export function sessionDate(s: Session) {
+  if (!s.date) return ''
+  const [, m, d] = s.date.split('-')
+  return `${d}/${m}`
+}
 export function sessionLabel(s: Session) {
-  const [y, m, d] = s.date.split('-')
-  void y
-  return `Bài ${s.lesson} · buổi ${s.session} (${d}/${m})`
+  return s.date ? `Bài ${s.lesson} · buổi ${s.session} (${sessionDate(s)})` : `Bài ${s.lesson} · phần ${s.session}`
+}
+
+/** Câu dùng cho thẻ dịch Việt → Trung. */
+const SKIP_GROUP = /Đối chiếu|Tổng kết|Nghe & đáp|Thẻ biến số|Bài tập|Mẫu nói|thẻ thực hành/i
+export const translatable: { sent: Sentence; lesson: number; session: string }[] = []
+{
+  const seenT = new Set<string>()
+  for (const s of sessions) for (const x of s.sentences) {
+    if (seenT.has(x.id) || !x.vi || !x.pinyin || x.hanzi.includes('…') || SKIP_GROUP.test(x.group)) continue
+    const n = x.hanzi.replace(/[^\u3400-\u9fff]/g, '').length
+    if (n < 5 || n > 36) continue
+    seenT.add(x.id)
+    translatable.push({ sent: x, lesson: s.lesson, session: s.id })
+  }
+}
+export function sentenceCards(): Card[] {
+  return translatable.map((t) => ({ id: 'sent:' + t.sent.id, kind: 'sent' as const, ...t }))
 }

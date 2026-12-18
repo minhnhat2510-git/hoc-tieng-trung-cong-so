@@ -1,6 +1,7 @@
 import { useState } from 'preact/hooks'
 import type { Word } from '../types'
-import { lessons, sessions, words } from '../data'
+import { words } from '../data'
+import { ScopeSelect } from './Practice'
 import { useStore } from '../store'
 import { speak } from '../tts'
 import { Header, shuffle } from '../ui'
@@ -44,7 +45,7 @@ function makeQuestion(w: Word, pool: Word[], kinds: QKind[]): Q | null {
   return null
 }
 
-export function Quiz() {
+export function Quiz({ onExit }: { onExit: () => void }) {
   const st = useStore()
   const [scope, setScope] = useState<string>('all')
   const [onlyLearned, setOnlyLearned] = useState(false)
@@ -78,19 +79,9 @@ export function Quiz() {
     const n = poolFor().length
     return (
       <div class="screen">
-        <Header title="Luyện tập trắc nghiệm" />
+        <Header title="Trắc nghiệm từ vựng" onBack={onExit} />
         <div class="pad form">
-          <label>Phạm vi
-            <select value={scope} onChange={(e) => setScope((e.target as HTMLSelectElement).value)}>
-              <option value="all">Tất cả các bài</option>
-              {lessons.map((l) => (
-                <>
-                  <option value={'L' + l}>Bài {l} (cả bài)</option>
-                  {sessions.filter((s) => s.lesson === l).map((s) => <option value={s.id}>   Bài {l} · buổi {s.session}</option>)}
-                </>
-              ))}
-            </select>
-          </label>
+          <ScopeSelect value={scope} onChange={setScope} />
           <label class="check"><input type="checkbox" checked={coreOnly} onChange={(e) => setCoreOnly((e.target as HTMLInputElement).checked)} /> Chỉ từ chính (bỏ từ mở rộng)</label>
           <label class="check"><input type="checkbox" checked={onlyLearned} onChange={(e) => setOnlyLearned((e.target as HTMLInputElement).checked)} /> Chỉ từ đã học trong "Ôn hôm nay"</label>
           <label>Số câu

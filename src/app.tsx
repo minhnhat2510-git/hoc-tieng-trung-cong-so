@@ -3,7 +3,7 @@ import type { Card } from './types'
 import { Today } from './screens/Today'
 import { Review } from './screens/Review'
 import { LessonList, SessionView } from './screens/Lessons'
-import { Quiz } from './screens/Quiz'
+import { Practice } from './screens/Practice'
 import { Settings } from './screens/Settings'
 import { requestPersist } from './store'
 import './app.css'
@@ -28,7 +28,7 @@ export function App() {
   else if (tab === 'lessons') body = sessionId
     ? <SessionView id={sessionId} onBack={() => setSessionId(null)} cram={(cards, title) => setOverlay({ type: 'review', cards, srs: false, title })} />
     : <LessonList open={setSessionId} />
-  else if (tab === 'quiz') body = <Quiz />
+  else if (tab === 'quiz') body = <Practice cram={(cards, title) => setOverlay({ type: 'review', cards, srs: false, title })} />
   else body = <Settings />
 
   const tabs: [TabKey, string, string][] = [['today', '📅', 'Hôm nay'], ['lessons', '📚', 'Bài học'], ['quiz', '🎯', 'Luyện tập'], ['settings', '⚙️', 'Cài đặt']]

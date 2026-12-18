@@ -1,6 +1,6 @@
 import { useState } from 'preact/hooks'
 import type { Card, Session, Word } from '../types'
-import { examplesFor, lessons, sentenceById, sessionById, sessions, sessionLabel, wordByKey } from '../data'
+import { examplesFor, lessons, sentenceById, sessionById, sessionDate, sessions, sessionLabel, wordByKey } from '../data'
 import { useStore } from '../store'
 import { speak } from '../tts'
 import { FlagButton, Header, Hl, Md, Py, Speak, TableView } from '../ui'
@@ -23,7 +23,7 @@ export function LessonList({ open }: { open: (id: string) => void }) {
                 return (
                   <button class="sess-row" onClick={() => open(s.id)}>
                     <div>
-                      <b>Buổi {s.session}</b> <span class="muted">· {s.date.split('-').reverse().slice(0, 2).join('/')}</span>
+                      <b>{s.date ? `Buổi ${s.session}` : `Phần ${s.session}`}</b> <span class="muted">· {s.date ? sessionDate(s) : 'từ slide'}</span>
                       <div class="sess-topic">{s.topic}</div>
                     </div>
                     <span class="pill">{learned}/{keys.length}</span>
@@ -33,7 +33,7 @@ export function LessonList({ open }: { open: (id: string) => void }) {
             </section>
           )
         })}
-        <p class="muted center small">Bài 1–2 sẽ được thêm ở đợt 2.</p>
+        <p class="muted center small">Bài 1–2 lấy từ slide (chưa có bản tóm tắt buổi học), bản dịch do Claude dịch.</p>
       </div>
     </div>
   )

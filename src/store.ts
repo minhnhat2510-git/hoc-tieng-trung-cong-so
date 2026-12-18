@@ -1,9 +1,9 @@
 import { useEffect, useState } from 'preact/hooks'
 
 export interface CardState { due: number; ivl: number; ease: number; reps: number; lapses: number; last: number }
-export interface Settings { newPerDay: number; revPerDay: number; includeExtra: boolean; showPinyin: boolean; rate: number; autoSpeak: boolean; voiceURI: string }
+export interface Settings { newPerDay: number; revPerDay: number; includeExtra: boolean; sentCards: boolean; sentPerDay: number; showPinyin: boolean; rate: number; autoSpeak: boolean; voiceURI: string }
 export interface Flag { label: string; at: number; note: string }
-export interface DayLog { new: number; rev: number }
+export interface DayLog { new: number; rev: number; newSent?: number }
 export interface State {
   version: 1
   cards: Record<string, CardState>
@@ -13,7 +13,7 @@ export interface State {
 }
 
 const KEY = 'tq-ontap.v1'
-export const defaultSettings: Settings = { newPerDay: 15, revPerDay: 100, includeExtra: true, showPinyin: true, rate: 0.85, autoSpeak: false, voiceURI: '' }
+export const defaultSettings: Settings = { newPerDay: 15, revPerDay: 100, includeExtra: true, sentCards: true, sentPerDay: 5, showPinyin: true, rate: 0.85, autoSpeak: false, voiceURI: '' }
 
 function load(): State {
   try {

@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'preact/hooks'
-import type { Card } from '../types'
-import { examplesFor, sessionById, sessionLabel } from '../data'
+import type { Card, Word } from '../types'
+import { examplesFor, sessionById, sessionLabel, wordByKey } from '../data'
 import { type Grade, previewLabel, schedule } from '../srs'
 import { setState, today, useStore } from '../store'
 import { speak } from '../tts'
@@ -18,6 +18,7 @@ export function Review({ cards, srs, title, onDone }: Props) {
   const st = useStore()
   const [queue, setQueue] = useState<Card[]>(cards)
   const [shown, setShown] = useState(false)
+  const [hint, setHint] = useState(false)
   const [done, setDone] = useState(0)
   const [again, setAgain] = useState(0)
   const card = queue[0]
@@ -29,7 +30,7 @@ export function Review({ cards, srs, title, onDone }: Props) {
   useEffect(() => {
     if (!card) return
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); if (!shown) setShown(true) }
+      if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); if (!shown) reveal() }
       if (shown && '1234'.includes(e.key)) answer(Number(e.key) as Grade)
     }
     window.addEventListener('keydown', onKey)
@@ -52,13 +53,18 @@ export function Review({ cards, srs, title, onDone }: Props) {
 
   const prev = st.cards[card.id]
 
+  function reveal() {
+    setShown(true)
+    if (card.kind === 'sent') speak(card.sent.hanzi)
+  }
+
   function answer(g: Grade) {
     if (srs) {
       setState((s) => {
         const day = today()
         const old = s.cards[card.id]
         const log = (s.log[day] ??= { new: 0, rev: 0 })
-        if (!old) log.new++
+        if (!old) { if (card.kind === 'sent') log.newSent = (log.newSent ?? 0) + 1; else log.new++ }
         else if (old.last < day || old.reps > 0) log.rev++
         s.cards[card.id] = schedule(old, g, day)
       })
@@ -66,76 +72,40 @@ export function Review({ cards, srs, title, onDone }: Props) {
     const rest = queue.slice(1)
     if (g === 1) {
       setAgain((n) => n + 1)
-      const pos = Math.min(rest.length, 3)
-      rest.splice(pos, 0, card)
+      rest.splice(Math.min(rest.length, 3), 0, card)
     } else setDone((n) => n + 1)
     setQueue(rest)
     setShown(false)
+    setHint(false)
   }
 
-  const w = card.word
-  const exs = examplesFor(w.hanzi, 2)
-  const sess = sessionById.get(w.sessions[0])
+  const sessId = card.kind === 'sent' ? card.session : card.word.sessions[0]
+  const sess = sessionById.get(sessId)
+  const tag = card.kind === 'rec' ? 'Chữ Hán → nghĩa' : card.kind === 'prod' ? 'Tiếng Việt → chữ Hán' : 'Dịch câu Việt → Trung'
 
   return (
     <div class="screen review">
       <Header title={title} onBack={onDone} right={<span class="count">{queue.length}</span>} />
-      <div class="card" onClick={() => !shown && setShown(true)}>
+      <div class="card" onClick={() => !shown && reveal()}>
         <div class="card-tag">
-          {card.kind === 'rec' ? 'Chữ Hán → nghĩa' : 'Tiếng Việt → chữ Hán'}
+          {tag}
           {sess && <> · {sessionLabel(sess)}</>}
-          {!w.core && <> · mở rộng</>}
+          {card.kind !== 'sent' && !card.word.core && <> · mở rộng</>}
           {srs && !prev && <span class="new-badge">mới</span>}
         </div>
 
-        {card.kind === 'rec' ? (
-          <div class="front">
-            <div class="hz-big">{w.hanzi}</div>
-            <Speak text={w.hanzi} />
-          </div>
+        {card.kind === 'sent' ? (
+          <SentenceCard card={card} shown={shown} hint={hint} onHint={() => setHint(true)} />
         ) : (
-          <div class="front">
-            <div class="vi-big">{w.vi}</div>
-          </div>
+          <WordCard word={card.word} kind={card.kind} shown={shown} />
         )}
 
-        {shown ? (
-          <div class="answer">
-            <hr />
-            {card.kind === 'prod' && (
-              <>
-                <div class="hz-big">{w.hanzi}</div>
-                <Speak text={w.hanzi} />
-              </>
-            )}
-            <div class="py-big">{w.pinyin}</div>
-            {card.kind === 'rec' && <div class="vi">{w.vi}</div>}
-            {w.colloc.length > 0 && (
-              <ul class="colloc">
-                {w.colloc.slice(0, 4).map((c) => (
-                  <li onClick={(e) => { e.stopPropagation(); speak(c.hanzi) }}>
-                    <span class="hz">{c.hanzi}</span> <span class="py-inline">{c.pinyin}</span>
-                  </li>
-                ))}
-              </ul>
-            )}
-            {exs.map((x) => (
-              <div class="ex" onClick={(e) => { e.stopPropagation(); speak(x.hanzi) }}>
-                <div class="hz"><Hl text={x.hanzi} hl={[w.hanzi]} /></div>
-                <div class="py-inline">{x.pinyin}</div>
-                {x.vi && <div class="vi-sm">{x.vi}</div>}
-              </div>
-            ))}
-            <div class="card-foot"><FlagButton id={'w:' + w.key} label={`${w.hanzi} (${w.pinyin}) – ${w.vi}`} /></div>
-          </div>
-        ) : (
-          <div class="tap-hint">Chạm để xem đáp án</div>
-        )}
+        {!shown && <div class="tap-hint">{card.kind === 'sent' ? 'Nói hoặc viết ra câu tiếng Trung, rồi chạm để xem đáp án' : 'Chạm để xem đáp án'}</div>}
       </div>
 
       <div class="answer-bar">
         {!shown ? (
-          <button class="btn primary wide" onClick={() => setShown(true)}>Hiện đáp án</button>
+          <button class="btn primary wide" onClick={reveal}>Hiện đáp án</button>
         ) : srs ? (
           ([1, 2, 3, 4] as Grade[]).map((g) => (
             <button class={'grade g' + g} onClick={() => answer(g)}>
@@ -151,5 +121,73 @@ export function Review({ cards, srs, title, onDone }: Props) {
         )}
       </div>
     </div>
+  )
+}
+
+function WordCard({ word: w, kind, shown }: { word: Word; kind: 'rec' | 'prod'; shown: boolean }) {
+  const exs = shown ? examplesFor(w.hanzi, 2) : []
+  return (
+    <>
+      {kind === 'rec' ? (
+        <div class="front">
+          <div class="hz-big">{w.hanzi}</div>
+          <Speak text={w.hanzi} />
+        </div>
+      ) : (
+        <div class="front"><div class="vi-big">{w.vi}</div></div>
+      )}
+      {shown && (
+        <div class="answer">
+          <hr />
+          {kind === 'prod' && (<><div class="hz-big">{w.hanzi}</div><Speak text={w.hanzi} /></>)}
+          <div class="py-big">{w.pinyin}</div>
+          {kind === 'rec' && <div class="vi">{w.vi}</div>}
+          {w.colloc.length > 0 && (
+            <ul class="colloc">
+              {w.colloc.slice(0, 4).map((c) => (
+                <li onClick={(e) => { e.stopPropagation(); speak(c.hanzi) }}>
+                  <span class="hz">{c.hanzi}</span> <span class="py-inline">{c.pinyin}</span>
+                </li>
+              ))}
+            </ul>
+          )}
+          {exs.map((x) => (
+            <div class="ex" onClick={(e) => { e.stopPropagation(); speak(x.hanzi) }}>
+              <div class="hz"><Hl text={x.hanzi} hl={[w.hanzi]} /></div>
+              <div class="py-inline">{x.pinyin}</div>
+              {x.vi && <div class="vi-sm">{x.vi}</div>}
+            </div>
+          ))}
+          <div class="card-foot"><FlagButton id={'w:' + w.key} label={`${w.hanzi} (${w.pinyin}) – ${w.vi}`} /></div>
+        </div>
+      )}
+    </>
+  )
+}
+
+function SentenceCard({ card, shown, hint, onHint }: { card: Extract<Card, { kind: 'sent' }>; shown: boolean; hint: boolean; onHint: () => void }) {
+  const x = card.sent
+  // Gợi ý: các từ đã học có trong câu
+  const keys = [...new Set([x.word, ...x.hl].filter(Boolean) as string[])]
+    .map((k) => wordByKey.get(k) ?? null)
+    .filter(Boolean) as Word[]
+  return (
+    <>
+      <div class="front"><div class="vi-big sent-vi">{x.vi}</div></div>
+      {!shown && keys.length > 0 && (
+        hint
+          ? <div class="hint-box">{keys.map((w) => <span class="chip">{w.hanzi} <small>{w.pinyin}</small></span>)}</div>
+          : <button class="btn sm" onClick={(e) => { e.stopPropagation(); onHint() }}>💡 Gợi ý từ khóa</button>
+      )}
+      {shown && (
+        <div class="answer">
+          <hr />
+          <div class="sent-answer" onClick={(e) => { e.stopPropagation(); speak(x.hanzi) }}><Hl text={x.hanzi} hl={x.hl} /></div>
+          <Speak text={x.hanzi} />
+          <div class="py-inline sent-py">{x.pinyin}</div>
+          <div class="card-foot"><FlagButton id={x.id} label={`${x.hanzi} – ${x.vi}`} /></div>
+        </div>
+      )}
+    </>
   )
 }

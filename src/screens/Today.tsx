@@ -32,8 +32,8 @@ export function Today({ start, openSession }: { start: (cards: Card[]) => void; 
         <div class="today-box">
           <div class="today-nums">
             <div><b class="n-due">{due.length}</b><span>cần ôn</span></div>
-            <div><b class="n-new">{fresh.length}</b><span>từ mới</span></div>
-            <div><b>{log.new + log.rev}</b><span>đã làm hôm nay</span></div>
+            <div><b class="n-new">{fresh.length}</b><span>thẻ mới</span></div>
+            <div><b>{log.new + log.rev + (log.newSent ?? 0)}</b><span>đã làm hôm nay</span></div>
           </div>
           {total > 0 ? (
             <button class="btn primary wide big" onClick={() => start(mixed())}>Bắt đầu ôn ({total})</button>

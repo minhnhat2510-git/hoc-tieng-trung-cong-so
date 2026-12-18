@@ -25,6 +25,7 @@ export interface Session {
   notes: Note[]
   comparisons: (Table & { title: string })[]
   dialogues: Dialogue[]
+  source?: string
 }
 
 /** Một từ đã gộp qua các buổi (khóa = chữ Hán). */
@@ -40,5 +41,7 @@ export interface Word {
   order: number
 }
 
-export type CardKind = 'rec' | 'prod'
-export interface Card { id: string; kind: CardKind; word: Word }
+export type CardKind = 'rec' | 'prod' | 'sent'
+export type Card =
+  | { id: string; kind: 'rec' | 'prod'; word: Word }
+  | { id: string; kind: 'sent'; sent: Sentence; lesson: number; session: string }

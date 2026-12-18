@@ -1,5 +1,5 @@
 import type { Card } from './types'
-import { cardsFor } from './data'
+import { cardsFor, sentenceCards, words } from './data'
 import { type CardState, type State, dayLog, today } from './store'
 
 export type Grade = 1 | 2 | 3 | 4 // Quên / Khó / Được / Dễ
@@ -35,34 +35,57 @@ export function previewLabel(prev: CardState | undefined, g: Grade): string {
   return `${(d / 365).toFixed(1)} n`
 }
 
+function allCards(st: State): Card[] {
+  return [...cardsFor(st.settings.includeExtra), ...(st.settings.sentCards ? sentenceCards() : [])]
+}
+
+/** Bài đã học ít nhất một nửa số từ chính thì mở thẻ dịch câu của bài đó. */
+function unlockedLessons(st: State): Set<number> {
+  const tot: Record<number, number> = {}, done: Record<number, number> = {}
+  for (const w of words) if (w.core) {
+    tot[w.lesson] = (tot[w.lesson] ?? 0) + 1
+    if (st.cards['rec:' + w.key]) done[w.lesson] = (done[w.lesson] ?? 0) + 1
+  }
+  return new Set(Object.keys(tot).map(Number).filter((l) => (done[l] ?? 0) >= tot[l] / 2))
+}
+
 /** Thẻ đến hạn và thẻ mới cho hôm nay. */
 export function buildToday(st: State): { due: Card[]; fresh: Card[] } {
   const day = today()
   const log = dayLog(st, day)
-  const all = cardsFor(st.settings.includeExtra)
+  const all = allCards(st)
   const due = all
     .filter((c) => st.cards[c.id] && st.cards[c.id].due <= day)
     .sort((a, b) => st.cards[a.id].due - st.cards[b.id].due)
     .slice(0, Math.max(0, st.settings.revPerDay - log.rev))
-  const newLeft = Math.max(0, st.settings.newPerDay - log.new)
+  let newLeft = Math.max(0, st.settings.newPerDay - log.new)
+  let sentLeft = Math.max(0, st.settings.sentPerDay - (log.newSent ?? 0))
+  const open = unlockedLessons(st)
   const fresh: Card[] = []
   for (const c of all) {
-    if (fresh.length >= newLeft) break
     if (st.cards[c.id]) continue
-    if (c.kind === 'prod') {
-      // Thẻ Việt → Hán chỉ mở khi thẻ nhận diện đã học từ hôm trước
-      const r = st.cards['rec:' + c.word.key]
-      if (!r || r.reps < 1 || r.last >= day) continue
+    if (c.kind === 'sent') {
+      if (sentLeft <= 0 || !open.has(c.lesson)) continue
+      sentLeft--
+    } else {
+      if (newLeft <= 0) continue
+      if (c.kind === 'prod') {
+        // Thẻ Việt → Hán chỉ mở khi thẻ nhận diện đã học từ hôm trước
+        const r = st.cards['rec:' + c.word.key]
+        if (!r || r.reps < 1 || r.last >= day) continue
+      }
+      newLeft--
     }
     fresh.push(c)
   }
-  // Ưu tiên thẻ Việt → Hán đã mở (từ đã quen) trước thẻ từ mới hoàn toàn
-  fresh.sort((a, b) => Number(b.kind === 'prod') - Number(a.kind === 'prod'))
+  // Ưu tiên thẻ Việt → Hán đã mở (từ đã quen) trước thẻ từ mới hoàn toàn, thẻ câu để cuối
+  const rank = (c: Card) => (c.kind === 'prod' ? 0 : c.kind === 'rec' ? 1 : 2)
+  fresh.sort((a, b) => rank(a) - rank(b))
   return { due, fresh }
 }
 
 export function stats(st: State) {
-  const all = cardsFor(st.settings.includeExtra)
+  const all = allCards(st)
   let learned = 0, mature = 0
   for (const c of all) {
     const s = st.cards[c.id]
@@ -76,6 +99,6 @@ export function stats(st: State) {
 export function streak(st: State): number {
   let d = today(), n = 0
   if (!st.log[d]) d--
-  while (st.log[d] && st.log[d].new + st.log[d].rev > 0) { n++; d-- }
+  while (st.log[d] && st.log[d].new + st.log[d].rev + (st.log[d].newSent ?? 0) > 0) { n++; d-- }
   return n
 }
