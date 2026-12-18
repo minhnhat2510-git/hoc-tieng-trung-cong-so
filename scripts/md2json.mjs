@@ -1,12 +1,13 @@
 // Chuyển các bản tóm tắt buổi học (md_nguon/Tom_tat_*.md) thành JSON cho app.
-// Cách dùng:  node scripts/md2json.mjs [thư_mục_md] [--force]
+// Cách dùng:  node scripts/md2json.mjs [thư_mục_md] [--force | --only b2-2]
 // Mặc định không ghi đè file JSON đã có (vì có thể đã sửa tay). Dùng --force để tạo lại.
 import fs from 'node:fs'
 import path from 'node:path'
 
 const args = process.argv.slice(2)
 const force = args.includes('--force')
-const srcDir = args.find((a) => !a.startsWith('--')) ?? path.resolve('..', 'md_nguon')
+const only = args.includes('--only') ? args[args.indexOf('--only') + 1] : null
+const srcDir = args.find((a, i) => !a.startsWith('--') && args[i - 1] !== '--only') ?? path.resolve('..', 'md_nguon')
 const outDir = path.resolve('src', 'data', 'sessions')
 fs.mkdirSync(outDir, { recursive: true })
 
@@ -62,11 +63,13 @@ function parseFile(file) {
   const date = `${m[4]}-${m[3]}-${m[2]}`
 
   // ---- Đầu file
-  let title = '', titlePinyin = '', titleVi = '', topic = ''
+  let title = '', titlePinyin = '', titleVi = '', topic = '', explicitSession = 0
   for (let i = 0; i < 15; i++) {
     const l = lines[i] ?? ''
     const t = l.match(/^\*\*Bài\s*\d+[:：]\s*(.+?)\*\*/)
     if (t) title = t[1].trim()
+    const bn = l.match(/^\*\*Bài\s*\d+.*\*\*\s*\(buổi\s*(\d+)\)/)
+    if (bn) explicitSession = Number(bn[1])
     const p = l.match(/^\*([^*]+)\*\s*[–-]\s*(.+)$/)
     if (p && !titlePinyin) { titlePinyin = p[1].trim(); titleVi = p[2].trim() }
     const c = l.match(/^Chủ đề:\s*(.+)$/)
@@ -210,6 +213,9 @@ function parseFile(file) {
       const inl = first.match(/^(.*?)\s+\*([^*]+)\*\s*$/)
       if (!pinyin && inl) { hanzi = inl[1]; pinyin = inl[2] }
       hanzi = hanzi.replace(/^[A-Z][：:]\s*/, '')
+      // Bỏ nhãn tiếng Việt đứng trước câu, vd "Giá: 相比……"
+      const lab = hanzi.match(/^([^\u3400-\u9fff]+?)[：:]\s*(?=\S)/)
+      if (lab && !hasCJK(lab[1]) && lab[1].length < 40) hanzi = hanzi.slice(lab[0].length)
       let vi = viLine ? viLine.replace(/^→\s*/, '') : ''
       if (pinyin.includes('→')) { vi = vi || ''; pinyin = pinyin.split('→')[0].trim().replace(/\*$/, '') }
       const s = addSentence({ hanzi, pinyin, vi, word: sec === 3 ? wordHead : null, group: sec === 3 ? 'Câu ví dụ' : sec === 4 ? (curStruct ? 'Cấu trúc' : h3 || 'Mẫu câu') : h3 || 'Luyện nói' })
@@ -223,7 +229,7 @@ function parseFile(file) {
   function handleTable(head, body) {
     const h0 = head[0]
     if (sec === 3 && /^Từ$/.test(h0) && head.length >= 4 && /Pinyin/i.test(head[1])) {
-      const isExtra = head.length >= 5 || /mở rộng|bổ sung/i.test(h3)
+      const isExtra = head.length >= 5 || /mở rộng|bổ sung|gặp lại|đã học/i.test(h3)
       for (const r of body) {
         const hanzi = clean(stripBold(r[0]))
         if (!hanzi) continue
@@ -259,6 +265,7 @@ function parseFile(file) {
   }
 
   session.dialogues = session.dialogues.filter((d) => d.lines.length)
+  session.explicitSession = explicitSession
   return session
 }
 
@@ -271,11 +278,20 @@ for (const list of Object.values(byLesson)) {
   const withTitle = list.find((s) => s.title)
   for (const s of list) if (!s.title && withTitle) { s.title = withTitle.title; s.titlePinyin = s.titlePinyin || withTitle.titlePinyin }
   list.sort((a, b) => a.date.localeCompare(b.date))
-  list.forEach((s, k) => { s.session = k + 1; s.id = `b${s.lesson}-${k + 1}` })
+  // Ưu tiên số buổi ghi ở đầu file "(buổi N)", còn lại đánh số theo ngày
+  const used = new Set(list.map((s) => s.explicitSession).filter(Boolean))
+  let n = 1
+  for (const s of list) {
+    if (s.explicitSession) s.session = s.explicitSession
+    else { while (used.has(n)) n++; s.session = n; used.add(n) }
+    s.id = `b${s.lesson}-${s.session}`
+  }
+  for (const s of list) delete s.explicitSession
 }
 for (const s of parsed) {
   const out = path.join(outDir, `${s.id}.json`)
-  if (fs.existsSync(out) && !force) { console.log('bỏ qua (đã có):', s.id); continue }
+  if (only && s.id !== only) continue
+  if (fs.existsSync(out) && !force && !only) { console.log('bỏ qua (đã có):', s.id); continue }
   fs.writeFileSync(out, JSON.stringify(s, null, 2) + '\n')
   console.log(`${s.id} ${s.date}  từ:${s.vocab.length} mở rộng:${s.extra.length} câu:${s.sentences.length} cấu trúc:${s.structures.length} mẫu:${s.patterns.length} ghi chú:${s.notes.length} so sánh:${s.comparisons.length} hội thoại:${s.dialogues.map((d) => d.lines.length).join('/')}`)
 }

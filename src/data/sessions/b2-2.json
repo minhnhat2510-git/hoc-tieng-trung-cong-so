@@ -1,18 +1,17 @@
 {
+  "id": "b2-2",
   "lesson": 2,
+  "session": 2,
+  "date": "2026-11-16",
   "title": "参观工厂",
   "titlePinyin": "Cānguān gōngchǎng",
   "titleVi": "Tham quan nhà máy",
-  "source": "pptx",
-  "id": "b2-2",
-  "session": 2,
-  "date": "",
-  "topic": "giới thiệu thị trường, nhóm khách hàng, quy mô và lợi thế cạnh tranh",
+  "topic": "giới thiệu công ty: tổng quan, thị trường, quy mô và lợi thế cạnh tranh",
   "vocab": [
     {
       "hanzi": "市场",
       "pinyin": "shìchǎng",
-      "vi": "thị trường",
+      "vi": "thị trường; chợ",
       "colloc": [
         {
           "hanzi": "主要市场",
@@ -23,6 +22,21 @@
           "hanzi": "目标市场",
           "pinyin": "mùbiāo shìchǎng",
           "star": false
+        },
+        {
+          "hanzi": "市场占有率",
+          "pinyin": "shìchǎng zhànyǒulǜ",
+          "star": false
+        },
+        {
+          "hanzi": "东南亚市场",
+          "pinyin": "Dōngnányà shìchǎng",
+          "star": true
+        },
+        {
+          "hanzi": "国内市场",
+          "pinyin": "guónèi shìchǎng",
+          "star": true
         }
       ]
     },
@@ -34,6 +48,11 @@
         {
           "hanzi": "目标客户群",
           "pinyin": "mùbiāo kèhùqún",
+          "star": false
+        },
+        {
+          "hanzi": "客户群主要是……",
+          "pinyin": "kèhùqún zhǔyào shì …",
           "star": false
         }
       ]
@@ -52,6 +71,16 @@
           "hanzi": "竞争优势",
           "pinyin": "jìngzhēng yōushì",
           "star": false
+        },
+        {
+          "hanzi": "发挥……优势",
+          "pinyin": "fāhuī … yōushì",
+          "star": false
+        },
+        {
+          "hanzi": "trái nghĩa 劣势",
+          "pinyin": "lièshì",
+          "star": true
         }
       ]
     },
@@ -68,6 +97,16 @@
         {
           "hanzi": "公司规模",
           "pinyin": "gōngsī guīmó",
+          "star": false
+        },
+        {
+          "hanzi": "业务规模",
+          "pinyin": "yèwù guīmó",
+          "star": true
+        },
+        {
+          "hanzi": "扩大规模",
+          "pinyin": "kuòdà guīmó",
           "star": false
         }
       ]
@@ -86,6 +125,11 @@
           "hanzi": "业务覆盖",
           "pinyin": "yèwù fùgài",
           "star": false
+        },
+        {
+          "hanzi": "覆盖东南亚",
+          "pinyin": "fùgài Dōngnányà",
+          "star": false
         }
       ]
     },
@@ -98,13 +142,23 @@
           "hanzi": "设立分公司",
           "pinyin": "shèlì fēngōngsī",
           "star": false
+        },
+        {
+          "hanzi": "设有分公司",
+          "pinyin": "shèyǒu fēngōngsī",
+          "star": false
+        },
+        {
+          "hanzi": "gần nghĩa 分行",
+          "pinyin": "fēnháng",
+          "star": true
         }
       ]
     },
     {
       "hanzi": "知名度",
       "pinyin": "zhīmíngdù",
-      "vi": "mức độ nổi tiếng",
+      "vi": "mức độ nổi tiếng, độ nhận diện",
       "colloc": [
         {
           "hanzi": "提高知名度",
@@ -115,19 +169,298 @@
           "hanzi": "扩大知名度",
           "pinyin": "kuòdà zhīmíngdù",
           "star": false
+        },
+        {
+          "hanzi": "……在中国的知名度",
+          "pinyin": "… zài Zhōngguó de zhīmíngdù",
+          "star": true
         }
       ]
     }
   ],
-  "extra": [],
+  "extra": [
+    {
+      "hanzi": "主营",
+      "pinyin": "zhǔyíng",
+      "vi": "kinh doanh chính",
+      "colloc": [
+        {
+          "hanzi": "主营业务",
+          "pinyin": "zhǔyíng yèwù",
+          "star": false
+        },
+        {
+          "hanzi": "主营产品",
+          "pinyin": "zhǔyíng chǎnpǐn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "业务范围",
+      "pinyin": "yèwù fànwéi",
+      "vi": "phạm vi kinh doanh",
+      "colloc": [
+        {
+          "hanzi": "业务范围覆盖……",
+          "pinyin": "yèwù fànwéi fùgài …",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "成立",
+      "pinyin": "chénglì",
+      "vi": "thành lập",
+      "colloc": [
+        {
+          "hanzi": "成立于……年",
+          "pinyin": "chénglì yú … nián",
+          "star": false
+        },
+        {
+          "hanzi": "成立已有……年",
+          "pinyin": "chénglì yǐ yǒu … nián",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "总部",
+      "pinyin": "zǒngbù",
+      "vi": "trụ sở chính",
+      "colloc": [
+        {
+          "hanzi": "总部在……",
+          "pinyin": "zǒngbù zài …",
+          "star": false
+        },
+        {
+          "hanzi": "总部设在……",
+          "pinyin": "zǒngbù shè zài …",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "外资企业",
+      "pinyin": "wàizī qǐyè",
+      "vi": "doanh nghiệp vốn nước ngoài",
+      "colloc": []
+    },
+    {
+      "hanzi": "专注于",
+      "pinyin": "zhuānzhù yú",
+      "vi": "chuyên về",
+      "colloc": []
+    },
+    {
+      "hanzi": "软件开发",
+      "pinyin": "ruǎnjiàn kāifā",
+      "vi": "phát triển phần mềm",
+      "colloc": []
+    },
+    {
+      "hanzi": "跨国经营",
+      "pinyin": "kuàguó jīngyíng",
+      "vi": "kinh doanh đa quốc gia",
+      "colloc": []
+    },
+    {
+      "hanzi": "跨国公司",
+      "pinyin": "kuàguó gōngsī",
+      "vi": "công ty đa quốc gia",
+      "colloc": []
+    },
+    {
+      "hanzi": "综合贸易公司",
+      "pinyin": "zōnghé màoyì gōngsī",
+      "vi": "công ty thương mại tổng hợp",
+      "colloc": []
+    },
+    {
+      "hanzi": "咖啡种植",
+      "pinyin": "kāfēi zhòngzhí",
+      "vi": "trồng cà phê",
+      "colloc": []
+    },
+    {
+      "hanzi": "家用电器",
+      "pinyin": "jiāyòng diànqì",
+      "vi": "đồ điện gia dụng",
+      "colloc": []
+    },
+    {
+      "hanzi": "研发",
+      "pinyin": "yánfā",
+      "vi": "nghiên cứu phát triển",
+      "colloc": []
+    },
+    {
+      "hanzi": "展位 / 样品",
+      "pinyin": "zhǎnwèi / yàngpǐn",
+      "vi": "gian hàng triển lãm / hàng mẫu",
+      "colloc": []
+    },
+    {
+      "hanzi": "推广计划",
+      "pinyin": "tuīguǎng jìhuà",
+      "vi": "kế hoạch marketing, quảng bá",
+      "colloc": []
+    },
+    {
+      "hanzi": "销售团队",
+      "pinyin": "xiāoshòu tuánduì",
+      "vi": "đội bán hàng",
+      "colloc": []
+    },
+    {
+      "hanzi": "消费习惯",
+      "pinyin": "xiāofèi xíguàn",
+      "vi": "thói quen tiêu dùng",
+      "colloc": []
+    },
+    {
+      "hanzi": "偏向时尚",
+      "pinyin": "piānxiàng shíshàng",
+      "vi": "thiên về thời thượng",
+      "colloc": []
+    },
+    {
+      "hanzi": "本地原产地",
+      "pinyin": "běndì yuánchǎndì",
+      "vi": "nguồn nguyên liệu tại địa phương",
+      "colloc": []
+    },
+    {
+      "hanzi": "原料采购成本",
+      "pinyin": "yuánliào cǎigòu chéngběn",
+      "vi": "chi phí thu mua nguyên liệu",
+      "colloc": []
+    },
+    {
+      "hanzi": "单位成本",
+      "pinyin": "dānwèi chéngběn",
+      "vi": "giá thành mỗi đơn vị",
+      "colloc": []
+    },
+    {
+      "hanzi": "自动化生产",
+      "pinyin": "zìdònghuà shēngchǎn",
+      "vi": "sản xuất tự động hóa",
+      "colloc": []
+    },
+    {
+      "hanzi": "生产效率",
+      "pinyin": "shēngchǎn xiàolǜ",
+      "vi": "hiệu suất sản xuất",
+      "colloc": []
+    },
+    {
+      "hanzi": "全流程",
+      "pinyin": "quán liúchéng",
+      "vi": "toàn bộ quy trình",
+      "colloc": []
+    },
+    {
+      "hanzi": "东盟 / 成员国",
+      "pinyin": "Dōngméng / chéngyuánguó",
+      "vi": "ASEAN / nước thành viên",
+      "colloc": []
+    },
+    {
+      "hanzi": "销售代表",
+      "pinyin": "xiāoshòu dàibiǎo",
+      "vi": "đại diện kinh doanh",
+      "colloc": []
+    },
+    {
+      "hanzi": "市场调研",
+      "pinyin": "shìchǎng diàoyán",
+      "vi": "nghiên cứu thị trường",
+      "colloc": []
+    },
+    {
+      "hanzi": "售后对接",
+      "pinyin": "shòuhòu duìjiē",
+      "vi": "điều phối hậu mãi",
+      "colloc": []
+    },
+    {
+      "hanzi": "有效途径",
+      "pinyin": "yǒuxiào tújìng",
+      "vi": "con đường, cách hiệu quả",
+      "colloc": []
+    },
+    {
+      "hanzi": "品牌宣传",
+      "pinyin": "pǐnpái xuānchuán",
+      "vi": "quảng bá thương hiệu",
+      "colloc": []
+    },
+    {
+      "hanzi": "电源行业",
+      "pinyin": "diànyuán hángyè",
+      "vi": "ngành thiết bị nguồn điện",
+      "colloc": []
+    },
+    {
+      "hanzi": "奠定良好的声誉",
+      "pinyin": "diàndìng liánghǎo de shēngyù",
+      "vi": "gây dựng uy tín tốt",
+      "colloc": []
+    },
+    {
+      "hanzi": "竞争力",
+      "pinyin": "jìngzhēnglì",
+      "vi": "sức cạnh tranh",
+      "colloc": []
+    },
+    {
+      "hanzi": "为了提高公司知名度，我们决定在越南设立分公司。",
+      "pinyin": "Wèile tígāo gōngsī zhīmíngdù, wǒmen juédìng zài Yuènán shèlì fēngōngsī.",
+      "vi": "Để nâng cao độ nổi tiếng của công ty, chúng tôi quyết định lập chi nhánh ở Việt Nam. (câu cô cho dịch)",
+      "colloc": []
+    },
+    {
+      "hanzi": "不锈钢",
+      "pinyin": "bùxiùgāng",
+      "vi": "inox",
+      "colloc": []
+    },
+    {
+      "hanzi": "大型超市",
+      "pinyin": "dàxíng chāoshì",
+      "vi": "siêu thị lớn",
+      "colloc": []
+    },
+    {
+      "hanzi": "批发商",
+      "pinyin": "pīfāshāng",
+      "vi": "nhà bán sỉ",
+      "colloc": []
+    },
+    {
+      "hanzi": "技术领先",
+      "pinyin": "jìshù lǐngxiān",
+      "vi": "công nghệ dẫn đầu",
+      "colloc": []
+    },
+    {
+      "hanzi": "考察",
+      "pinyin": "kǎochá",
+      "vi": "khảo sát, đến xem thực tế",
+      "colloc": []
+    }
+  ],
   "sentences": [
     {
       "id": "s-8n6jyt",
       "hanzi": "中国华东地区是我们公司目前最主要的出口市场。",
       "pinyin": "Zhōngguó Huádōng dìqū shì wǒmen gōngsī mùqián zuì zhǔyào de chūkǒu shìchǎng.",
-      "vi": "Khu vực Hoa Đông, Trung Quốc hiện là thị trường xuất khẩu chính nhất của công ty chúng tôi.",
+      "vi": "Khu vực Hoa Đông Trung Quốc hiện là thị trường xuất khẩu chủ yếu nhất của công ty chúng tôi.",
       "hl": [
-        "市场"
+        "主要的出口市场"
       ],
       "word": "市场",
       "group": "Câu ví dụ"
@@ -136,9 +469,9 @@
       "id": "s-1bcvidp",
       "hanzi": "明确目标市场后，销售团队制定了详细的推广计划。",
       "pinyin": "Míngquè mùbiāo shìchǎng hòu, xiāoshòu tuánduì zhìdìng le xiángxì de tuīguǎng jìhuà.",
-      "vi": "Sau khi xác định rõ thị trường mục tiêu, đội bán hàng đã lập kế hoạch quảng bá chi tiết.",
+      "vi": "Sau khi xác định thị trường mục tiêu, đội bán hàng đã lập kế hoạch marketing chi tiết.",
       "hl": [
-        "市场"
+        "目标市场"
       ],
       "word": "市场",
       "group": "Câu ví dụ"
@@ -149,7 +482,7 @@
       "pinyin": "Zhè kuǎn chǎnpǐn zài Dōngnányà shìchǎng yōngyǒu fēicháng gāo de shìchǎng zhànyǒulǜ.",
       "vi": "Sản phẩm này có thị phần rất cao ở thị trường Đông Nam Á.",
       "hl": [
-        "市场"
+        "市场占有率"
       ],
       "word": "市场",
       "group": "Câu ví dụ"
@@ -158,9 +491,9 @@
       "id": "s-1jxgnal",
       "hanzi": "我们的客户群主要是年轻人，所以产品设计偏向时尚。",
       "pinyin": "Wǒmen de kèhùqún zhǔyào shì niánqīngrén, suǒyǐ chǎnpǐn shèjì piānxiàng shíshàng.",
-      "vi": "Nhóm khách hàng của chúng tôi chủ yếu là người trẻ, nên thiết kế sản phẩm thiên về thời trang.",
+      "vi": "Nhóm khách hàng của chúng tôi chủ yếu là người trẻ, nên thiết kế sản phẩm thiên về thời thượng.",
       "hl": [
-        "客户群"
+        "客户群主要是"
       ],
       "word": "客户群",
       "group": "Câu ví dụ"
@@ -168,10 +501,10 @@
     {
       "id": "s-v15ry6",
       "hanzi": "销售部门建议我们把客户群分成几类，方便提供不同的服务。",
-      "pinyin": "Xiāoshòu bùmén jiànyì wǒmen bǎ kèhùqún fēnchéng jǐ lèi, fāngbiàn tígōng bùtóng de fúwù.",
-      "vi": "Bộ phận bán hàng đề nghị chia nhóm khách hàng thành vài loại để tiện cung cấp dịch vụ khác nhau.",
+      "pinyin": "Xiāoshòu bùmén jiànyì wǒmen bǎ kèhùqún fēn chéng jǐ lèi, fāngbiàn tígōng bùtóng de fúwù.",
+      "vi": "Phòng kinh doanh đề nghị chia nhóm khách hàng thành vài loại, để tiện cung cấp dịch vụ khác nhau.",
       "hl": [
-        "客户群"
+        "客户群分成几类"
       ],
       "word": "客户群",
       "group": "Câu ví dụ"
@@ -180,9 +513,10 @@
       "id": "s-1mswmqx",
       "hanzi": "不同地区的客户群有不同的消费习惯，我们要分别制定计划。",
       "pinyin": "Bùtóng dìqū de kèhùqún yǒu bùtóng de xiāofèi xíguàn, wǒmen yào fēnbié zhìdìng jìhuà.",
-      "vi": "Nhóm khách hàng ở các vùng khác nhau có thói quen tiêu dùng khác nhau, chúng ta phải lập kế hoạch riêng.",
+      "vi": "Nhóm khách hàng ở mỗi khu vực có thói quen tiêu dùng khác nhau, ta phải lập kế hoạch riêng cho từng nhóm.",
       "hl": [
-        "客户群"
+        "消费习惯",
+        "分别制定计划"
       ],
       "word": "客户群",
       "group": "Câu ví dụ"
@@ -191,9 +525,10 @@
       "id": "s-7dnqkz",
       "hanzi": "相比同类工厂，质量稳定是我们的核心优势。",
       "pinyin": "Xiāngbǐ tónglèi gōngchǎng, zhìliàng wěndìng shì wǒmen de héxīn yōushì.",
-      "vi": "So với các nhà máy cùng loại, chất lượng ổn định là lợi thế cốt lõi của chúng tôi.",
+      "vi": "So với nhà máy cùng loại, chất lượng ổn định là lợi thế cốt lõi của chúng tôi.",
       "hl": [
-        "优势"
+        "相比同类工厂",
+        "核心优势"
       ],
       "word": "优势",
       "group": "Câu ví dụ"
@@ -202,9 +537,11 @@
       "id": "s-18sxxh0",
       "hanzi": "价格合理与交期准时构成了我们强有力的竞争优势。",
       "pinyin": "Jiàgé hélǐ yǔ jiāoqī zhǔnshí gòuchéng le wǒmen qiángyǒulì de jìngzhēng yōushì.",
-      "vi": "Giá hợp lý và giao hàng đúng hạn tạo nên lợi thế cạnh tranh mạnh mẽ của chúng tôi.",
+      "vi": "Giá hợp lý và giao hàng đúng hạn tạo nên lợi thế cạnh tranh mạnh của chúng tôi.",
       "hl": [
-        "优势"
+        "价格合理",
+        "交期准时",
+        "竞争优势"
       ],
       "word": "优势",
       "group": "Câu ví dụ"
@@ -213,9 +550,12 @@
       "id": "s-l7qxdz",
       "hanzi": "发挥本地原产地的优势，能有效降低原料采购成本。",
       "pinyin": "Fāhuī běndì yuánchǎndì de yōushì, néng yǒuxiào jiàngdī yuánliào cǎigòu chéngběn.",
-      "vi": "Phát huy lợi thế vùng nguyên liệu tại chỗ giúp giảm hiệu quả chi phí thu mua nguyên liệu.",
+      "vi": "Phát huy lợi thế nguồn nguyên liệu tại chỗ giúp giảm hiệu quả chi phí thu mua nguyên liệu.",
       "hl": [
-        "优势"
+        "发挥",
+        "优势",
+        "降低",
+        "成本"
       ],
       "word": "优势",
       "group": "Câu ví dụ"
@@ -224,9 +564,10 @@
       "id": "s-jndzmq",
       "hanzi": "随着订单量增加，工厂的生产规模比去年扩大了一倍。",
       "pinyin": "Suízhe dìngdānliàng zēngjiā, gōngchǎng de shēngchǎn guīmó bǐ qùnián kuòdà le yí bèi.",
-      "vi": "Cùng với lượng đơn hàng tăng, quy mô sản xuất của nhà máy đã tăng gấp đôi so với năm ngoái.",
+      "vi": "Cùng với lượng đơn hàng tăng, quy mô sản xuất của nhà máy đã gấp đôi năm ngoái.",
       "hl": [
-        "规模"
+        "生产规模",
+        "扩大了一倍"
       ],
       "word": "规模",
       "group": "Câu ví dụ"
@@ -237,7 +578,7 @@
       "pinyin": "Wǒmen gōngsī suīrán guīmó bú dà, dàn shēngchǎn xiàolǜ fēicháng gāo.",
       "vi": "Công ty chúng tôi tuy quy mô không lớn nhưng hiệu suất sản xuất rất cao.",
       "hl": [
-        "规模"
+        "规模不大"
       ],
       "word": "规模",
       "group": "Câu ví dụ"
@@ -246,9 +587,9 @@
       "id": "s-1utwu4a",
       "hanzi": "大规模的自动化生产有利于进一步降低单位成本。",
       "pinyin": "Dà guīmó de zìdònghuà shēngchǎn yǒulìyú jìnyíbù jiàngdī dānwèi chéngběn.",
-      "vi": "Sản xuất tự động hóa quy mô lớn giúp giảm thêm chi phí trên mỗi đơn vị.",
+      "vi": "Sản xuất tự động hóa quy mô lớn giúp giảm thêm giá thành mỗi đơn vị.",
       "hl": [
-        "规模"
+        "大规模"
       ],
       "word": "规模",
       "group": "Câu ví dụ"
@@ -257,9 +598,9 @@
       "id": "s-1rqz0gj",
       "hanzi": "我们的销售网络已经成功覆盖市场，包括中越主要城市。",
       "pinyin": "Wǒmen de xiāoshòu wǎngluò yǐjīng chénggōng fùgài shìchǎng, bāokuò Zhōng Yuè zhǔyào chéngshì.",
-      "vi": "Mạng lưới bán hàng của chúng tôi đã phủ được thị trường, gồm các thành phố lớn của Trung Quốc và Việt Nam.",
+      "vi": "Mạng lưới bán hàng của chúng tôi đã phủ thị trường, gồm các thành phố lớn của Trung Quốc và Việt Nam.",
       "hl": [
-        "覆盖"
+        "覆盖市场"
       ],
       "word": "覆盖",
       "group": "Câu ví dụ"
@@ -268,9 +609,10 @@
       "id": "s-fxc043",
       "hanzi": "公司的业务覆盖了原料采购、加工生产和出口销售全流程。",
       "pinyin": "Gōngsī de yèwù fùgài le yuánliào cǎigòu, jiāgōng shēngchǎn hé chūkǒu xiāoshòu quán liúchéng.",
-      "vi": "Hoạt động của công ty bao trùm toàn bộ quy trình: thu mua nguyên liệu, chế biến sản xuất và bán hàng xuất khẩu.",
+      "vi": "Hoạt động của công ty bao trọn quy trình: mua nguyên liệu, gia công sản xuất và bán xuất khẩu.",
       "hl": [
-        "覆盖"
+        "业务覆盖了",
+        "全流程"
       ],
       "word": "覆盖",
       "group": "Câu ví dụ"
@@ -281,7 +623,7 @@
       "pinyin": "Zhè kuǎn chǎnpǐn de tuīguǎng fànwéi jiāng fùgài Dōngméng suǒyǒu chéngyuánguó.",
       "vi": "Phạm vi quảng bá sản phẩm này sẽ phủ tất cả các nước thành viên ASEAN.",
       "hl": [
-        "覆盖"
+        "覆盖东盟所有成员国"
       ],
       "word": "覆盖",
       "group": "Câu ví dụ"
@@ -292,7 +634,7 @@
       "pinyin": "Wèile gèng hǎo de fúwù Zhōngguó mǎijiā, wǒmen zài Guǎngzhōu shèlì fēngōngsī.",
       "vi": "Để phục vụ người mua Trung Quốc tốt hơn, chúng tôi lập chi nhánh ở Quảng Châu.",
       "hl": [
-        "分公司"
+        "设立分公司"
       ],
       "word": "分公司",
       "group": "Câu ví dụ"
@@ -301,9 +643,9 @@
       "id": "s-6s95yb",
       "hanzi": "您可以直接联系我们河内分公司的销售代表。",
       "pinyin": "Nín kěyǐ zhíjiē liánxì wǒmen Hénèi fēngōngsī de xiāoshòu dàibiǎo.",
-      "vi": "Anh có thể liên hệ trực tiếp đại diện bán hàng của chi nhánh Hà Nội.",
+      "vi": "Anh/chị có thể liên hệ thẳng đại diện kinh doanh ở chi nhánh Hà Nội của chúng tôi.",
       "hl": [
-        "分公司"
+        "河内分公司"
       ],
       "word": "分公司",
       "group": "Câu ví dụ"
@@ -312,9 +654,11 @@
       "id": "s-1qp10sv",
       "hanzi": "分公司主要负责越南市场的市场调研与售后对接。",
       "pinyin": "Fēngōngsī zhǔyào fùzé Yuènán shìchǎng de shìchǎng diàoyán yǔ shòuhòu duìjiē.",
-      "vi": "Chi nhánh chủ yếu phụ trách nghiên cứu thị trường Việt Nam và kết nối hậu mãi.",
+      "vi": "Chi nhánh chủ yếu phụ trách nghiên cứu thị trường và điều phối hậu mãi ở thị trường Việt Nam.",
       "hl": [
-        "分公司"
+        "主要负责",
+        "市场调研",
+        "售后对接"
       ],
       "word": "分公司",
       "group": "Câu ví dụ"
@@ -323,9 +667,10 @@
       "id": "s-17y08o5",
       "hanzi": "参加国际展会是提高知名度的有效途径之一。",
       "pinyin": "Cānjiā guójì zhǎnhuì shì tígāo zhīmíngdù de yǒuxiào tújìng zhī yī.",
-      "vi": "Tham gia hội chợ quốc tế là một trong những cách hiệu quả để nâng cao độ nhận diện.",
+      "vi": "Tham gia triển lãm quốc tế là một trong những cách hiệu quả để nâng cao độ nổi tiếng.",
       "hl": [
-        "知名度"
+        "提高知名度",
+        "有效途径之一"
       ],
       "word": "知名度",
       "group": "Câu ví dụ"
@@ -334,32 +679,81 @@
       "id": "s-1xlje4",
       "hanzi": "我们希望通过品牌宣传，进一步扩大知名度。",
       "pinyin": "Wǒmen xīwàng tōngguò pǐnpái xuānchuán, jìnyíbù kuòdà zhīmíngdù.",
-      "vi": "Chúng tôi mong qua quảng bá thương hiệu sẽ mở rộng thêm độ nhận diện.",
+      "vi": "Chúng tôi mong qua quảng bá thương hiệu sẽ mở rộng thêm độ nổi tiếng.",
       "hl": [
-        "知名度"
+        "品牌宣传",
+        "扩大知名度"
       ],
       "word": "知名度",
       "group": "Câu ví dụ"
     },
     {
-      "id": "s-1kbuu90",
-      "hanzi": "这个品牌在电源行业奠定了良好的声誉和相当高的知名度。",
-      "pinyin": "Zhège pǐnpái zài diànyuán hángyè diàndìng le liánghǎo de shēngyù hé xiāngdāng gāo de zhīmíngdù.",
-      "vi": "Thương hiệu này đã tạo dựng uy tín tốt và độ nổi tiếng khá cao trong ngành nguồn điện.",
+      "id": "s-gcv4jf",
+      "hanzi": "\"东达华\"品牌在电源行业奠定了良好的声誉和相当高的知名度。",
+      "pinyin": "\"Dōngdáhuá\" pǐnpái zài diànyuán hángyè diàndìng le liánghǎo de shēngyù hé xiāngdāng gāo de zhīmíngdù.",
+      "vi": "Thương hiệu \"Đông Đạt Hoa\" đã gây dựng được uy tín tốt và độ nổi tiếng khá cao trong ngành thiết bị nguồn điện.",
       "hl": [
-        "知名度"
+        "奠定了良好的声誉"
       ],
       "word": "知名度",
       "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-rti1b1",
+      "hanzi": "我们是一家总部在韩国、专注于软件开发的外资企业。",
+      "pinyin": "Wǒmen shì yì jiā zǒngbù zài Hánguó, zhuānzhù yú ruǎnjiàn kāifā de wàizī qǐyè.",
+      "vi": "Chúng tôi là một công ty vốn nước ngoài, trụ sở tại Hàn Quốc, chuyên phát triển phần mềm.",
+      "hl": [
+        "是一家",
+        "的"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-1xxkvoz",
+      "hanzi": "我们是一家成立十五年、主营纺织品出口的公司。",
+      "pinyin": "Wǒmen shì yì jiā chénglì shíwǔ nián, zhǔyíng fǎngzhīpǐn chūkǒu de gōngsī.",
+      "vi": "Chúng tôi là công ty đã thành lập 15 năm, chủ yếu xuất khẩu hàng dệt may.",
+      "hl": [
+        "是一家",
+        "的公司"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-1lgqzl4",
+      "hanzi": "我们是一家跨国经营、业务覆盖东南亚的综合贸易公司。",
+      "pinyin": "Wǒmen shì yì jiā kuàguó jīngyíng, yèwù fùgài Dōngnányà de zōnghé màoyì gōngsī.",
+      "vi": "Chúng tôi là công ty thương mại tổng hợp, kinh doanh đa quốc gia, mạng lưới phủ khắp Đông Nam Á.",
+      "hl": [
+        "是一家",
+        "的",
+        "公司"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-adr52x",
+      "hanzi": "我们是一家成立于……、主营……的公司。",
+      "pinyin": "Wǒmen shì yì jiā chénglì yú …, zhǔyíng … de gōngsī.",
+      "vi": "",
+      "hl": [
+        "成立于",
+        "主营"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
     },
     {
       "id": "s-3fr9xa",
       "hanzi": "相比同类企业，我们的优势是价格更具竞争力。",
       "pinyin": "Xiāngbǐ tónglèi qǐyè, wǒmen de yōushì shì jiàgé gèng jù jìngzhēnglì.",
-      "vi": "So với các doanh nghiệp cùng loại, lợi thế của chúng tôi là giá cạnh tranh hơn.",
+      "vi": "So với doanh nghiệp cùng loại, lợi thế của chúng tôi là giá cạnh tranh hơn.",
       "hl": [
-        "相比",
-        "优势是"
+        "相比同类企业，我们的优势是"
       ],
       "word": null,
       "group": "Cấu trúc"
@@ -368,10 +762,9 @@
       "id": "s-1995ihw",
       "hanzi": "相比其他工厂，我们的核心优势是产品质量非常稳定。",
       "pinyin": "Xiāngbǐ qítā gōngchǎng, wǒmen de héxīn yōushì shì chǎnpǐn zhìliàng fēicháng wěndìng.",
-      "vi": "So với các nhà máy khác, lợi thế cốt lõi của chúng tôi là chất lượng sản phẩm rất ổn định.",
+      "vi": "So với nhà máy khác, lợi thế cốt lõi của chúng tôi là chất lượng sản phẩm rất ổn định.",
       "hl": [
-        "相比",
-        "优势是"
+        "相比其他工厂，我们的核心优势是"
       ],
       "word": null,
       "group": "Cấu trúc"
@@ -380,141 +773,232 @@
       "id": "s-dgkplj",
       "hanzi": "相比其他对手，我们的优势是交期更短、发货速度更快。",
       "pinyin": "Xiāngbǐ qítā duìshǒu, wǒmen de yōushì shì jiāoqī gèng duǎn, fāhuò sùdù gèng kuài.",
-      "vi": "So với các đối thủ khác, lợi thế của chúng tôi là thời gian giao hàng ngắn hơn, gửi hàng nhanh hơn.",
+      "vi": "So với đối thủ khác, lợi thế của chúng tôi là thời hạn giao ngắn hơn, gửi hàng nhanh hơn.",
       "hl": [
-        "相比",
-        "优势是"
+        "相比其他对手，我们的优势是"
       ],
       "word": null,
       "group": "Cấu trúc"
-    },
-    {
-      "id": "s-1gk7n5t",
-      "hanzi": "这家公司的客户群主要是？",
-      "pinyin": "Zhè jiā gōngsī de kèhùqún zhǔyào shì?",
-      "vi": "Nhóm khách hàng chính của công ty này là ai?",
-      "hl": [],
-      "word": null,
-      "group": "Nghe & đáp"
-    },
-    {
-      "id": "s-13dvm3y",
-      "hanzi": "大型超市和批发商。",
-      "pinyin": "Dàxíng chāoshì hé pīfāshāng.",
-      "vi": "Siêu thị lớn và nhà bán buôn.",
-      "hl": [],
-      "word": null,
-      "group": "Nghe & đáp"
-    },
-    {
-      "id": "s-14gw2b4",
-      "hanzi": "相比同类企业，这家公司有什么核心优势？",
-      "pinyin": "Xiāngbǐ tónglèi qǐyè, zhè jiā gōngsī yǒu shénme héxīn yōushì?",
-      "vi": "So với doanh nghiệp cùng loại, công ty này có lợi thế cốt lõi gì?",
-      "hl": [],
-      "word": null,
-      "group": "Nghe & đáp"
-    },
-    {
-      "id": "s-3cgu1a",
-      "hanzi": "产品质量非常稳定，技术领先，价格很有竞争力。",
-      "pinyin": "Chǎnpǐn zhìliàng fēicháng wěndìng, jìshù lǐngxiān, jiàgé hěn yǒu jìngzhēnglì.",
-      "vi": "Chất lượng sản phẩm rất ổn định, công nghệ dẫn đầu, giá rất cạnh tranh.",
-      "hl": [],
-      "word": null,
-      "group": "Nghe & đáp"
-    },
-    {
-      "id": "s-155amnt",
-      "hanzi": "希望有机会合作，并想安排一次工厂参观。",
-      "pinyin": "Xīwàng yǒu jīhuì hézuò, bìng xiǎng ānpái yí cì gōngchǎng cānguān.",
-      "vi": "Mong có cơ hội hợp tác và muốn sắp xếp một buổi tham quan nhà máy.",
-      "hl": [],
-      "word": null,
-      "group": "Nghe & đáp"
-    },
-    {
-      "id": "s-z3cxkw",
-      "hanzi": "我听说越南的塑料产品质量不如广东的，你们拿什么保证？",
-      "pinyin": "Wǒ tīngshuō Yuènán de sùliào chǎnpǐn zhìliàng bùrú Guǎngdōng de, nǐmen ná shénme bǎozhèng?",
-      "vi": "Tôi nghe nói chất lượng đồ nhựa Việt Nam không bằng Quảng Đông, các anh lấy gì đảm bảo?",
-      "hl": [],
-      "word": null,
-      "group": "Thẻ biến số"
     }
   ],
   "structures": [
     {
-      "id": "g-2varat",
-      "pattern": "相比A，我们的优势是……",
-      "pinyin": "xiāngbǐ A, wǒmen de yōushì shì…",
-      "meaning": "So với A, lợi thế của chúng tôi là… (làm nổi bật lợi thế cạnh tranh)",
+      "id": "g-jqdnes",
+      "pattern": "是一家 + thông tin + 的公司",
+      "pinyin": "shì yì jiā + … + de gōngsī",
+      "meaning": "là một công ty …",
       "notes": [
-        "**So sánh với**: doanh nghiệp cùng loại (同类企业) / nhà máy khác (其他工厂) / đối thủ khác (其他对手).",
-        "**Lợi thế**: chất lượng, giá cả, thời gian giao hàng. Không hạ thấp đối thủ."
+        "Cô nói thêm: nói năm thành lập thì **bắt buộc dùng 于** (yú): 成立于2011年 (chénglì yú èr líng yī yī nián).",
+        "Các thông tin trong phần giữa ngăn bằng dấu 、 (dấu phẩy liệt kê)."
       ],
-      "tables": [],
+      "examples": [
+        "s-rti1b1",
+        "s-1xxkvoz",
+        "s-1lgqzl4",
+        "s-adr52x"
+      ],
+      "tables": []
+    },
+    {
+      "id": "g-ieowrb",
+      "pattern": "相比A，我们的优势是……",
+      "pinyin": "xiāngbǐ A, wǒmen de yōushì shì …",
+      "meaning": "So với A, lợi thế của chúng tôi là …",
+      "notes": [
+        "Cô nói thêm: sau 优势是 (yōushì shì) thường có **更** (gèng, hơn) vì đang so sánh."
+      ],
       "examples": [
         "s-3fr9xa",
         "s-1995ihw",
         "s-dgkplj"
+      ],
+      "tables": []
+    }
+  ],
+  "patterns": [
+    {
+      "pattern": "发挥……的优势",
+      "pinyin": "fāhuī … de yōushì",
+      "vi": "phát huy lợi thế về …"
+    },
+    {
+      "pattern": "……之一",
+      "pinyin": "… zhī yī",
+      "vi": "một trong những …"
+    },
+    {
+      "pattern": "成立已有八年",
+      "pinyin": "chénglì yǐ yǒu bā nián",
+      "vi": "đã thành lập được 8 năm"
+    },
+    {
+      "pattern": "主要负责……",
+      "pinyin": "zhǔyào fùzé …",
+      "vi": "chủ yếu phụ trách …"
+    },
+    {
+      "pattern": "有利于……",
+      "pinyin": "yǒulìyú …",
+      "vi": "có lợi cho …, giúp …"
+    },
+    {
+      "pattern": "百分之十",
+      "pinyin": "bǎi fēn zhī shí",
+      "vi": "10%"
+    }
+  ],
+  "notes": [
+    "**已有八年 ≠ 只有八年** (yǐ yǒu bā nián ≠ zhǐ yǒu bā nián). Câu nghe số 3 nhiều bạn ghi 只有. **已有** là \"đã được 8 năm rồi\". **只有** là \"chỉ có 8 năm\", ý chê ít. Nghĩa khác hẳn.",
+    "**一倍 (yí bèi): bằng hay gấp đôi?** Mẹo của cô:\n- Đi với **是** (shì) hoặc **等于** (děngyú): **bằng nhau**. Vd A là 100, \"B是A的一倍\" thì B vẫn là 100.\n- Đi với từ chỉ tăng giảm như **增加** (zēngjiā), **扩大** (kuòdà), **提高** (tígāo), **高** (gāo): **gấp đôi**. Vd năm ngoái 1.000 chiếc, \"扩大了一倍\" (kuòdà le yí bèi) thì năm nay 2.000 chiếc.\n- Cô dặn: nghe người Trung nói \"增加一倍\" (zēngjiā yí bèi) thì phải hiểu là 200%, không phải giữ nguyên 100%. Gặp nhiều thì tự nhớ.",
+    "**规模 đọc là guīmó**, không đọc \"guīmò\". Thứ tự **ngược tiếng Việt**: \"quy mô công ty\" là **公司规模** (gōngsī guīmó), \"quy mô sản xuất\" là **生产规模** (shēngchǎn guīmó).",
+    "**公司 (gōngsī)** phải đọc chuẩn **sī**, khép hai răng lại. Từ này dùng rất nhiều.",
+    "**市场 có 2 nghĩa**: chợ truyền thống, và thị trường (nghĩa của bài). Ghép tên vùng phía trước: 越南市场 (Yuènán shìchǎng), 中国市场 (Zhōngguó shìchǎng), 东南亚市场 (Dōngnányà shìchǎng), 欧美市场 (Ōu Měi shìchǎng), 北欧市场 (Běi Ōu shìchǎng), 国内市场 (guónèi shìchǎng), 国外市场 (guówài shìchǎng). **市场占有率** (shìchǎng zhànyǒulǜ) là thị phần, một thuật ngữ kinh tế.",
+    "**分别 (fēnbié) có nghĩa mới**: trước học là \"phân biệt\". Ở bài này là **riêng cho từng cái, từng nhóm**: 分别制定计划 (fēnbié zhìdìng jìhuà) = lập kế hoạch riêng cho từng nhóm.",
+    "**优势 ↔ 劣势** (yōushì ↔ lièshì): lợi thế ↔ bất lợi. Ba cụm lợi thế cần nhớ: **质量稳定** (zhìliàng wěndìng, chất lượng ổn định), **价格合理** (jiàgé hélǐ, giá hợp lý), **交期准时** (jiāoqī zhǔnshí, giao hàng đúng hạn).",
+    "**交期 (jiāoqī)** là thời hạn giao hàng. Chữ 交 (jiāo) còn nghĩa giao tiếp, giao thiệp, nhưng trong bài này hiểu là giao hàng.",
+    "**分公司 = 分行** (fēngōngsī = fēnháng): đều là chi nhánh. Thành lập chi nhánh dùng **设立** (shèlì): 设立分公司 (shèlì fēngōngsī).",
+    "**买家 (mǎijiā)** là người mua, một cách gọi khác của 客户 (kèhù) / 客人 (kèrén).",
+    "**Nói theo thứ tự tiếng Trung, đừng dịch từng chữ tiếng Việt.** Cô hỏi \"Bạn thấy độ nổi tiếng của công ty này ở thị trường Trung Quốc thế nào?\". Nên nói: 你觉得这家公司**在中国市场的知名度**怎么样？ (Nǐ juéde zhè jiā gōngsī zài Zhōngguó shìchǎng de zhīmíngdù zěnmeyàng?). Nói theo kiểu tiếng Việt thì người ta vẫn hiểu, nhưng không thể hiện đúng trình độ.",
+    "**Nói rõ xuất khẩu cái gì.** Một bạn nói 主营咖啡种植和出口 (zhǔyíng kāfēi zhòngzhí hé chūkǒu). Cô sửa: đã nói 咖啡种植 thì phía sau nên nói rõ **咖啡出口** (kāfēi chūkǒu).",
+    "**宣传 đọc là xuānchuán** (quảng bá), một bạn đọc sai.",
+    "**Inox là 不锈钢 (bùxiùgāng)**, còn gọi là 钢 (gāng). Đọc **gāng**, không đọc \"gān\": nhiều bạn nhầm âm n và ng. Inox 304 đọc **三零四** (sān líng sì), không đọc \"三百零四\" (sānbǎi líng sì). \"Inox 304 tiêu chuẩn\" là **标准的304不锈钢** (biāozhǔn de sān líng sì bùxiùgāng).",
+    "**Đọc phần trăm**: 百分之 (bǎi fēn zhī) + số. 10% = 百分之十 (bǎi fēn zhī shí), 20% = 百分之二十 (bǎi fēn zhī èrshí), 25% = 百分之二十五 (bǎi fēn zhī èrshíwǔ). Cách này khác với cách nói giảm giá (打折 dǎzhé)."
+  ],
+  "comparisons": [
+    {
+      "title": "So sánh 主营 và 主要",
+      "head": [
+        "",
+        "主营 zhǔyíng",
+        "主要 zhǔyào"
+      ],
+      "rows": [
+        [
+          "Nghĩa",
+          "kinh doanh chính",
+          "chủ yếu"
+        ],
+        [
+          "Loại từ",
+          "động từ",
+          "phó từ / tính từ"
+        ],
+        [
+          "Theo sau là",
+          "danh từ (mặt hàng, mảng)",
+          "động từ: 生产 shēngchǎn, 做 zuò, 销往 xiāowǎng, 覆盖 fùgài, 是 shì"
+        ],
+        [
+          "Hay đi với",
+          "主营业务 zhǔyíng yèwù, 主营产品 zhǔyíng chǎnpǐn",
+          "主要市场 zhǔyào shìchǎng, 主要负责 zhǔyào fùzé"
+        ],
+        [
+          "Đặt trong 是一家……的公司",
+          "rất hay dùng",
+          "ít dùng"
+        ]
       ]
     }
   ],
-  "patterns": [],
-  "notes": [
-    "**Chốt P2 – 01**: lợi thế phải **cụ thể**: chất lượng, giá cả, thời gian giao hàng, tốt nhất là **có số liệu**.",
-    "**Chốt P2 – 02**: dùng **相比……** để so sánh với doanh nghiệp cùng loại, **không hạ thấp đối thủ**.",
-    "**Chốt P2 – 03**: dùng **chứng nhận, số lượng khách hàng và việc tham quan nhà máy** để xây dựng niềm tin.",
-    "**Tổng kết Bài 2**: tổng quan công ty (是一家……的公司) → ngành nghề (主要生产……) → thị trường và khách hàng (覆盖…… / 客户群主要是……) → lợi thế (相比……，我们的优势是……).",
-    "*(Bài này chưa có bản tóm tắt buổi học. Nội dung lấy từ slide, bản dịch do Claude dịch.)*"
-  ],
-  "comparisons": [],
   "dialogues": [
     {
-      "title": "Hội thoại: 史密斯 và 黎经理 (lợi thế cạnh tranh)",
+      "title": "Hội thoại P1: giới thiệu công ty",
       "lines": [
         {
-          "who": "A · 史密斯",
+          "who": "A 史密斯",
+          "hanzi": "黎经理，您好！看了你们展位的样品，我想了解一下，贵公司主要做什么业务？",
+          "pinyin": "Lí jīnglǐ, nín hǎo! Kàn le nǐmen zhǎnwèi de yàngpǐn, wǒ xiǎng liǎojiě yíxià, guì gōngsī zhǔyào zuò shénme yèwù?",
+          "hl": [
+            "主要做什么业务"
+          ]
+        },
+        {
+          "who": "B 黎经理",
+          "hanzi": "史密斯先生，您好！我们是一家主营家用电器研发与出口的跨国公司。总部在越南河内，在中国广州设有分公司。",
+          "pinyin": "Shǐmìsī xiānsheng, nín hǎo! Wǒmen shì yì jiā zhǔyíng jiāyòng diànqì yánfā yǔ chūkǒu de kuàguó gōngsī. Zǒngbù zài Yuènán Hénèi, zài Zhōngguó Guǎngzhōu shèyǒu fēngōngsī.",
+          "hl": [
+            "是一家主营",
+            "的跨国公司",
+            "总部在",
+            "设有分公司"
+          ]
+        },
+        {
+          "who": "A 史密斯",
+          "hanzi": "公司规模真大啊！请问你们成立多久了？主要市场在哪里？",
+          "pinyin": "Gōngsī guīmó zhēn dà a! Qǐngwèn nǐmen chénglì duō jiǔ le? Zhǔyào shìchǎng zài nǎlǐ?",
+          "hl": [
+            "公司规模",
+            "成立多久",
+            "主要市场"
+          ]
+        },
+        {
+          "who": "B 黎经理",
+          "hanzi": "我们公司成立已有八年，业务范围主要覆盖东南亚和中国市场。",
+          "pinyin": "Wǒmen gōngsī chénglì yǐ yǒu bā nián, yèwù fànwéi zhǔyào fùgài Dōngnányà hé Zhōngguó shìchǎng.",
+          "hl": [
+            "成立已有八年",
+            "业务范围",
+            "覆盖"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hội thoại P2: lợi thế cạnh tranh",
+      "lines": [
+        {
+          "who": "A 史密斯",
           "hanzi": "黎经理，请问你们的客户群主要是？",
           "pinyin": "Lí jīnglǐ, qǐngwèn nǐmen de kèhùqún zhǔyào shì?",
-          "vi": "Giám đốc Lê, xin hỏi nhóm khách hàng chính của các anh là ai?",
-          "hl": []
+          "hl": [
+            "客户群主要是"
+          ]
         },
         {
-          "who": "B · 黎经理",
+          "who": "B 黎经理",
           "hanzi": "我们的客户群主要是大型超市和批发商这类客户。目前已合作超过100家。",
           "pinyin": "Wǒmen de kèhùqún zhǔyào shì dàxíng chāoshì hé pīfāshāng zhè lèi kèhù. Mùqián yǐ hézuò chāoguò yìbǎi jiā.",
-          "vi": "Khách hàng chính của chúng tôi là siêu thị lớn và nhà bán buôn. Hiện đã hợp tác với hơn 100 đơn vị.",
-          "hl": []
+          "hl": [
+            "客户群主要是",
+            "合作超过100家"
+          ]
         },
         {
-          "who": "A · 史密斯",
+          "who": "A 史密斯",
           "hanzi": "相比同类企业，贵公司有什么竞争优势呢？",
           "pinyin": "Xiāngbǐ tónglèi qǐyè, guì gōngsī yǒu shénme jìngzhēng yōushì ne?",
-          "vi": "So với doanh nghiệp cùng loại, quý công ty có lợi thế cạnh tranh gì?",
-          "hl": []
+          "hl": [
+            "相比同类企业",
+            "竞争优势"
+          ]
         },
         {
-          "who": "B · 黎经理",
+          "who": "B 黎经理",
           "hanzi": "我们的核心优势是：产品质量非常稳定，技术领先，而且价格具有很强的竞争力。",
           "pinyin": "Wǒmen de héxīn yōushì shì: chǎnpǐn zhìliàng fēicháng wěndìng, jìshù lǐngxiān, érqiě jiàgé jùyǒu hěn qiáng de jìngzhēnglì.",
-          "vi": "Lợi thế cốt lõi của chúng tôi là: chất lượng rất ổn định, công nghệ dẫn đầu, và giá rất cạnh tranh.",
-          "hl": []
+          "hl": [
+            "我们的核心优势是"
+          ]
         },
         {
-          "who": "A · 史密斯",
+          "who": "A 史密斯",
           "hanzi": "希望我们能有机会合作。方便的话，能否安排一次工厂参观？",
           "pinyin": "Xīwàng wǒmen néng yǒu jīhuì hézuò. Fāngbiàn dehuà, néngfǒu ānpái yí cì gōngchǎng cānguān?",
-          "vi": "Mong chúng ta có cơ hội hợp tác. Nếu tiện, có thể sắp xếp một buổi tham quan nhà máy không?",
-          "hl": []
+          "hl": [
+            "能否安排一次工厂参观"
+          ]
         },
         {
-          "who": "B · 黎经理",
+          "who": "B 黎经理",
           "hanzi": "当然！随时欢迎您来考察。",
           "pinyin": "Dāngrán! Suíshí huānyíng nín lái kǎochá.",
-          "vi": "Tất nhiên! Lúc nào cũng hoan nghênh ông đến khảo sát.",
-          "hl": []
+          "hl": [
+            "随时欢迎",
+            "考察"
+          ]
         }
       ]
     }

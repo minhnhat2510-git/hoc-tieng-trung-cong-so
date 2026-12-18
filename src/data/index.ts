@@ -30,7 +30,9 @@ export const wordByKey = wordMap
 
 export const allSentences: Sentence[] = []
 const seen = new Set<string>()
-for (const s of sessions) for (const x of s.sentences) if (!seen.has(x.id)) { seen.add(x.id); allSentences.push(x) }
+// Câu trùng nhau: ưu tiên bản lấy từ tóm tắt buổi học (có ngày) hơn bản soạn từ slide
+const bySource = [...sessions].sort((a, b) => Number(!a.date) - Number(!b.date))
+for (const s of bySource) for (const x of s.sentences) if (!seen.has(x.id)) { seen.add(x.id); allSentences.push(x) }
 export const sentenceById = new Map(allSentences.map((s) => [s.id, s]))
 
 /** Câu ví dụ chứa từ, ưu tiên câu có bản dịch và câu gắn với từ đó. */
@@ -57,7 +59,7 @@ export function sessionDate(s: Session) {
   return `${d}/${m}`
 }
 export function sessionLabel(s: Session) {
-  return s.date ? `Bài ${s.lesson} · buổi ${s.session} (${sessionDate(s)})` : `Bài ${s.lesson} · phần ${s.session}`
+  return s.date ? `Bài ${s.lesson} · buổi ${s.session} (${sessionDate(s)})` : `Bài ${s.lesson} · buổi ${s.session} (từ slide)`
 }
 
 /** Câu dùng cho thẻ dịch Việt → Trung. */

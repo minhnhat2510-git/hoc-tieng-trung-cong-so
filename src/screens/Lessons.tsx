@@ -23,7 +23,7 @@ export function LessonList({ open }: { open: (id: string) => void }) {
                 return (
                   <button class="sess-row" onClick={() => open(s.id)}>
                     <div>
-                      <b>{s.date ? `Buổi ${s.session}` : `Phần ${s.session}`}</b> <span class="muted">· {s.date ? sessionDate(s) : 'từ slide'}</span>
+                      <b>Buổi {s.session}</b> <span class="muted">· {s.date ? sessionDate(s) : 'từ slide'}</span>
                       <div class="sess-topic">{s.topic}</div>
                     </div>
                     <span class="pill">{learned}/{keys.length}</span>
@@ -33,7 +33,7 @@ export function LessonList({ open }: { open: (id: string) => void }) {
             </section>
           )
         })}
-        <p class="muted center small">Bài 1–2 lấy từ slide (chưa có bản tóm tắt buổi học), bản dịch do Claude dịch.</p>
+        <p class="muted center small">Buổi ghi "từ slide" chưa có bản tóm tắt buổi học: nội dung lấy từ slide, bản dịch do Claude dịch.</p>
       </div>
     </div>
   )

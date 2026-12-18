@@ -419,7 +419,10 @@ const sessions = [
   }),
 ]
 
+// b2-2 đã thay bằng bản tóm tắt buổi 16/11 (md2json.mjs), không ghi đè.
+const fromSummary = new Set(['b2-2'])
 for (const s of sessions) {
+  if (fromSummary.has(s.id)) { console.log('bỏ qua (đã có bản tóm tắt):', s.id); continue }
   fs.writeFileSync(path.join(outDir, `${s.id}.json`), JSON.stringify(s, null, 2) + '\n')
   console.log(s.id, 'từ', s.vocab.length, 'câu', s.sentences.length, 'hội thoại', s.dialogues[0]?.lines.length)
 }
