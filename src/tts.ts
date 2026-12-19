@@ -25,7 +25,10 @@ function pickVoice(slot: VoiceSlot = 1): SpeechSynthesisVoice | undefined {
   if (slot === 2) { const v2 = findVoice(st.voiceURI2); if (v2) return v2 }
   const v = findVoice(st.voiceURI)
   if (v) return v
-  return voices.find((v) => /enhanced|premium|高品质/i.test(v.name)) ?? voices.find((v) => /Tingting|Ting-Ting|Lili|Yu-shu|Meijia/i.test(v.name)) ?? voices[0]
+  // Không chọn giọng cụ thể: chỉ đặt lang = zh-CN để hệ điều hành dùng giọng mặc định của máy.
+  // Trên iPhone đó là giọng có dấu ✓ trong Trợ năng → Nội dung được đọc → Giọng nói → Tiếng Trung,
+  // kể cả giọng Nâng cao mà iOS không đưa vào danh sách cho web.
+  return voices.find((v) => /enhanced|premium|高品质/i.test(v.name))
 }
 
 export const ttsSupported = typeof window !== 'undefined' && 'speechSynthesis' in window

@@ -67,13 +67,13 @@ export function Settings() {
             </label>
             <label>Giọng đọc
               <select value={s.voiceURI} onChange={(e) => set('voiceURI', (e.target as HTMLSelectElement).value)}>
-                <option value="">Tự chọn</option>
+                <option value="">Mặc định của máy (khuyên dùng)</option>
                 {voices.map((v) => <option value={v.voiceURI}>{v.name} ({v.lang})</option>)}
               </select>
             </label>
             <label>Giọng thứ 2 (vai còn lại trong bài khóa)
               <select value={s.voiceURI2} onChange={(e) => set('voiceURI2', (e.target as HTMLSelectElement).value)}>
-                <option value="">Như giọng chính, đổi cao độ</option>
+                <option value="">Như giọng chính, đọc trầm hơn</option>
                 {voices.map((v) => <option value={v.voiceURI}>{v.name} ({v.lang})</option>)}
               </select>
             </label>
@@ -82,6 +82,7 @@ export function Settings() {
               <button class="btn" onClick={() => speak('好的，谢谢！收到了。', false, 2)}>🔊 Giọng 2</button>
             </div>
             <p class="muted small">Trong bài khóa và hội thoại theo vai, vai thứ nhất đọc bằng giọng chính, vai thứ hai bằng giọng 2. Từ vựng và câu ví dụ luôn dùng giọng chính.</p>
+            <p class="muted small">Trên iPhone, "Mặc định của máy" dùng giọng có dấu ✓ trong Cài đặt → Trợ năng → Nội dung được đọc → Giọng nói → Tiếng Trung. iOS không đưa giọng Nâng cao vào danh sách dưới đây, nhưng vẫn đọc bằng giọng đó.</p>
             <p class="muted small">Đang thấy {voices.length} giọng tiếng Trung: {voices.map((v) => v.name).join(', ') || '—'}. <button class="linkish" onClick={reloadVoices}>Làm mới</button></p>
             {voices.length === 0 && <p class="warn small">Không thấy giọng tiếng Trung. Trên iPhone: Cài đặt → Trợ năng → Nội dung được đọc → Giọng nói → Tiếng Trung, tải một giọng (nên chọn bản Nâng cao).</p>}
             <p class="muted small">Mẹo: giọng "Nâng cao/Enhanced" nghe tự nhiên hơn nhiều.</p>
