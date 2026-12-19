@@ -1,4 +1,5 @@
 import type { Card } from './types'
+import { drillCards } from './attempts'
 import { cardsFor, sentenceCards, words } from './data'
 import { type CardState, type State, dayLog, today } from './store'
 
@@ -36,7 +37,8 @@ export function previewLabel(prev: CardState | undefined, g: Grade): string {
 }
 
 function allCards(st: State): Card[] {
-  return [...cardsFor(st.settings.includeExtra), ...(st.settings.sentCards ? sentenceCards() : [])]
+  // Câu luyện lỗi (từ nhận xét của Claude) đứng trước các câu dịch khác
+  return [...cardsFor(st.settings.includeExtra), ...drillCards(st.drills), ...(st.settings.sentCards ? sentenceCards() : [])]
 }
 
 /** Bài đã học ít nhất một nửa số từ chính thì mở thẻ dịch câu của bài đó. */
@@ -65,7 +67,8 @@ export function buildToday(st: State): { due: Card[]; fresh: Card[] } {
   for (const c of all) {
     if (st.cards[c.id]) continue
     if (c.kind === 'sent') {
-      if (sentLeft <= 0 || !open.has(c.lesson)) continue
+      const drill = c.sent.id.startsWith('d-')
+      if (sentLeft <= 0 || (!drill && !open.has(c.lesson))) continue
       sentLeft--
     } else {
       if (newLeft <= 0) continue

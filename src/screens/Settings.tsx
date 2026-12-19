@@ -1,20 +1,7 @@
 import { useEffect, useState } from 'preact/hooks'
 import { exportJSON, importJSON, setState, useStore } from '../store'
 import { speak, ttsSupported, zhVoices } from '../tts'
-import { Header } from '../ui'
-
-async function shareOrDownload(name: string, text: string) {
-  const file = new File([text], name, { type: 'application/json' })
-  const nav = navigator as Navigator & { canShare?: (d: ShareData) => boolean }
-  if (nav.canShare?.({ files: [file] })) {
-    try { await navigator.share({ files: [file], title: name }); return } catch (e) { if ((e as Error).name === 'AbortError') return }
-  }
-  const a = document.createElement('a')
-  a.href = URL.createObjectURL(file)
-  a.download = name
-  a.click()
-  setTimeout(() => URL.revokeObjectURL(a.href), 5000)
-}
+import { Header, shareOrDownload } from '../ui'
 
 export function Settings() {
   const st = useStore()

@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'preact/hooks'
+import type { Attempt, Drill, Report } from './attempts'
 
 export interface CardState { due: number; ivl: number; ease: number; reps: number; lapses: number; last: number }
 export interface Settings { newPerDay: number; revPerDay: number; includeExtra: boolean; sentCards: boolean; sentPerDay: number; showPinyin: boolean; rate: number; autoSpeak: boolean; voiceURI: string; voiceURI2: string; useAudio: boolean }
@@ -10,6 +11,9 @@ export interface State {
   log: Record<string, DayLog>
   flags: Record<string, Flag>
   settings: Settings
+  attempts: Attempt[]
+  drills: Drill[]
+  reports: Report[]
 }
 
 const KEY = 'tq-ontap.v1'
@@ -20,10 +24,14 @@ function load(): State {
     const raw = localStorage.getItem(KEY)
     if (raw) {
       const s = JSON.parse(raw) as State
-      return { version: 1, cards: s.cards ?? {}, log: s.log ?? {}, flags: s.flags ?? {}, settings: { ...defaultSettings, ...s.settings } }
+      return fromObj(s)
     }
   } catch { /* bỏ qua */ }
-  return { version: 1, cards: {}, log: {}, flags: {}, settings: { ...defaultSettings } }
+  return fromObj({})
+}
+
+function fromObj(s: Partial<State>): State {
+  return { version: 1, cards: s.cards ?? {}, log: s.log ?? {}, flags: s.flags ?? {}, settings: { ...defaultSettings, ...s.settings }, attempts: s.attempts ?? [], drills: s.drills ?? [], reports: s.reports ?? [] }
 }
 
 let state = load()
@@ -59,7 +67,7 @@ export function exportJSON(): string {
 export function importJSON(text: string) {
   const s = JSON.parse(text)
   if (!s || typeof s !== 'object' || !s.cards) throw new Error('File không đúng định dạng sao lưu của app.')
-  setState(() => ({ version: 1, cards: s.cards, log: s.log ?? {}, flags: s.flags ?? {}, settings: { ...defaultSettings, ...s.settings } }))
+  setState(() => fromObj(s))
 }
 
 /** Xin trình duyệt giữ dữ liệu lâu dài (giảm rủi ro iOS tự xóa). */

@@ -6,13 +6,15 @@ import { useStore } from '../store'
 import { roleOf, slotFor, speak } from '../tts'
 import { Header, Hl, Md, Py, TableView, shuffle } from '../ui'
 import { Quiz } from './Quiz'
+import { ErrorBook } from './ErrorBook'
 
-type Mode = 'quiz' | 'cloze' | 'order' | 'trans' | 'dialog' | 'notes'
+type Mode = 'quiz' | 'cloze' | 'order' | 'trans' | 'errors' | 'dialog' | 'notes'
 const MODES: [Mode, string, string, string][] = [
   ['quiz', '🎯', 'Trắc nghiệm từ vựng', 'Chọn nghĩa, chữ Hán, pinyin, điền từ vào cụm'],
   ['cloze', '✏️', 'Điền từ vào câu', 'Chọn từ đúng cho chỗ trống trong câu mẫu'],
   ['order', '🧩', 'Sắp xếp câu', 'Xếp các mảnh thành câu đúng'],
-  ['trans', '🗣️', 'Dịch câu Việt → Trung', 'Tự nói câu, rồi xem đáp án'],
+  ['trans', '🗣️', 'Dịch câu Việt → Trung', 'Gõ hoặc nói câu, rồi so với đáp án'],
+  ['errors', '📒', 'Sổ lỗi', 'Câu dịch sai, nhận xét của Claude, luyện lỗi hay gặp'],
   ['dialog', '🎭', 'Bài khóa theo vai', 'Bạn đóng một vai, máy đọc vai còn lại'],
   ['notes', '📌', 'Điểm cô nhấn mạnh', 'Đọc lại các lưu ý của tất cả các bài'],
 ]
@@ -24,6 +26,7 @@ export function Practice({ cram }: { cram: (cards: Card[], title: string) => voi
   if (mode === 'cloze') return <Cloze onExit={back} />
   if (mode === 'order') return <Order onExit={back} />
   if (mode === 'trans') return <TransSetup onExit={back} cram={cram} />
+  if (mode === 'errors') return <ErrorBook onExit={back} cram={cram} />
   if (mode === 'dialog') return <DialogPick onExit={back} />
   if (mode === 'notes') return <AllNotes onExit={back} />
   return (

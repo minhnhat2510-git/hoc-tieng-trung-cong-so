@@ -1,0 +1,67 @@
+import { useState } from 'preact/hooks'
+import { type Attempt, VERDICT_LABEL, askClaude, diffChars, savePasted } from '../attempts'
+
+/** Câu người học viết, tô màu chỗ sai/thiếu so với đáp án. */
+export function DiffLine({ a }: { a: Attempt }) {
+  const { ops } = diffChars(a.input, a.answer)
+  return (
+    <div class="diff">
+      {ops.map((o) => <span class={'d-' + o.t}>{o.s}</span>)}
+    </div>
+  )
+}
+
+/** Kết quả một lần làm: so sánh tự động, nhận xét (nếu có), Hỏi Claude, dán nhận xét. */
+export function AttemptView({ a, compact }: { a: Attempt; compact?: boolean }) {
+  const [paste, setPaste] = useState(false)
+  const [text, setText] = useState('')
+  const [err, setErr] = useState('')
+  const v = a.fb?.verdict ?? a.auto
+  const stop = (e: Event) => e.stopPropagation()
+  return (
+    <div class="attempt" onClick={stop}>
+      <div class="attempt-head">
+        <span class={'verdict v-' + v}>{VERDICT_LABEL[v]}</span>
+        <span class="muted small">{a.fb ? (a.fb.src === 'claude-code' ? 'Claude chấm' : 'Claude (app) chấm') : `so sánh tự động · giống đáp án ${Math.round(a.score * 100)}%`}</span>
+      </div>
+      <div class="muted small">Câu của bạn:</div>
+      <DiffLine a={a} />
+      {!a.fb && <div class="muted small legend"><span class="d-extra">đỏ</span> = chữ khác đáp án · <span class="d-miss">xanh</span> = chữ đáp án có mà bạn thiếu. Câu khác đáp án vẫn có thể đúng, hỏi Claude để chắc chắn.</div>}
+
+      {a.fb && (
+        <div class="fb">
+          {a.fb.errors.map((e) => (
+            <div class="fb-err">
+              <span class="chip">{e.loai}</span>
+              <div><s>{e.sai}</s> → <b>{e.sua}</b></div>
+              <div class="small">{e.vi_sao}</div>
+            </div>
+          ))}
+          {a.fb.sua_theo_ban && (
+            <div class="fb-fix">
+              <div class="muted small">Sửa theo cách nói của bạn:</div>
+              <div class="hz">{a.fb.sua_theo_ban}</div>
+              {a.fb.pinyin && <div class="py-inline">{a.fb.pinyin}</div>}
+            </div>
+          )}
+          {a.fb.ghi_chu && <div class="small">💡 {a.fb.ghi_chu}</div>}
+        </div>
+      )}
+
+      {!compact && (
+        <div class="row-btns">
+          <button class="btn sm" onClick={() => askClaude(a)}>🤖 Hỏi Claude</button>
+          <button class="btn sm" onClick={() => setPaste(!paste)}>📋 Dán nhận xét</button>
+        </div>
+      )}
+      {!compact && paste && (
+        <div class="paste-box">
+          <p class="muted small">Chép toàn bộ câu trả lời của Claude (hoặc chỉ khối JSON cuối) rồi dán vào đây.</p>
+          <textarea rows={4} value={text} onInput={(e) => setText((e.target as HTMLTextAreaElement).value)} />
+          {err && <div class="warn small">{err}</div>}
+          <button class="btn sm primary" onClick={() => { const r = savePasted(a.id, text); if (r) setErr(r); else { setPaste(false); setText(''); setErr('') } }}>Lưu vào Sổ lỗi</button>
+        </div>
+      )}
+    </div>
+  )
+}

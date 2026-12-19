@@ -5,6 +5,8 @@ import { type Grade, previewLabel, schedule } from '../srs'
 import { setState, today, useStore } from '../store'
 import { speak } from '../tts'
 import { FlagButton, Header, Hl, Speak } from '../ui'
+import { type Attempt, recordAttempt, suggestGrade } from '../attempts'
+import { AttemptView } from './AttemptView'
 
 interface Props {
   cards: Card[]
@@ -21,6 +23,8 @@ export function Review({ cards, srs, title, onDone }: Props) {
   const [hint, setHint] = useState(false)
   const [done, setDone] = useState(0)
   const [again, setAgain] = useState(0)
+  const [input, setInput] = useState('')
+  const [attemptId, setAttemptId] = useState<string | null>(null)
   const card = queue[0]
 
   useEffect(() => {
@@ -30,6 +34,7 @@ export function Review({ cards, srs, title, onDone }: Props) {
   useEffect(() => {
     if (!card) return
     const onKey = (e: KeyboardEvent) => {
+      if ((e.target as HTMLElement)?.closest?.('textarea, input')) return
       if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); if (!shown) reveal() }
       if (shown && '1234'.includes(e.key)) answer(Number(e.key) as Grade)
     }
@@ -53,9 +58,15 @@ export function Review({ cards, srs, title, onDone }: Props) {
 
   const prev = st.cards[card.id]
 
+  const attempt: Attempt | undefined = attemptId ? st.attempts.find((x) => x.id === attemptId) : undefined
+  const suggested = attempt ? suggestGrade(attempt.fb?.verdict ?? attempt.auto) : null
+
   function reveal() {
     setShown(true)
-    if (card.kind === 'sent') speak(card.sent.hanzi)
+    if (card.kind === 'sent') {
+      if (input.trim()) setAttemptId(recordAttempt(card.sent, input).id)
+      speak(card.sent.hanzi)
+    }
   }
 
   function answer(g: Grade) {
@@ -77,6 +88,8 @@ export function Review({ cards, srs, title, onDone }: Props) {
     setQueue(rest)
     setShown(false)
     setHint(false)
+    setInput('')
+    setAttemptId(null)
   }
 
   const sessId = card.kind === 'sent' ? card.session : card.word.sessions[0]
@@ -86,29 +99,30 @@ export function Review({ cards, srs, title, onDone }: Props) {
   return (
     <div class="screen review">
       <Header title={title} onBack={onDone} right={<span class="count">{queue.length}</span>} />
-      <div class="card" onClick={() => !shown && reveal()}>
+      <div class="card" onClick={() => !shown && card.kind !== 'sent' && reveal()}>
         <div class="card-tag">
           {tag}
           {sess && <> · {sessionLabel(sess)}</>}
           {card.kind !== 'sent' && !card.word.core && <> · mở rộng</>}
+          {card.kind === 'sent' && card.sent.group.startsWith('Luyện lỗi') && <> · {card.sent.group}</>}
           {srs && !prev && <span class="new-badge">mới</span>}
         </div>
 
         {card.kind === 'sent' ? (
-          <SentenceCard card={card} shown={shown} hint={hint} onHint={() => setHint(true)} />
+          <SentenceCard card={card} shown={shown} hint={hint} onHint={() => setHint(true)} input={input} setInput={setInput} attempt={attempt} />
         ) : (
           <WordCard word={card.word} kind={card.kind} shown={shown} />
         )}
 
-        {!shown && <div class="tap-hint">{card.kind === 'sent' ? 'Nói hoặc viết ra câu tiếng Trung, rồi chạm để xem đáp án' : 'Chạm để xem đáp án'}</div>}
+        {!shown && card.kind !== 'sent' && <div class="tap-hint">Chạm để xem đáp án</div>}
       </div>
 
       <div class="answer-bar">
         {!shown ? (
-          <button class="btn primary wide" onClick={reveal}>Hiện đáp án</button>
+          <button class="btn primary wide" onClick={reveal}>{card.kind === 'sent' && input.trim() ? 'Kiểm tra' : 'Hiện đáp án'}</button>
         ) : srs ? (
           ([1, 2, 3, 4] as Grade[]).map((g) => (
-            <button class={'grade g' + g} onClick={() => answer(g)}>
+            <button class={'grade g' + g + (suggested === g ? ' suggest' : '')} onClick={() => answer(g)}>
               <span>{['Quên', 'Khó', 'Được', 'Dễ'][g - 1]}</span>
               <small>{previewLabel(prev, g)}</small>
             </button>
@@ -165,7 +179,7 @@ function WordCard({ word: w, kind, shown }: { word: Word; kind: 'rec' | 'prod'; 
   )
 }
 
-function SentenceCard({ card, shown, hint, onHint }: { card: Extract<Card, { kind: 'sent' }>; shown: boolean; hint: boolean; onHint: () => void }) {
+function SentenceCard({ card, shown, hint, onHint, input, setInput, attempt }: { card: Extract<Card, { kind: 'sent' }>; shown: boolean; hint: boolean; onHint: () => void; input: string; setInput: (v: string) => void; attempt?: Attempt }) {
   const x = card.sent
   // Gợi ý: các từ đã học có trong câu
   const keys = [...new Set([x.word, ...x.hl].filter(Boolean) as string[])]
@@ -179,12 +193,19 @@ function SentenceCard({ card, shown, hint, onHint }: { card: Extract<Card, { kin
           ? <div class="hint-box">{keys.map((w) => <span class="chip">{w.hanzi} <small>{w.pinyin}</small></span>)}</div>
           : <button class="btn sm" onClick={(e) => { e.stopPropagation(); onHint() }}>💡 Gợi ý từ khóa</button>
       )}
+      {!shown && (
+        <div class="type-box" onClick={(e) => e.stopPropagation()}>
+          <textarea rows={2} lang="zh-CN" placeholder="Gõ câu tiếng Trung (bàn phím Bính âm)… hoặc để trống và tự nói" value={input}
+            onInput={(e) => setInput((e.target as HTMLTextAreaElement).value)} />
+        </div>
+      )}
       {shown && (
         <div class="answer">
           <hr />
           <div class="sent-answer" onClick={(e) => { e.stopPropagation(); speak(x.hanzi) }}><Hl text={x.hanzi} hl={x.hl} /></div>
           <Speak text={x.hanzi} />
           <div class="py-inline sent-py">{x.pinyin}</div>
+          {attempt && <AttemptView a={attempt} />}
           <div class="card-foot"><FlagButton id={x.id} label={`${x.hanzi} – ${x.vi}`} /></div>
         </div>
       )}
