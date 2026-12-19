@@ -58,8 +58,13 @@ export function sessionDate(s: Session) {
   const [, m, d] = s.date.split('-')
   return `${d}/${m}`
 }
+/** Tên bài: "Bài 4" hoặc "Dự án 2". */
+export function lessonName(l: number) {
+  const p = sessions.find((s) => s.lesson === l)?.project
+  return p ? `Dự án ${p}` : `Bài ${l}`
+}
 export function sessionLabel(s: Session) {
-  return s.date ? `Bài ${s.lesson} · buổi ${s.session} (${sessionDate(s)})` : `Bài ${s.lesson} · buổi ${s.session} (từ slide)`
+  return s.date ? `${lessonName(s.lesson)} · buổi ${s.session} (${sessionDate(s)})` : `${lessonName(s.lesson)} · buổi ${s.session} (từ slide)`
 }
 
 /** Câu dùng cho thẻ dịch Việt → Trung. */

@@ -1,6 +1,6 @@
 import type { Card } from './types'
 import { drillCards } from './attempts'
-import { cardsFor, sentenceCards, words } from './data'
+import { cardsFor, lessons, sentenceCards, words } from './data'
 import { type CardState, type State, dayLog, today } from './store'
 
 export type Grade = 1 | 2 | 3 | 4 // Quên / Khó / Được / Dễ
@@ -48,7 +48,10 @@ function unlockedLessons(st: State): Set<number> {
     tot[w.lesson] = (tot[w.lesson] ?? 0) + 1
     if (st.cards['rec:' + w.key]) done[w.lesson] = (done[w.lesson] ?? 0) + 1
   }
-  return new Set(Object.keys(tot).map(Number).filter((l) => (done[l] ?? 0) >= tot[l] / 2))
+  const open = new Set(Object.keys(tot).map(Number).filter((l) => (done[l] ?? 0) >= tot[l] / 2))
+  // Buổi không có từ mới (Dự án ôn tập) mở cùng lúc với bài đứng trước nó
+  lessons.forEach((l, i) => { if (!tot[l] && i > 0 && open.has(lessons[i - 1])) open.add(l) })
+  return open
 }
 
 /** Thẻ đến hạn và thẻ mới cho hôm nay. */

@@ -54,19 +54,49 @@ function parseTableRow(line) {
     .map((c) => c.trim())
 }
 
+// Chuẩn hoá vài kiểu viết khác (bản Dự án): pinyin cách một dòng trống, "*pinyin* → nghĩa" cùng dòng,
+// "- 汉字 / *pinyin* → nghĩa" một dòng, và hội thoại đánh số "1. **B (前台):** …".
+function normalize(src) {
+  const out = []
+  let sec = 0
+  for (let k = 0; k < src.length; k++) {
+    let l = src[k]
+    const h2 = l.match(/^##\s+(\d+)\./)
+    if (h2) sec = Number(h2[1])
+    // Dòng trống giữa câu và dòng pinyin thụt vào → bỏ
+    if (!l.trim() && /^\s{2,}\*[^*]/.test(src[k + 1] ?? '') && out.length && /^(\s*)(\d+\.|-)\s/.test(out.findLast((x) => x.trim()) ?? '')) continue
+    // Hội thoại đánh số trong mục 7
+    if (sec === 7) l = l.replace(/^\d+\.\s+\*\*([^*]+?)\s*[:：]\s*\*\*\s*/, '- **$1**：')
+    // "*pinyin* → nghĩa" cùng dòng
+    let m = l.match(/^(\s+)\*([^*]+)\*\s*→\s*(.+)$/)
+    if (m) { out.push(`${m[1]}*${m[2]}*`, `${m[1]}→ ${m[3]}`); continue }
+    // "- 汉字 / *pinyin* (→ nghĩa)"
+    m = l.match(/^(\s*)(-|\d+\.)\s+(.*[\u3400-\u9fff].*?)\s+\/\s+\*([^*]+)\*\s*(?:→\s*(.+))?$/)
+    if (m) {
+      out.push(`${m[1]}${m[2]} ${m[3]}`, `${m[1]}   *${m[4]}*`)
+      if (m[5]) out.push(`${m[1]}   → ${m[5]}`)
+      continue
+    }
+    out.push(l)
+  }
+  return out
+}
+
 function parseFile(file) {
   const text = fs.readFileSync(file, 'utf8').replace(/\r/g, '')
-  const lines = text.split('\n')
+  const lines = normalize(text.split('\n'))
   const base = path.basename(file, '.md')
-  const m = base.match(/Bai(\d+)_(\d{2})-(\d{2})-(\d{4})/)
-  const lesson = Number(m[1])
+  const m = base.match(/(?:Bai|DuAn)(\d+)_(\d{2})-(\d{2})-(\d{4})/)
+  const project = /DuAn/.test(base) ? Number(m[1]) : 0
+  // Dự án N đứng sau bài 3N (Dự án 2 sau Bài 6) → lesson 3N + 0.5
+  const lesson = project ? project * 3 + 0.5 : Number(m[1])
   const date = `${m[4]}-${m[3]}-${m[2]}`
 
   // ---- Đầu file
   let title = '', titlePinyin = '', titleVi = '', topic = '', explicitSession = 0
   for (let i = 0; i < 15; i++) {
     const l = lines[i] ?? ''
-    const t = l.match(/^\*\*Bài\s*\d+[:：]\s*(.+?)\*\*/)
+    const t = l.match(/^\*\*(?:Bài|Dự án)\s*\d+[:：]\s*(.+?)\*\*/)
     if (t) title = t[1].trim()
     const bn = l.match(/^\*\*Bài\s*\d+.*\*\*\s*\(buổi\s*(\d+)\)/)
     if (bn) explicitSession = Number(bn[1])
@@ -77,7 +107,7 @@ function parseFile(file) {
   }
 
   const session = {
-    id: '', lesson, session: 0, date, title, titlePinyin, titleVi, topic,
+    id: '', lesson, ...(project ? { project } : {}), session: 0, date, title, titlePinyin, titleVi, topic,
     vocab: [], extra: [], sentences: [], structures: [], patterns: [], notes: [], comparisons: [], dialogues: [],
   }
 
@@ -269,7 +299,7 @@ function parseFile(file) {
   return session
 }
 
-const files = fs.readdirSync(srcDir).filter((f) => /^Tom_tat_Bai\d+_.*\.md$/.test(f))
+const files = fs.readdirSync(srcDir).filter((f) => /^Tom_tat_(Bai|DuAn)\d+_.*\.md$/.test(f))
 const parsed = files.map((f) => parseFile(path.join(srcDir, f)))
 // Đánh số buổi theo ngày trong từng bài
 const byLesson = {}
@@ -284,7 +314,7 @@ for (const list of Object.values(byLesson)) {
   for (const s of list) {
     if (s.explicitSession) s.session = s.explicitSession
     else { while (used.has(n)) n++; s.session = n; used.add(n) }
-    s.id = `b${s.lesson}-${s.session}`
+    s.id = s.project ? `da${s.project}-${s.session}` : `b${s.lesson}-${s.session}`
   }
   for (const s of list) delete s.explicitSession
 }

@@ -1,6 +1,6 @@
 import { useState } from 'preact/hooks'
 import type { Card, Session, Word } from '../types'
-import { examplesFor, lessons, sentenceById, sessionById, sessionDate, sessions, sessionLabel, wordByKey } from '../data'
+import { examplesFor, lessonName, lessons, sentenceById, sessionById, sessionDate, sessions, sessionLabel, wordByKey } from '../data'
 import { useStore } from '../store'
 import { slotFor, speak, speakSeq } from '../tts'
 import { FlagButton, Header, Hl, Md, Py, Speak, TableView } from '../ui'
@@ -15,7 +15,7 @@ export function LessonList({ open }: { open: (id: string) => void }) {
           const ss = sessions.filter((s) => s.lesson === l)
           return (
             <section class="lesson">
-              <h2>Bài {l}: {ss[0].title}</h2>
+              <h2>{lessonName(l)}: {ss[0].title}</h2>
               <div class="muted">{ss[0].titlePinyin}</div>
               {ss.map((s) => {
                 const keys = [...s.vocab, ...s.extra].map((v) => v.hanzi)

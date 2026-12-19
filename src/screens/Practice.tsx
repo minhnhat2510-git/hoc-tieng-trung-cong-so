@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'preact/hooks'
 import type { Card, Dialogue } from '../types'
-import { lessons, sessions, sessionLabel, translatable } from '../data'
+import { lessonName, lessons, sessions, sessionLabel, translatable } from '../data'
 import { type ClozeItem, type OrderItem, clozeItems, inScope, orderItems } from '../exercises'
 import { useStore } from '../store'
 import { roleOf, slotFor, speak } from '../tts'
@@ -52,7 +52,7 @@ export function ScopeSelect({ value, onChange }: { value: string; onChange: (v: 
         <option value="all">Tất cả các bài</option>
         {lessons.map((l) => (
           <>
-            <option value={'L' + l}>Bài {l} (cả bài)</option>
+            <option value={'L' + l}>{lessonName(l)} (cả bài)</option>
             {sessions.filter((s) => s.lesson === l).map((s) => <option value={s.id}>   {sessionLabel(s)}</option>)}
           </>
         ))}

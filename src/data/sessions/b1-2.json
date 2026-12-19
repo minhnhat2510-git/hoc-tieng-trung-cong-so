@@ -1,13 +1,12 @@
 {
-  "lesson": 1,
-  "title": "幸会幸会",
-  "titlePinyin": "Xìnghuì xìnghuì",
-  "titleVi": "Rất hân hạnh được làm quen",
-  "source": "pptx",
   "id": "b1-2",
+  "lesson": 1,
   "session": 2,
-  "date": "",
-  "topic": "nêu lý do liên hệ và chốt bước tiếp theo (gửi tài liệu, hẹn lịch)",
+  "date": "2026-11-11",
+  "title": "幸会幸会",
+  "titlePinyin": "Xìng huì xìng huì",
+  "titleVi": "Rất hân hạnh được làm quen",
+  "topic": "giới thiệu mảng phụ trách, nêu lý do liên hệ, xử lý khi khách đang bận",
   "vocab": [
     {
       "hanzi": "洽谈",
@@ -22,6 +21,11 @@
         {
           "hanzi": "洽谈合作",
           "pinyin": "qiàtán hézuò",
+          "star": false
+        },
+        {
+          "hanzi": "洽谈细节",
+          "pinyin": "qiàtán xìjié",
           "star": false
         }
       ]
@@ -40,6 +44,11 @@
           "hanzi": "专程拜访",
           "pinyin": "zhuānchéng bàifǎng",
           "star": false
+        },
+        {
+          "hanzi": "拜访贵公司",
+          "pinyin": "bàifǎng guì gōngsī",
+          "star": false
         }
       ]
     },
@@ -56,6 +65,11 @@
         {
           "hanzi": "保持沟通",
           "pinyin": "bǎochí gōutōng",
+          "star": false
+        },
+        {
+          "hanzi": "与他人进行沟通",
+          "pinyin": "yǔ tārén jìnxíng gōutōng",
           "star": false
         }
       ]
@@ -74,6 +88,11 @@
           "hanzi": "不打扰您开会",
           "pinyin": "bù dǎrǎo nín kāihuì",
           "star": false
+        },
+        {
+          "hanzi": "抱歉打扰您",
+          "pinyin": "bàoqiàn dǎrǎo nín",
+          "star": false
         }
       ]
     },
@@ -90,6 +109,11 @@
         {
           "hanzi": "表达了A的意向",
           "pinyin": "biǎodá le A de yìxiàng",
+          "star": false
+        },
+        {
+          "hanzi": "合作意向书",
+          "pinyin": "hézuò yìxiàngshū",
           "star": false
         }
       ]
@@ -108,19 +132,235 @@
           "hanzi": "了解贵公司",
           "pinyin": "liǎojiě guì gōngsī",
           "star": false
+        },
+        {
+          "hanzi": "与贵公司合作",
+          "pinyin": "yǔ guì gōngsī hézuò",
+          "star": false
         }
       ]
     }
   ],
-  "extra": [],
+  "extra": [
+    {
+      "hanzi": "优质大米",
+      "pinyin": "yōuzhì dàmǐ",
+      "vi": "gạo chất lượng tốt",
+      "colloc": []
+    },
+    {
+      "hanzi": "服装代工",
+      "pinyin": "fúzhuāng dàigōng",
+      "vi": "gia công quần áo",
+      "colloc": []
+    },
+    {
+      "hanzi": "采购部",
+      "pinyin": "cǎigòubù",
+      "vi": "bộ phận thu mua",
+      "colloc": []
+    },
+    {
+      "hanzi": "冷冻榴莲",
+      "pinyin": "lěngdòng liúlián",
+      "vi": "sầu riêng đông lạnh",
+      "colloc": []
+    },
+    {
+      "hanzi": "我们越南的冷冻榴莲",
+      "pinyin": "wǒmen Yuènán de lěngdòng liúlián",
+      "vi": "sầu riêng đông lạnh Việt Nam của chúng tôi (câu cô sửa cho bạn Cúc)",
+      "colloc": []
+    },
+    {
+      "hanzi": "纺织销售员",
+      "pinyin": "fǎngzhī xiāoshòuyuán",
+      "vi": "nhân viên bán hàng dệt may",
+      "colloc": []
+    },
+    {
+      "hanzi": "越泰",
+      "pinyin": "Yuètài",
+      "vi": "(công ty) Việt Thái",
+      "colloc": []
+    },
+    {
+      "hanzi": "百果园集团",
+      "pinyin": "Bǎiguǒyuán jítuán",
+      "vi": "tập đoàn Bách Quả Viên (Pagoda)",
+      "colloc": []
+    },
+    {
+      "hanzi": "集团",
+      "pinyin": "jítuán",
+      "vi": "tập đoàn",
+      "colloc": []
+    },
+    {
+      "hanzi": "售后服务",
+      "pinyin": "shòuhòu fúwù",
+      "vi": "dịch vụ hậu mãi",
+      "colloc": []
+    },
+    {
+      "hanzi": "金融产品的咨询业务",
+      "pinyin": "jīnróng chǎnpǐn de zīxún yèwù",
+      "vi": "mảng tư vấn sản phẩm tài chính (một bạn nói, cô khen)",
+      "colloc": []
+    },
+    {
+      "hanzi": "给客户提供报价和产品目录",
+      "pinyin": "gěi kèhù tígōng bàojià hé chǎnpǐn mùlù",
+      "vi": "gửi báo giá và catalogue cho khách",
+      "colloc": []
+    },
+    {
+      "hanzi": "热带水果出口业务",
+      "pinyin": "rèdài shuǐguǒ chūkǒu yèwù",
+      "vi": "mảng xuất khẩu trái cây nhiệt đới",
+      "colloc": []
+    },
+    {
+      "hanzi": "鲜果采购的需求",
+      "pinyin": "xiānguǒ cǎigòu de xūqiú",
+      "vi": "nhu cầu thu mua trái cây tươi",
+      "colloc": []
+    },
+    {
+      "hanzi": "榴莲供应合作",
+      "pinyin": "liúlián gōngyìng hézuò",
+      "vi": "hợp tác cung ứng sầu riêng",
+      "colloc": []
+    },
+    {
+      "hanzi": "代表团",
+      "pinyin": "dàibiǎotuán",
+      "vi": "đoàn đại biểu",
+      "colloc": []
+    },
+    {
+      "hanzi": "随时",
+      "pinyin": "suíshí",
+      "vi": "bất cứ lúc nào",
+      "colloc": []
+    },
+    {
+      "hanzi": "当面",
+      "pinyin": "dāngmiàn",
+      "vi": "trực tiếp, mặt đối mặt",
+      "colloc": []
+    },
+    {
+      "hanzi": "气氛融洽",
+      "pinyin": "qìfēn róngqià",
+      "vi": "không khí hòa hợp",
+      "colloc": []
+    },
+    {
+      "hanzi": "抽时间",
+      "pinyin": "chōu shíjiān",
+      "vi": "dành thời gian",
+      "colloc": []
+    },
+    {
+      "hanzi": "公司简介 / 产品目录",
+      "pinyin": "gōngsī jiǎnjiè / chǎnpǐn mùlù",
+      "vi": "giới thiệu công ty / catalogue sản phẩm",
+      "colloc": []
+    },
+    {
+      "hanzi": "新研发的厨房用品",
+      "pinyin": "xīn yánfā de chúfáng yòngpǐn",
+      "vi": "đồ dùng nhà bếp mới phát triển",
+      "colloc": []
+    },
+    {
+      "hanzi": "高效",
+      "pinyin": "gāoxiào",
+      "vi": "hiệu quả cao",
+      "colloc": []
+    },
+    {
+      "hanzi": "误会",
+      "pinyin": "wùhuì",
+      "vi": "hiểu lầm",
+      "colloc": []
+    },
+    {
+      "hanzi": "供应商",
+      "pinyin": "gōngyìngshāng",
+      "vi": "nhà cung cấp",
+      "colloc": []
+    },
+    {
+      "hanzi": "原材料",
+      "pinyin": "yuáncáiliào",
+      "vi": "nguyên vật liệu, nguyên liệu thô",
+      "colloc": []
+    },
+    {
+      "hanzi": "占用您一点时间",
+      "pinyin": "zhànyòng nín yìdiǎn shíjiān",
+      "vi": "xin chút thời gian của anh/chị",
+      "colloc": []
+    },
+    {
+      "hanzi": "紧急采购事宜",
+      "pinyin": "jǐnjí cǎigòu shìyí",
+      "vi": "việc thu mua gấp",
+      "colloc": []
+    },
+    {
+      "hanzi": "报价单",
+      "pinyin": "bàojiàdān",
+      "vi": "bảng báo giá",
+      "colloc": []
+    },
+    {
+      "hanzi": "辞职",
+      "pinyin": "cízhí",
+      "vi": "từ chức, nghỉ việc (他向我表达了辞职的意向 tā xiàng wǒ biǎodá le cízhí de yìxiàng)",
+      "colloc": []
+    },
+    {
+      "hanzi": "核心技术人员",
+      "pinyin": "héxīn jìshù rényuán",
+      "vi": "nhân viên kỹ thuật nòng cốt",
+      "colloc": []
+    },
+    {
+      "hanzi": "续签劳动合同",
+      "pinyin": "xùqiān láodòng hétong",
+      "vi": "gia hạn hợp đồng lao động",
+      "colloc": []
+    },
+    {
+      "hanzi": "面对面交流",
+      "pinyin": "miànduìmiàn jiāoliú",
+      "vi": "trao đổi trực tiếp",
+      "colloc": []
+    },
+    {
+      "hanzi": "行业内的领先地位",
+      "pinyin": "hángyè nèi de lǐngxiān dìwèi",
+      "vi": "vị thế dẫn đầu trong ngành",
+      "colloc": []
+    },
+    {
+      "hanzi": "微信号",
+      "pinyin": "Wēixìn hào",
+      "vi": "số WeChat",
+      "colloc": []
+    }
+  ],
   "sentences": [
     {
       "id": "s-uq9mjn",
       "hanzi": "我们非常欢迎贵公司代表团随时来我司洽谈业务。",
       "pinyin": "Wǒmen fēicháng huānyíng guì gōngsī dàibiǎotuán suíshí lái wǒ sī qiàtán yèwù.",
-      "vi": "Chúng tôi rất hoan nghênh đoàn đại biểu quý công ty đến công ty chúng tôi trao đổi công việc bất cứ lúc nào.",
+      "vi": "Chúng tôi rất hoan nghênh đoàn đại diện quý công ty đến công ty chúng tôi bàn công việc bất cứ lúc nào.",
       "hl": [
-        "洽谈"
+        "洽谈业务"
       ],
       "word": "洽谈",
       "group": "Câu ví dụ"
@@ -128,10 +368,10 @@
     {
       "id": "s-etn1vy",
       "hanzi": "我计划下周飞往广州，当面与客户洽谈细节。",
-      "pinyin": "Wǒ jìhuà xià zhōu fēi wǎng Guǎngzhōu, dāngmiàn yǔ kèhù qiàtán xìjié.",
-      "vi": "Tôi dự định tuần sau bay sang Quảng Châu để bàn chi tiết trực tiếp với khách hàng.",
+      "pinyin": "Wǒ jìhuà xià zhōu fēiwǎng Guǎngzhōu, dāngmiàn yǔ kèhù qiàtán xìjié.",
+      "vi": "Tôi dự định tuần sau bay sang Quảng Châu, trực tiếp bàn chi tiết với khách hàng.",
       "hl": [
-        "洽谈"
+        "洽谈细节"
       ],
       "word": "洽谈",
       "group": "Câu ví dụ"
@@ -140,9 +380,9 @@
       "id": "s-13ronrt",
       "hanzi": "双方代表在会议室里洽谈合作，气氛非常融洽。",
       "pinyin": "Shuāngfāng dàibiǎo zài huìyìshì li qiàtán hézuò, qìfēn fēicháng róngqià.",
-      "vi": "Đại diện hai bên trao đổi hợp tác trong phòng họp, không khí rất hòa hợp.",
+      "vi": "Đại diện hai bên đàm phán hợp tác trong phòng họp, không khí rất hòa hợp.",
       "hl": [
-        "洽谈"
+        "洽谈合作"
       ],
       "word": "洽谈",
       "group": "Câu ví dụ"
@@ -151,9 +391,9 @@
       "id": "s-8wenn6",
       "hanzi": "销售经理每周都要抽时间去拜访客户，了解最新需求。",
       "pinyin": "Xiāoshòu jīnglǐ měi zhōu dōu yào chōu shíjiān qù bàifǎng kèhù, liǎojiě zuìxīn xūqiú.",
-      "vi": "Trưởng phòng kinh doanh tuần nào cũng dành thời gian đi thăm khách hàng để nắm nhu cầu mới nhất.",
+      "vi": "Giám đốc bán hàng tuần nào cũng phải dành thời gian đi thăm khách, tìm hiểu nhu cầu mới nhất.",
       "hl": [
-        "拜访"
+        "拜访客户"
       ],
       "word": "拜访",
       "group": "Câu ví dụ"
@@ -162,7 +402,7 @@
       "id": "s-1c86iqd",
       "hanzi": "拜访重要客户前，一定要准备好公司简介和产品目录。",
       "pinyin": "Bàifǎng zhòngyào kèhù qián, yídìng yào zhǔnbèi hǎo gōngsī jiǎnjiè hé chǎnpǐn mùlù.",
-      "vi": "Trước khi thăm khách hàng quan trọng, nhất định phải chuẩn bị sẵn hồ sơ giới thiệu công ty và catalogue sản phẩm.",
+      "vi": "Trước khi thăm khách hàng quan trọng, nhất định phải chuẩn bị hồ sơ công ty và catalogue sản phẩm.",
       "hl": [
         "拜访"
       ],
@@ -173,9 +413,9 @@
       "id": "s-by16ut",
       "hanzi": "下周三我将专程拜访贵公司，向您展示新研发的厨房用品。",
       "pinyin": "Xià zhōusān wǒ jiāng zhuānchéng bàifǎng guì gōngsī, xiàng nín zhǎnshì xīn yánfā de chúfáng yòngpǐn.",
-      "vi": "Thứ tư tuần sau tôi sẽ đến thăm riêng quý công ty để giới thiệu với anh đồ dùng nhà bếp mới phát triển.",
+      "vi": "Thứ Tư tuần sau tôi sẽ đến thăm riêng quý công ty, giới thiệu đồ dùng nhà bếp mới phát triển.",
       "hl": [
-        "拜访"
+        "专程拜访贵公司"
       ],
       "word": "拜访",
       "group": "Câu ví dụ"
@@ -183,7 +423,7 @@
     {
       "id": "s-og0kd7",
       "hanzi": "在生活中，我们时时刻刻都需要与他人进行沟通。",
-      "pinyin": "Zài shēnghuó zhōng, wǒmen shíshíkèkè dōu xūyào yǔ tārén jìnxíng gōutōng.",
+      "pinyin": "Zài shēnghuó zhōng, wǒmen shíshí kèkè dōu xūyào yǔ tārén jìnxíng gōutōng.",
       "vi": "Trong cuộc sống, lúc nào chúng ta cũng cần giao tiếp với người khác.",
       "hl": [
         "沟通"
@@ -197,7 +437,7 @@
       "pinyin": "Gāoxiào de shāngwù gōutōng nénggòu jiǎnshǎo hézuò guòchéng zhōng de wùhuì.",
       "vi": "Giao tiếp thương mại hiệu quả có thể giảm hiểu lầm trong quá trình hợp tác.",
       "hl": [
-        "沟通"
+        "商务沟通"
       ],
       "word": "沟通",
       "group": "Câu ví dụ"
@@ -206,18 +446,18 @@
       "id": "s-zj13u2",
       "hanzi": "我们需要与供应商保持沟通，确保原材料供应稳定。",
       "pinyin": "Wǒmen xūyào yǔ gōngyìngshāng bǎochí gōutōng, quèbǎo yuáncáiliào gōngyìng wěndìng.",
-      "vi": "Chúng ta cần giữ liên lạc trao đổi với nhà cung ứng để đảm bảo nguồn nguyên liệu ổn định.",
+      "vi": "Chúng ta cần giữ liên lạc với nhà cung cấp, đảm bảo nguồn nguyên liệu ổn định.",
       "hl": [
-        "沟通"
+        "保持沟通"
       ],
       "word": "沟通",
       "group": "Câu ví dụ"
     },
     {
-      "id": "s-1lnzicl",
-      "hanzi": "对不起，打扰了，请问能否占用您一点时间？",
-      "pinyin": "Duìbuqǐ, dǎrǎo le, qǐngwèn néngfǒu zhànyòng nín yìdiǎn shíjiān?",
-      "vi": "Xin lỗi đã làm phiền, xin hỏi có thể xin anh/chị một chút thời gian không?",
+      "id": "s-192glhj",
+      "hanzi": "对不起，打扰了，请问能否占用您一点时间？我有些重要的事情想和您讨论。",
+      "pinyin": "Duìbuqǐ, dǎrǎo le, qǐngwèn néngfǒu zhànyòng nín yìdiǎn shíjiān? Wǒ yǒuxiē zhòngyào de shìqing xiǎng hé nín tǎolùn.",
+      "vi": "Xin lỗi đã làm phiền, cho tôi xin chút thời gian được không? Tôi có vài việc quan trọng muốn bàn với anh/chị.",
       "hl": [
         "打扰"
       ],
@@ -228,9 +468,9 @@
       "id": "s-18w35aw",
       "hanzi": "既然您现在正要进车间，那我不打扰您了，我们改天联系。",
       "pinyin": "Jìrán nín xiànzài zhèng yào jìn chējiān, nà wǒ bù dǎrǎo nín le, wǒmen gǎitiān liánxì.",
-      "vi": "Anh đang chuẩn bị vào xưởng thì tôi không làm phiền nữa, hôm khác chúng ta liên lạc.",
+      "vi": "Anh/chị đang chuẩn bị vào xưởng thì tôi không làm phiền nữa, hôm khác mình liên lạc.",
       "hl": [
-        "打扰"
+        "不打扰您"
       ],
       "word": "打扰",
       "group": "Câu ví dụ"
@@ -239,9 +479,9 @@
       "id": "s-1clbgff",
       "hanzi": "抱歉打扰您的休息时间，有一件紧急采购事宜需要确认。",
       "pinyin": "Bàoqiàn dǎrǎo nín de xiūxi shíjiān, yǒu yí jiàn jǐnjí cǎigòu shìyí xūyào quèrèn.",
-      "vi": "Xin lỗi đã làm phiền giờ nghỉ của anh, có một việc thu mua gấp cần xác nhận.",
+      "vi": "Xin lỗi làm phiền giờ nghỉ của anh/chị, có một việc thu mua gấp cần xác nhận.",
       "hl": [
-        "打扰"
+        "抱歉打扰您"
       ],
       "word": "打扰",
       "group": "Câu ví dụ"
@@ -250,9 +490,9 @@
       "id": "s-kogfwx",
       "hanzi": "如果在看了报价单后有合作意向，欢迎随时联系我。",
       "pinyin": "Rúguǒ zài kàn le bàojiàdān hòu yǒu hézuò yìxiàng, huānyíng suíshí liánxì wǒ.",
-      "vi": "Nếu sau khi xem báo giá anh có ý định hợp tác, cứ liên hệ tôi bất cứ lúc nào.",
+      "vi": "Nếu xem báo giá xong mà có ý định hợp tác, cứ liên hệ tôi bất cứ lúc nào.",
       "hl": [
-        "意向"
+        "合作意向"
       ],
       "word": "意向",
       "group": "Câu ví dụ"
@@ -263,7 +503,7 @@
       "pinyin": "Shuāngfāng qiānshǔ le hézuò yìxiàngshū, wèi xià yí bù qiānyuē dǎxià le jīchǔ.",
       "vi": "Hai bên đã ký biên bản ghi nhớ hợp tác, đặt nền móng cho bước ký hợp đồng tiếp theo.",
       "hl": [
-        "意向"
+        "合作意向书"
       ],
       "word": "意向",
       "group": "Câu ví dụ"
@@ -272,9 +512,10 @@
       "id": "s-a1wxlu",
       "hanzi": "公司人力资源部向几位核心技术人员表达了续签长期劳动合同的意向。",
       "pinyin": "Gōngsī rénlì zīyuán bù xiàng jǐ wèi héxīn jìshù rényuán biǎodá le xùqiān chángqī láodòng hétong de yìxiàng.",
-      "vi": "Phòng nhân sự công ty đã bày tỏ ý định ký tiếp hợp đồng lao động dài hạn với mấy nhân viên kỹ thuật nòng cốt.",
+      "vi": "Phòng nhân sự đã bày tỏ ý định gia hạn hợp đồng lao động dài hạn với vài nhân viên kỹ thuật chủ chốt.",
       "hl": [
-        "意向"
+        "表达了",
+        "的意向"
       ],
       "word": "意向",
       "group": "Câu ví dụ"
@@ -283,9 +524,9 @@
       "id": "s-lok8i1",
       "hanzi": "我们下周计划去拜访贵公司，希望能面对面交流。",
       "pinyin": "Wǒmen xià zhōu jìhuà qù bàifǎng guì gōngsī, xīwàng néng miànduìmiàn jiāoliú.",
-      "vi": "Tuần sau chúng tôi dự định đến thăm quý công ty, mong được trao đổi trực tiếp.",
+      "vi": "Tuần sau chúng tôi định đến thăm quý công ty, mong được trao đổi trực tiếp.",
       "hl": [
-        "贵公司"
+        "拜访贵公司"
       ],
       "word": "贵公司",
       "group": "Câu ví dụ"
@@ -294,9 +535,9 @@
       "id": "s-1xi7xtg",
       "hanzi": "非常高兴能与贵公司建立长期稳定的贸易合作关系。",
       "pinyin": "Fēicháng gāoxìng néng yǔ guì gōngsī jiànlì chángqī wěndìng de màoyì hézuò guānxì.",
-      "vi": "Rất vui được thiết lập quan hệ hợp tác thương mại lâu dài, ổn định với quý công ty.",
+      "vi": "Rất vui được xây dựng quan hệ hợp tác thương mại lâu dài, ổn định với quý công ty.",
       "hl": [
-        "贵公司"
+        "与贵公司"
       ],
       "word": "贵公司",
       "group": "Câu ví dụ"
@@ -305,20 +546,90 @@
       "id": "s-7ka3n0",
       "hanzi": "通过新闻报道，我们深入了解了贵公司在行业内的领先地位。",
       "pinyin": "Tōngguò xīnwén bàodào, wǒmen shēnrù liǎojiě le guì gōngsī zài hángyè nèi de lǐngxiān dìwèi.",
-      "vi": "Qua tin tức, chúng tôi đã hiểu rõ vị thế dẫn đầu của quý công ty trong ngành.",
+      "vi": "Qua tin tức, chúng tôi hiểu rõ vị thế dẫn đầu ngành của quý công ty.",
       "hl": [
-        "贵公司"
+        "了解了贵公司"
       ],
       "word": "贵公司",
       "group": "Câu ví dụ"
     },
     {
+      "id": "s-pfzyei",
+      "hanzi": "我们想跟贵公司介绍一下这种优质大米。",
+      "pinyin": "Wǒmen xiǎng gēn guì gōngsī jièshào yíxià zhè zhǒng yōuzhì dàmǐ.",
+      "vi": "Chúng tôi muốn giới thiệu với quý công ty loại gạo chất lượng cao này.",
+      "hl": [
+        "想跟贵公司介绍一下"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-12du5w9",
+      "hanzi": "您好！我们希望与贵公司洽谈服装代工合作。",
+      "pinyin": "Nín hǎo! Wǒmen xīwàng yǔ guì gōngsī qiàtán fúzhuāng dàigōng hézuò.",
+      "vi": "Xin chào! Chúng tôi mong được bàn hợp tác gia công quần áo với quý công ty.",
+      "hl": [
+        "希望与贵公司洽谈",
+        "合作"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-1v773cv",
+      "hanzi": "下周我们希望能有机会来拜访贵公司采购部。",
+      "pinyin": "Xià zhōu wǒmen xīwàng néng yǒu jīhuì lái bàifǎng guì gōngsī cǎigòubù.",
+      "vi": "Tuần sau chúng tôi mong có cơ hội đến thăm bộ phận thu mua của quý công ty.",
+      "hl": [
+        "希望能有机会来拜访"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-ne5myi",
+      "hanzi": "我在越南A公司主要负责水果出口业务。",
+      "pinyin": "Wǒ zài Yuènán A gōngsī zhǔyào fùzé shuǐguǒ chūkǒu yèwù.",
+      "vi": "Tôi chủ yếu phụ trách mảng xuất khẩu trái cây ở công ty A, Việt Nam.",
+      "hl": [
+        "在越南A公司主要负责",
+        "业务"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-9wcnhe",
+      "hanzi": "我是张经理，在百果园集团主要负责东南亚采购。",
+      "pinyin": "Wǒ shì Zhāng jīnglǐ, zài Bǎiguǒyuán jítuán zhǔyào fùzé Dōngnányà cǎigòu.",
+      "vi": "Tôi là giám đốc Trương, phụ trách thu mua khu vực Đông Nam Á ở tập đoàn Bách Quả Viên (Pagoda).",
+      "hl": [
+        "在百果园集团主要负责",
+        "采购"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-lboqxh",
+      "hanzi": "我负责跟贵公司的业务对接与售后服务。",
+      "pinyin": "Wǒ fùzé gēn guì gōngsī de yèwù duìjiē yǔ shòuhòu fúwù.",
+      "vi": "Tôi phụ trách kết nối công việc và dịch vụ hậu mãi với quý công ty.",
+      "hl": [
+        "负责跟贵公司的"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
       "id": "s-1ynbbb7",
       "hanzi": "这次联系您是想给您发送我们最新的服装报价单。",
       "pinyin": "Zhè cì liánxì nín shì xiǎng gěi nín fāsòng wǒmen zuìxīn de fúzhuāng bàojiàdān.",
-      "vi": "Lần này liên hệ anh là để gửi anh bảng báo giá quần áo mới nhất của chúng tôi.",
+      "vi": "Lần này liên hệ anh/chị là để gửi bảng báo giá quần áo mới nhất của chúng tôi.",
       "hl": [
-        "这次联系您是想"
+        "这次联系您是想",
+        "发送"
       ],
       "word": null,
       "group": "Cấu trúc"
@@ -327,9 +638,10 @@
       "id": "s-47xjxs",
       "hanzi": "这次联系您是想了解一下贵公司下季度的水果采购计划。",
       "pinyin": "Zhè cì liánxì nín shì xiǎng liǎojiě yíxià guì gōngsī xià jìdù de shuǐguǒ cǎigòu jìhuà.",
-      "vi": "Lần này liên hệ anh là muốn tìm hiểu kế hoạch thu mua trái cây quý sau của quý công ty.",
+      "vi": "Lần này liên hệ anh/chị là để tìm hiểu kế hoạch thu mua trái cây quý sau của quý công ty.",
       "hl": [
-        "这次联系您是想"
+        "这次联系您是想",
+        "下季度"
       ],
       "word": null,
       "group": "Cấu trúc"
@@ -338,12 +650,24 @@
       "id": "s-v6tyl2",
       "hanzi": "这次联系您是想确认一下下周一当面拜访的具体时间。",
       "pinyin": "Zhè cì liánxì nín shì xiǎng quèrèn yíxià xià zhōuyī dāngmiàn bàifǎng de jùtǐ shíjiān.",
-      "vi": "Lần này liên hệ anh là muốn xác nhận thời gian cụ thể buổi gặp trực tiếp thứ hai tuần sau.",
+      "vi": "Lần này liên hệ anh/chị là để xác nhận giờ cụ thể của buổi gặp trực tiếp thứ Hai tuần sau.",
       "hl": [
-        "这次联系您是想"
+        "这次联系您是想",
+        "当面拜访"
       ],
       "word": null,
       "group": "Cấu trúc"
+    },
+    {
+      "id": "s-1lnzicl",
+      "hanzi": "对不起，打扰了，请问能否占用您一点时间？",
+      "pinyin": "Duìbuqǐ, dǎrǎo le, qǐngwèn néngfǒu zhànyòng nín yìdiǎn shíjiān?",
+      "vi": "Xin lỗi đã làm phiền, xin hỏi có thể xin anh/chị một chút thời gian không?",
+      "hl": [
+        "打扰"
+      ],
+      "word": "打扰",
+      "group": "Câu ví dụ (slide)"
     },
     {
       "id": "s-m48m29",
@@ -438,89 +762,323 @@
   ],
   "structures": [
     {
-      "id": "g-1vq62xy",
-      "pattern": "这次联系您是想……",
-      "pinyin": "zhè cì liánxì nín shì xiǎng…",
-      "meaning": "Lần này liên hệ anh/chị là để… (nêu lý do liên hệ)",
+      "id": "g-49cdp2",
+      "pattern": "想 / 希望",
+      "pinyin": "+ … (xiǎng / xīwàng)",
+      "meaning": "muốn / hy vọng làm việc gì",
       "notes": [
-        "**Lý do**: nói rõ mục đích lần liên hệ này.",
-        "**Bước tiếp**: gửi tài liệu, hỏi nhu cầu hoặc hẹn gặp."
+        "**想** (xiǎng): **nói thẳng việc mình muốn làm**, đề xuất, giới thiệu sản phẩm.",
+        "**希望** (xīwàng): **bày tỏ mong muốn**, xin cơ hội, mong được hợp tác. Mềm và lịch sự hơn.",
+        "Cả hai thường đi với **跟 / 与 + 贵公司 + động từ** (gēn / yǔ guì gōngsī …).",
+        "我们想跟贵公司介绍一下我们的咖啡。 *Wǒmen xiǎng gēn guì gōngsī jièshào yíxià wǒmen de kāfēi.* → Chúng tôi muốn giới thiệu cà phê của chúng tôi với quý công ty.",
+        "我希望有机会跟贵公司介绍我们的产品。 *Wǒ xīwàng yǒu jīhuì gēn guì gōngsī jièshào wǒmen de chǎnpǐn.* → Tôi hy vọng có cơ hội giới thiệu sản phẩm của chúng tôi với quý công ty."
       ],
-      "tables": [],
+      "examples": [
+        "s-pfzyei",
+        "s-12du5w9",
+        "s-1v773cv"
+      ],
+      "tables": []
+    },
+    {
+      "id": "g-1hn2epl",
+      "pattern": "负责",
+      "pinyin": "+ … (fùzé)",
+      "meaning": "phụ trách …",
+      "notes": [],
+      "examples": [
+        "s-ne5myi",
+        "s-9wcnhe",
+        "s-lboqxh"
+      ],
+      "tables": []
+    },
+    {
+      "id": "g-1l6tlom",
+      "pattern": "这次联系您是想……",
+      "pinyin": "(zhè cì liánxì nín shì xiǎng …)",
+      "meaning": "Lần này liên hệ anh/chị là để …",
+      "notes": [
+        "Cô nói thêm: **发送** (fāsòng) dùng cho **gửi file**, như gửi báo giá. Ai chưa chắc đặt chữ 的 ở đâu thì chép nguyên câu này."
+      ],
       "examples": [
         "s-1ynbbb7",
         "s-47xjxs",
         "s-v6tyl2"
+      ],
+      "tables": []
+    }
+  ],
+  "patterns": [
+    {
+      "pattern": "在 + công ty + 负责 + ……",
+      "pinyin": "zài … fùzé …",
+      "vi": "ở công ty nào phụ trách việc gì (在 đứng trước)"
+    },
+    {
+      "pattern": "负责 + hành động / việc cụ thể",
+      "pinyin": "fùzé + …",
+      "vi": "phụ trách làm việc gì"
+    },
+    {
+      "pattern": "由 + người / bộ phận + 负责",
+      "pinyin": "yóu … fùzé",
+      "vi": "do ai, bộ phận nào phụ trách"
+    },
+    {
+      "pattern": "合作愉快",
+      "pinyin": "hézuò yúkuài",
+      "vi": "hợp tác vui vẻ"
+    },
+    {
+      "pattern": "请问您是哪位？",
+      "pinyin": "Qǐngwèn nín shì nǎ wèi?",
+      "vi": "Xin hỏi anh/chị là ai? (lịch sự)"
+    },
+    {
+      "pattern": "我稍后把……发到您邮箱",
+      "pinyin": "wǒ shāohòu bǎ … fā dào nín yóuxiāng",
+      "vi": "lát nữa tôi gửi … vào email của anh/chị"
+    },
+    {
+      "pattern": "您方便告诉我您的微信吗？",
+      "pinyin": "Nín fāngbiàn gàosu wǒ nín de Wēixìn ma?",
+      "vi": "Anh/chị cho tôi xin WeChat được không?"
+    },
+    {
+      "pattern": "打扰一下",
+      "pinyin": "dǎrǎo yíxià",
+      "vi": "xin làm phiền một chút (mở đầu lời nhờ, lời hỏi)"
+    },
+    {
+      "pattern": "我们改天联系",
+      "pinyin": "wǒmen gǎitiān liánxì",
+      "vi": "hôm khác mình liên lạc"
+    },
+    {
+      "pattern": "能否……",
+      "pinyin": "néngfǒu …",
+      "vi": "có thể … không (= 能不能 néng bu néng)"
+    },
+    {
+      "pattern": "表达了……的意向",
+      "pinyin": "biǎodá le … de yìxiàng",
+      "vi": "bày tỏ ý định …"
+    },
+    {
+      "pattern": "为……打下基础",
+      "pinyin": "wèi … dǎxià jīchǔ",
+      "vi": "đặt nền móng cho …"
+    },
+    {
+      "pattern": "祝您工作顺利！",
+      "pinyin": "Zhù nín gōngzuò shùnlì!",
+      "vi": "Chúc anh/chị công việc thuận lợi!"
+    }
+  ],
+  "notes": [
+    "**想 ≠ 希望.** 想 nói thẳng \"tôi muốn làm\". 希望 là bày tỏ mong muốn, \"hy vọng có cơ hội\". Xem bảng so sánh ở mục 8.",
+    "**合作愉快 (hézuò yúkuài), không nói 合作开心.** 开心 (kāixīn) mang văn nói, dùng trong đời sống hằng ngày (玩得很开心 wán de hěn kāixīn). Hợp tác kinh doanh trang trọng thì dùng **愉快**.",
+    "**与 / 跟 / 和** (yǔ / gēn / hé) đều là \"với\". Trong văn phong trang trọng, sau 希望 nên dùng **与** hoặc **跟**: 希望与贵公司洽谈合作 (xīwàng yǔ guì gōngsī qiàtán hézuò). Dùng 和 không sai, nhưng trong câu này cô không dùng.",
+    "**Hỏi \"anh là ai\" phải lịch sự:** **请问您是哪位？** (Qǐngwèn nín shì nǎ wèi?). Đừng hỏi 你是谁？ (nǐ shì shéi?). Buổi sau cô gọi điện thử, ai hỏi 你是谁 là bị nhắc.",
+    "**Xin WeChat cũng phải lịch sự:** 您方便告诉我您的微信吗？ (Nín fāngbiàn gàosu wǒ nín de Wēixìn ma?). Không hỏi thẳng 你的微信是什么？",
+    "**洽谈 ≠ 商量** (qiàtán ≠ shāngliang). **洽谈** là đàm phán, bàn bạc **trong kinh doanh**, rất trang trọng. **商量** là bàn bạc chuyện thường ngày, hỏi ý người khác. Vd cô bận thứ 6 muốn bàn chuyện học bù: 老师想跟你们**商量**一下 (lǎoshī xiǎng gēn nǐmen shāngliang yíxià), không dùng 洽谈. Hay đi với 洽谈: 洽谈业务 (qiàtán yèwù), 洽谈合作 (qiàtán hézuò), 洽谈合同 (qiàtán hétong), 洽谈细节 (qiàtán xìjié).",
+    "**专程 ≠ 专门** (zhuānchéng ≠ zhuānmén). **专程** nhấn mạnh **một chuyến đi** chỉ để làm một việc: 专程拜访 (zhuānchéng bàifǎng), đặc biệt đến thăm. Vd ai từ tỉnh khác lên TP.HCM chỉ để gặp cô. **专门** dùng rộng hơn nhiều, không cần có chuyến đi.",
+    "**拜访** (bàifǎng) là đến thăm đối tác **định kỳ, theo công việc** (hỏi tình hình bán hàng, khó khăn, thị trường), không phải đi thăm người ốm. Trang trọng hơn 看 (kàn). Từ kính ngữ thường dịch theo Hán Việt, ai giỏi Hán Việt học nhanh hơn.",
+    "**车间 ≠ 工厂** (chējiān ≠ gōngchǎng). **车间** là **một phân xưởng** trong nhà máy, không liên quan đến xe. **工厂** là cả **nhà máy**.",
+    "**正要** (zhèng yào): sắp, đang chuẩn bị làm. **正在** (zhèngzài): đang làm. **恐怕** (kǒngpà): e rằng, nói ra mối lo ngại một cách lịch sự.",
+    "**鲜果 (xiānguǒ), không đọc 香果 (xiāngguǒ).** 鲜果 là trái cây tươi. Cô nhắc **âm n và ng** chưa rõ (xiān / xiāng).",
+    "**改天 (gǎitiān), không nói 别天.** 改天 là \"hôm khác\", một cụm cố định. 别 (bié) dùng kiểu 别的时候 (bié de shíhou), 别的事 (bié de shì).",
+    "**不打扰您了** (bù dǎrǎo nín le): tôi không làm phiền anh/chị nữa. Lịch sự khi khách bận. Mở đầu lời nhờ thì dùng **打扰一下** (dǎrǎo yíxià), vd 打扰一下，我是APC公司的销售负责人 (dǎrǎo yíxià, wǒ shì APC gōngsī de xiāoshòu fùzérén).",
+    "**签署 ≠ 签名** (qiānshǔ ≠ qiānmíng). **签名** chỉ là ký tên. **签署** là ký kết văn bản, biên bản, hợp đồng. **签约** (qiānyuē) là ký hợp đồng chính thức. **合作意向书** (hézuò yìxiàngshū) ≈ bản ghi nhớ hợp tác (MOU).",
+    "**能否** (néngfǒu) = 能不能 (néng bu néng), **否** thay cho phần phủ định. Tương tự 是否 (shìfǒu) = 是不是 (shì bu shì).",
+    "**沟通** (gōutōng) nhấn mạnh **trao đổi, giao tiếp, kết nối** giữa các bên, khác 洽谈 (đàm phán). Nghĩa \"kết nối\" rộng: lễ Tết tặng quà cho nhà cung cấp cũng là 沟通.",
+    "**季度** (jìdù) là quý: 下季度 (xià jìdù) quý sau, 上季度 (shàng jìdù) quý trước, 这个季度 (zhège jìdù) quý này.",
+    "**线上 / 线下** (xiànshàng / xiànxià): online / offline. 线上开会 (xiànshàng kāihuì) họp online, 线下开会 (xiànxià kāihuì) họp trực tiếp. **当面** (dāngmiàn): trực tiếp, mặt đối mặt.",
+    "**展示** (zhǎnshì): trưng bày, ra mắt, cho xem (sản phẩm mới).",
+    "**往** (wǎng): hướng về. 飞往广州 (fēiwǎng Guǎngzhōu) bay đến Quảng Châu. 往 thanh 3 đứng trước 广 thanh 3 nên đọc biến điệu thành thanh 2.",
+    "**Phát âm**: 展 (zhǎn) đuôi **-n**, đầu lưỡi chạm lợi trên, khác 掌 (zhǎng). Âm n / ng là lỗi chung của lớp.",
+    "**Dịch \"您\" là \"anh/chị\", \"ông\", hoặc \"sếp\"**, đừng dịch \"ngài\" nữa (cô dặn khi dịch câu 打扰).",
+    "**Nói \"cho khách\" thì 给 + người đứng trước động từ.** Một bạn nói 提供报价和目录给客户. Cô sửa: 主要负责**给客户**提供报价和产品目录 (zhǔyào fùzé gěi kèhù tígōng bàojià hé chǎnpǐn mùlù).",
+    "**Chào khách nhớ dùng 您好** (nín hǎo), không dùng 你好 (nǐ hǎo). Tập dần cho quen."
+  ],
+  "comparisons": [
+    {
+      "title": "So sánh 想 và 希望",
+      "head": [
+        "",
+        "想 xiǎng",
+        "希望 xīwàng"
+      ],
+      "rows": [
+        [
+          "Nghĩa",
+          "muốn",
+          "hy vọng, mong"
+        ],
+        [
+          "Sắc thái",
+          "thẳng, chủ động",
+          "mềm, lịch sự, trang trọng hơn"
+        ],
+        [
+          "Dùng trong bài khi",
+          "giới thiệu sản phẩm, đề xuất việc mình làm",
+          "đề xuất hợp tác, xin cơ hội đến thăm"
+        ],
+        [
+          "Hay đi với",
+          "想跟贵公司介绍一下…… xiǎng gēn guì gōngsī jièshào yíxià …",
+          "希望（能）与贵公司洽谈…… xīwàng (néng) yǔ guì gōngsī qiàtán …, 希望有机会…… xīwàng yǒu jīhuì …"
+        ],
+        [
+          "Thêm 很 / 非常 được không",
+          "很想 (hěn xiǎng) được",
+          "非常希望 (fēicháng xīwàng) được"
+        ]
       ]
     }
   ],
-  "patterns": [],
-  "notes": [
-    "**Chốt P2 – 01**: nêu rõ **mục đích của cuộc gọi** (这次联系您是想……).",
-    "**Chốt P2 – 02**: khách bận thì **xin phép gửi tài liệu** qua kênh phù hợp, dùng 不打扰您了.",
-    "**Chốt P2 – 03**: **xác nhận thông tin liên hệ** và **thời điểm khách có thể xem** tài liệu.",
-    "**Tổng kết Bài 1**: cuộc gọi có 4 bước: **chào hỏi → giới thiệu → nêu mục đích → chốt bước tiếp**.",
-    "*(Bài này chưa có bản tóm tắt buổi học. Nội dung lấy từ slide, bản dịch do Claude dịch.)*"
-  ],
-  "comparisons": [],
   "dialogues": [
     {
-      "title": "Hội thoại: chốt gửi tài liệu qua WeChat",
+      "title": "Hội thoại P1: cuộc gọi chào sầu riêng",
       "lines": [
         {
-          "who": "A · 阿明",
-          "hanzi": "我们了解到贵公司最近有一批鲜果采购的需求。这次联系您我们希望能与贵公司洽谈一下榴莲供应合作。请问您现在方便吗？",
-          "pinyin": "Wǒmen liǎojiě dào guì gōngsī zuìjìn yǒu yì pī xiānguǒ cǎigòu de xūqiú. Zhè cì liánxì nín wǒmen xīwàng néng yǔ guì gōngsī qiàtán yíxià liúlián gōngyìng hézuò. Qǐngwèn nín xiànzài fāngbiàn ma?",
-          "vi": "Chúng tôi được biết quý công ty gần đây có nhu cầu thu mua một lô trái cây tươi. Lần này liên hệ anh, chúng tôi mong được trao đổi hợp tác cung ứng sầu riêng. Bây giờ anh có tiện không ạ?",
+          "who": "A 阿明",
+          "hanzi": "您好！请问是海天贸易公司的王经理吗？",
+          "pinyin": "Nín hǎo! Qǐngwèn shì Hǎitiān Màoyì Gōngsī de Wáng jīnglǐ ma?",
+          "hl": [
+            "请问是",
+            "吗"
+          ]
+        },
+        {
+          "who": "B 王经理",
+          "hanzi": "我是王经理。请问您是哪位？",
+          "pinyin": "Wǒ shì Wáng jīnglǐ. Qǐngwèn nín shì nǎ wèi?",
+          "hl": [
+            "请问您是哪位"
+          ]
+        },
+        {
+          "who": "A 阿明",
+          "hanzi": "王经理您好！我是越南明发农产公司的阿明。我们在越南主要负责热带水果出口业务。",
+          "pinyin": "Wáng jīnglǐ nín hǎo! Wǒ shì Yuènán Míngfā Nóngchǎn Gōngsī de Āmíng. Wǒmen zài Yuènán zhǔyào fùzé rèdài shuǐguǒ chūkǒu yèwù.",
+          "hl": [
+            "主要负责",
+            "业务"
+          ]
+        },
+        {
+          "who": "B 王经理",
+          "hanzi": "明发公司啊。请问有什么事吗？",
+          "pinyin": "Míngfā gōngsī a. Qǐngwèn yǒu shénme shì ma?",
           "hl": []
         },
         {
-          "who": "B · 王经理",
+          "who": "A 阿明",
+          "hanzi": "这次联系您，是听说贵公司最近有一批鲜果采购的需求，我们希望与贵公司洽谈一下榴莲供应合作。请问您现在方便吗？",
+          "pinyin": "Zhè cì liánxì nín, shì tīngshuō guì gōngsī zuìjìn yǒu yì pī xiānguǒ cǎigòu de xūqiú, wǒmen xīwàng yǔ guì gōngsī qiàtán yíxià liúlián gōngyìng hézuò. Qǐngwèn nín xiànzài fāngbiàn ma?",
+          "hl": [
+            "这次联系您",
+            "希望与贵公司洽谈"
+          ]
+        },
+        {
+          "who": "B 王经理",
           "hanzi": "我现在正要进车间开会，恐怕不太方便。",
           "pinyin": "Wǒ xiànzài zhèng yào jìn chējiān kāihuì, kǒngpà bú tài fāngbiàn.",
-          "vi": "Bây giờ tôi đang chuẩn bị vào xưởng họp, e là không tiện lắm.",
+          "hl": [
+            "正要",
+            "恐怕"
+          ]
+        },
+        {
+          "who": "A 阿明",
+          "hanzi": "好的，那我不打扰您开会了。我稍后把我们公司的产品目录和报价发到您邮箱，您先看看。",
+          "pinyin": "Hǎo de, nà wǒ bù dǎrǎo nín kāihuì le. Wǒ shāohòu bǎ wǒmen gōngsī de chǎnpǐn mùlù hé bàojià fā dào nín yóuxiāng, nín xiān kànkan.",
+          "hl": [
+            "我不打扰您开会了",
+            "稍后把",
+            "发到您邮箱"
+          ]
+        },
+        {
+          "who": "B 王经理",
+          "hanzi": "好的，行。发我微信也可以。",
+          "pinyin": "Hǎo de, xíng. Fā wǒ Wēixìn yě kěyǐ.",
           "hl": []
         },
         {
-          "who": "A · 阿明",
+          "who": "A 阿明",
+          "hanzi": "好的，谢谢您，祝您工作顺利！再见！",
+          "pinyin": "Hǎo de, xièxie nín, zhù nín gōngzuò shùnlì! Zàijiàn!",
+          "hl": [
+            "祝您工作顺利"
+          ]
+        },
+        {
+          "who": "B 王经理",
+          "hanzi": "再见！ *Zàijiàn!* → Tạm biệt!",
+          "pinyin": "",
+          "hl": []
+        }
+      ]
+    },
+    {
+      "title": "Hội thoại P2: chốt gửi tài liệu qua WeChat",
+      "lines": [
+        {
+          "who": "A 阿明",
+          "hanzi": "我们了解到贵公司最近有一批鲜果采购的需求。这次联系您我们希望能与贵公司洽谈一下榴莲供应合作。请问您现在方便吗？",
+          "pinyin": "Wǒmen liǎojiě dào guì gōngsī zuìjìn yǒu yì pī xiānguǒ cǎigòu de xūqiú. Zhè cì liánxì nín wǒmen xīwàng néng yǔ guì gōngsī qiàtán yíxià liúlián gōngyìng hézuò. Qǐngwèn nín xiànzài fāngbiàn ma?",
+          "hl": [
+            "这次联系您",
+            "希望能与贵公司洽谈"
+          ]
+        },
+        {
+          "who": "B 王经理",
+          "hanzi": "我现在正要进车间开会，恐怕不太方便。",
+          "pinyin": "Wǒ xiànzài zhèng yào jìn chējiān kāihuì, kǒngpà bú tài fāngbiàn.",
+          "hl": []
+        },
+        {
+          "who": "A 阿明",
           "hanzi": "好的，那我不打扰您开会。我稍后把我们公司的产品目录和报价发到您邮箱，您先看看。",
           "pinyin": "Hǎo de, nà wǒ bù dǎrǎo nín kāihuì. Wǒ shāohòu bǎ wǒmen gōngsī de chǎnpǐn mùlù hé bàojià fā dào nín yóuxiāng, nín xiān kànkan.",
-          "vi": "Vâng, vậy tôi không làm phiền anh họp. Lát nữa tôi gửi catalogue và báo giá vào email của anh, anh xem trước ạ.",
           "hl": []
         },
         {
-          "who": "B · 王经理",
+          "who": "B 王经理",
           "hanzi": "行，你有我的微信了吗？有了可以发我微信。",
           "pinyin": "Xíng, nǐ yǒu wǒ de Wēixìn le ma? Yǒu le kěyǐ fā wǒ Wēixìn.",
-          "vi": "Được, anh có WeChat của tôi chưa? Có rồi thì gửi qua WeChat cho tôi.",
           "hl": []
         },
         {
-          "who": "A · 阿明",
+          "who": "A 阿明",
           "hanzi": "您方便告诉我您的微信吗？",
           "pinyin": "Nín fāngbiàn gàosu wǒ nín de Wēixìn ma?",
-          "vi": "Anh có tiện cho tôi WeChat của anh không ạ?",
-          "hl": []
+          "hl": [
+            "您方便告诉我您的微信吗"
+          ]
         },
         {
-          "who": "B · 王经理",
+          "who": "B 王经理",
           "hanzi": "我的微信号是1386651129。",
           "pinyin": "Wǒ de Wēixìn hào shì yāo sān bā liù liù wǔ yāo yāo èr jiǔ.",
-          "vi": "Số WeChat của tôi là 1386651129.",
           "hl": []
         },
         {
-          "who": "A · 阿明",
+          "who": "A 阿明",
           "hanzi": "谢谢您，祝您工作顺利！再见！",
           "pinyin": "Xièxie nín, zhù nín gōngzuò shùnlì! Zàijiàn!",
-          "vi": "Cảm ơn anh, chúc anh công việc thuận lợi! Tạm biệt!",
           "hl": []
         },
         {
-          "who": "B · 王经理",
-          "hanzi": "再见！",
-          "pinyin": "Zàijiàn!",
-          "vi": "Tạm biệt!",
+          "who": "B 王经理",
+          "hanzi": "再见！ *Zàijiàn!* → Tạm biệt!",
+          "pinyin": "",
           "hl": []
         }
       ]

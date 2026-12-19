@@ -1,0 +1,1554 @@
+{
+  "id": "da2-1",
+  "lesson": 6.5,
+  "project": 2,
+  "session": 1,
+  "date": "2026-12-18",
+  "title": "项目二 · 综合项目",
+  "titlePinyin": "Xiàngmù èr · Zōnghé xiàngmù",
+  "titleVi": "Dự án tổng hợp 2",
+  "topic": "通过前台、更正报价、确认联系方式 (tōngguò qiántái, gēngzhèng bàojià, quèrèn liánxì fāngshì) – qua lễ tân, sửa báo giá, xác nhận thông tin liên hệ",
+  "vocab": [
+    {
+      "hanzi": "规格",
+      "pinyin": "guīgé",
+      "vi": "thông số, quy cách",
+      "colloc": [
+        {
+          "hanzi": "产品规格",
+          "pinyin": "chǎnpǐn guīgé",
+          "star": false
+        },
+        {
+          "hanzi": "产品的详细规格",
+          "pinyin": "chǎnpǐn de xiángxì guīgé (thông số chi tiết)",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "型号",
+      "pinyin": "xínghào",
+      "vi": "mã/model sản phẩm",
+      "colloc": [
+        {
+          "hanzi": "产品型号",
+          "pinyin": "chǎnpǐn xínghào",
+          "star": false
+        },
+        {
+          "hanzi": "核对型号",
+          "pinyin": "héduì xínghào",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "数量",
+      "pinyin": "shùliàng",
+      "vi": "số lượng",
+      "colloc": [
+        {
+          "hanzi": "确认数量",
+          "pinyin": "quèrèn shùliàng",
+          "star": false
+        },
+        {
+          "hanzi": "订购数量",
+          "pinyin": "dìnggòu shùliàng (số lượng đặt hàng)",
+          "star": false
+        },
+        {
+          "hanzi": "这批货",
+          "pinyin": "zhè pī huò (lô hàng này)",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "单价",
+      "pinyin": "dānjià",
+      "vi": "đơn giá",
+      "colloc": [
+        {
+          "hanzi": "含税单价",
+          "pinyin": "hánshuì dānjià",
+          "star": false
+        },
+        {
+          "hanzi": "未税单价",
+          "pinyin": "wèishuì dānjià",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "总价",
+      "pinyin": "zǒngjià",
+      "vi": "tổng giá",
+      "colloc": [
+        {
+          "hanzi": "订单总价",
+          "pinyin": "dìngdān zǒngjià",
+          "star": false
+        },
+        {
+          "hanzi": "计算总价",
+          "pinyin": "jìsuàn zǒngjià",
+          "star": false
+        },
+        {
+          "hanzi": "计算了几遍",
+          "pinyin": "jìsuàn le jǐ biàn (tính đi tính lại mấy lần)",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "编号",
+      "pinyin": "biānhào",
+      "vi": "mã số",
+      "colloc": [
+        {
+          "hanzi": "产品编号",
+          "pinyin": "chǎnpǐn biānhào",
+          "star": false
+        },
+        {
+          "hanzi": "订单编号",
+          "pinyin": "dìngdān biānhào",
+          "star": false
+        },
+        {
+          "hanzi": "提供/查询编号",
+          "pinyin": "tígōng / cháxún biānhào",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "交期",
+      "pinyin": "jiāoqī",
+      "vi": "hạn giao hàng",
+      "colloc": [
+        {
+          "hanzi": "标准交期",
+          "pinyin": "biāozhǔn jiāoqī",
+          "star": false
+        },
+        {
+          "hanzi": "加快/提前交期",
+          "pinyin": "jiākuài / tíqián jiāoqī (đẩy nhanh)",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "确认",
+      "pinyin": "quèrèn",
+      "vi": "xác nhận",
+      "colloc": [
+        {
+          "hanzi": "确认信息",
+          "pinyin": "quèrèn xìnxī",
+          "star": false
+        },
+        {
+          "hanzi": "确认没有问题",
+          "pinyin": "quèrèn méiyǒu wèntí",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "核对",
+      "pinyin": "héduì",
+      "vi": "đối chiếu",
+      "colloc": [
+        {
+          "hanzi": "核对数据",
+          "pinyin": "héduì shùjù",
+          "star": false
+        },
+        {
+          "hanzi": "核对报价单",
+          "pinyin": "héduì bàojiàdān",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "搞错",
+      "pinyin": "gǎocuò",
+      "vi": "làm nhầm",
+      "colloc": [
+        {
+          "hanzi": "把……搞错了",
+          "pinyin": "bǎ……gǎocuò le",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "含税",
+      "pinyin": "hánshuì",
+      "vi": "đã gồm thuế",
+      "colloc": [
+        {
+          "hanzi": "含税单价",
+          "pinyin": "hánshuì dānjià",
+          "star": false
+        },
+        {
+          "hanzi": "含税价格",
+          "pinyin": "hánshuì jiàgé",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "未税",
+      "pinyin": "wèishuì",
+      "vi": "chưa gồm thuế",
+      "colloc": [
+        {
+          "hanzi": "未税单价",
+          "pinyin": "wèishuì dānjià",
+          "star": false
+        },
+        {
+          "hanzi": "未税价格",
+          "pinyin": "wèishuì jiàgé",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "报价单",
+      "pinyin": "bàojiàdān",
+      "vi": "bảng báo giá",
+      "colloc": [
+        {
+          "hanzi": "修改报价单",
+          "pinyin": "xiūgǎi bàojiàdān",
+          "star": false
+        },
+        {
+          "hanzi": "发送报价单",
+          "pinyin": "fāsòng bàojiàdān",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "重发",
+      "pinyin": "chóngfā",
+      "vi": "gửi lại",
+      "colloc": [
+        {
+          "hanzi": "重发文件/报价单",
+          "pinyin": "chóngfā wénjiàn / bàojiàdān",
+          "star": false
+        },
+        {
+          "hanzi": "重新发一遍",
+          "pinyin": "chóngxīn fā yí biàn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "联系",
+      "pinyin": "liánxì",
+      "vi": "liên hệ",
+      "colloc": [
+        {
+          "hanzi": "联系对方",
+          "pinyin": "liánxì duìfāng",
+          "star": false
+        },
+        {
+          "hanzi": "保持联系",
+          "pinyin": "bǎochí liánxì",
+          "star": false
+        },
+        {
+          "hanzi": "随时联系我",
+          "pinyin": "suíshí liánxì wǒ",
+          "star": false
+        },
+        {
+          "hanzi": "联系不上",
+          "pinyin": "liánxì bu shàng",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "负责人",
+      "pinyin": "fùzérén",
+      "vi": "người phụ trách",
+      "colloc": [
+        {
+          "hanzi": "联系负责人",
+          "pinyin": "liánxì fùzérén",
+          "star": false
+        },
+        {
+          "hanzi": "部门负责人",
+          "pinyin": "bùmén fùzérén",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "对接",
+      "pinyin": "duìjiē",
+      "vi": "kết nối, làm đầu mối",
+      "colloc": [
+        {
+          "hanzi": "完成了初步对接",
+          "pinyin": "wánchéng le chūbù duìjiē",
+          "star": false
+        },
+        {
+          "hanzi": "对接人员",
+          "pinyin": "duìjiē rényuán (nhân viên đầu mối)",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "了解",
+      "pinyin": "liǎojiě",
+      "vi": "tìm hiểu, nắm rõ",
+      "colloc": [
+        {
+          "hanzi": "了解情况",
+          "pinyin": "liǎojiě qíngkuàng",
+          "star": false
+        },
+        {
+          "hanzi": "了解需求",
+          "pinyin": "liǎojiě xūqiú",
+          "star": false
+        },
+        {
+          "hanzi": "了解市场需求",
+          "pinyin": "liǎojiě shìchǎng xūqiú",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "合作",
+      "pinyin": "hézuò",
+      "vi": "hợp tác",
+      "colloc": [
+        {
+          "hanzi": "洽谈合作",
+          "pinyin": "qiàtán hézuò",
+          "star": false
+        },
+        {
+          "hanzi": "合作机会",
+          "pinyin": "hézuò jīhuì",
+          "star": false
+        },
+        {
+          "hanzi": "难得的合作机会",
+          "pinyin": "nándé de hézuò jīhuì",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "洽谈",
+      "pinyin": "qiàtán",
+      "vi": "đàm phán (trang trọng)",
+      "colloc": [
+        {
+          "hanzi": "洽谈业务",
+          "pinyin": "qiàtán yèwù",
+          "star": false
+        },
+        {
+          "hanzi": "洽谈合作项目",
+          "pinyin": "qiàtán hézuò xiàngmù",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "采购",
+      "pinyin": "cǎigòu",
+      "vi": "thu mua",
+      "colloc": [
+        {
+          "hanzi": "负责采购",
+          "pinyin": "fùzé cǎigòu",
+          "star": false
+        },
+        {
+          "hanzi": "采购部(门)",
+          "pinyin": "cǎigòubù(mén)",
+          "star": false
+        },
+        {
+          "hanzi": "采购经理",
+          "pinyin": "cǎigòu jīnglǐ",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "销售",
+      "pinyin": "xiāoshòu",
+      "vi": "bán hàng, kinh doanh",
+      "colloc": [
+        {
+          "hanzi": "销售经理",
+          "pinyin": "xiāoshòu jīnglǐ",
+          "star": false
+        },
+        {
+          "hanzi": "销售团队",
+          "pinyin": "xiāoshòu tuánduì",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "转接",
+      "pinyin": "zhuǎnjiē",
+      "vi": "chuyển máy",
+      "colloc": [
+        {
+          "hanzi": "转接电话",
+          "pinyin": "zhuǎnjiē diànhuà",
+          "star": false
+        },
+        {
+          "hanzi": "转接分机",
+          "pinyin": "zhuǎnjiē fēnjī",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "方便",
+      "pinyin": "fāngbiàn",
+      "vi": "tiện, thuận tiện",
+      "colloc": [
+        {
+          "hanzi": "方便时回电",
+          "pinyin": "fāngbiàn shí huídiàn",
+          "star": false
+        },
+        {
+          "hanzi": "方便的话",
+          "pinyin": "fāngbiàn de huà",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "供应商",
+      "pinyin": "gōngyìngshāng",
+      "vi": "nhà cung cấp",
+      "colloc": [
+        {
+          "hanzi": "合格供应商",
+          "pinyin": "hégé gōngyìngshāng",
+          "star": false
+        },
+        {
+          "hanzi": "寻找供应商",
+          "pinyin": "xúnzhǎo gōngyìngshāng",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "前台",
+      "pinyin": "qiántái",
+      "vi": "lễ tân",
+      "colloc": [
+        {
+          "hanzi": "到前台登记您的信息",
+          "pinyin": "dào qiántái dēngjì nín de xìnxī",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "分机",
+      "pinyin": "fēnjī",
+      "vi": "máy nhánh",
+      "colloc": [
+        {
+          "hanzi": "分机号码",
+          "pinyin": "fēnjī hàomǎ",
+          "star": false
+        },
+        {
+          "hanzi": "转接分机",
+          "pinyin": "zhuǎnjiē fēnjī",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "占线",
+      "pinyin": "zhànxiàn",
+      "vi": "máy bận",
+      "colloc": [
+        {
+          "hanzi": "电话占线",
+          "pinyin": "diànhuà zhànxiàn",
+          "star": false
+        },
+        {
+          "hanzi": "分机占线",
+          "pinyin": "fēnjī zhànxiàn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "回电",
+      "pinyin": "huídiàn",
+      "vi": "gọi lại",
+      "colloc": [
+        {
+          "hanzi": "给A回电",
+          "pinyin": "gěi A huídiàn",
+          "star": false
+        },
+        {
+          "hanzi": "留言",
+          "pinyin": "liúyán (để lại lời nhắn)",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "联系方式",
+      "pinyin": "liánxì fāngshì",
+      "vi": "thông tin liên hệ",
+      "colloc": [
+        {
+          "hanzi": "留下联系方式",
+          "pinyin": "liúxià liánxì fāngshì",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "微信",
+      "pinyin": "Wēixìn",
+      "vi": "WeChat",
+      "colloc": [
+        {
+          "hanzi": "加微信",
+          "pinyin": "jiā Wēixìn",
+          "star": false
+        },
+        {
+          "hanzi": "微信号",
+          "pinyin": "Wēixìn hào",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "邮箱",
+      "pinyin": "yóuxiāng",
+      "vi": "hộp thư, địa chỉ email",
+      "colloc": [
+        {
+          "hanzi": "确认邮箱",
+          "pinyin": "quèrèn yóuxiāng",
+          "star": false
+        },
+        {
+          "hanzi": "企业邮箱",
+          "pinyin": "qǐyè yóuxiāng",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "名片",
+      "pinyin": "míngpiàn",
+      "vi": "danh thiếp",
+      "colloc": [
+        {
+          "hanzi": "交换名片",
+          "pinyin": "jiāohuàn míngpiàn",
+          "star": false
+        },
+        {
+          "hanzi": "电子名片",
+          "pinyin": "diànzǐ míngpiàn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "添加",
+      "pinyin": "tiānjiā",
+      "vi": "thêm (trang trọng)",
+      "colloc": [
+        {
+          "hanzi": "添加微信",
+          "pinyin": "tiānjiā Wēixìn",
+          "star": false
+        },
+        {
+          "hanzi": "添加好友",
+          "pinyin": "tiānjiā hǎoyǒu",
+          "star": false
+        },
+        {
+          "hanzi": "添加联系人",
+          "pinyin": "tiānjiā liánxìrén",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "二维码",
+      "pinyin": "èrwéimǎ",
+      "vi": "mã QR",
+      "colloc": [
+        {
+          "hanzi": "扫描二维码",
+          "pinyin": "sǎomiáo èrwéimǎ",
+          "star": false
+        },
+        {
+          "hanzi": "微信二维码",
+          "pinyin": "Wēixìn èrwéimǎ",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "发送",
+      "pinyin": "fāsòng",
+      "vi": "gửi đi (trang trọng)",
+      "colloc": [
+        {
+          "hanzi": "发送资料",
+          "pinyin": "fāsòng zīliào",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "收到",
+      "pinyin": "shōudào",
+      "vi": "nhận được",
+      "colloc": [
+        {
+          "hanzi": "收到文件",
+          "pinyin": "shōudào wénjiàn",
+          "star": false
+        },
+        {
+          "hanzi": "收到邮件",
+          "pinyin": "shōudào yóujiàn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "附件",
+      "pinyin": "fùjiàn",
+      "vi": "tệp đính kèm",
+      "colloc": [
+        {
+          "hanzi": "查看附件",
+          "pinyin": "chákàn fùjiàn",
+          "star": false
+        },
+        {
+          "hanzi": "附上",
+          "pinyin": "fùshàng (đính kèm thêm)",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "抄送",
+      "pinyin": "chāosòng",
+      "vi": "gửi bản sao (CC)",
+      "colloc": [
+        {
+          "hanzi": "抄送A",
+          "pinyin": "chāosòng A",
+          "star": false
+        },
+        {
+          "hanzi": "抄送项目组",
+          "pinyin": "chāosòng xiàngmùzǔ",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "查收",
+      "pinyin": "cháshōu",
+      "vi": "kiểm tra và nhận",
+      "colloc": [
+        {
+          "hanzi": "请查收",
+          "pinyin": "qǐng cháshōu",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "提醒",
+      "pinyin": "tíxǐng",
+      "vi": "nhắc",
+      "colloc": [
+        {
+          "hanzi": "A提醒B",
+          "pinyin": "A tíxǐng B",
+          "star": false
+        },
+        {
+          "hanzi": "提醒您查收",
+          "pinyin": "tíxǐng nín cháshōu",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "保持",
+      "pinyin": "bǎochí",
+      "vi": "duy trì, giữ",
+      "colloc": [
+        {
+          "hanzi": "保持联系",
+          "pinyin": "bǎochí liánxì",
+          "star": false
+        },
+        {
+          "hanzi": "保持沟通",
+          "pinyin": "bǎochí gōutōng",
+          "star": false
+        }
+      ]
+    }
+  ],
+  "extra": [
+    {
+      "hanzi": "尺寸",
+      "pinyin": "chǐcun",
+      "vi": "kích thước",
+      "colloc": []
+    },
+    {
+      "hanzi": "箱",
+      "pinyin": "xiāng",
+      "vi": "thùng",
+      "colloc": []
+    },
+    {
+      "hanzi": "吨",
+      "pinyin": "dūn",
+      "vi": "tấn",
+      "colloc": []
+    },
+    {
+      "hanzi": "无误",
+      "pinyin": "wúwù",
+      "vi": "không sai sót",
+      "colloc": []
+    },
+    {
+      "hanzi": "不符",
+      "pinyin": "bùfú",
+      "vi": "không khớp",
+      "colloc": []
+    },
+    {
+      "hanzi": "税",
+      "pinyin": "shuì",
+      "vi": "thuế",
+      "colloc": []
+    },
+    {
+      "hanzi": "采购经理",
+      "pinyin": "cǎigòu jīnglǐ",
+      "vi": "trưởng phòng mua hàng",
+      "colloc": []
+    },
+    {
+      "hanzi": "贵姓",
+      "pinyin": "guìxìng",
+      "vi": "quý danh (hỏi họ lịch sự)",
+      "colloc": []
+    },
+    {
+      "hanzi": "业务员",
+      "pinyin": "yèwùyuán",
+      "vi": "nhân viên kinh doanh",
+      "colloc": []
+    },
+    {
+      "hanzi": "总机",
+      "pinyin": "zǒngjī",
+      "vi": "tổng đài",
+      "colloc": []
+    },
+    {
+      "hanzi": "咨询",
+      "pinyin": "zīxún",
+      "vi": "tư vấn, hỏi thông tin",
+      "colloc": []
+    },
+    {
+      "hanzi": "询盘",
+      "pinyin": "xúnpán",
+      "vi": "yêu cầu báo giá (hỏi giá)",
+      "colloc": []
+    },
+    {
+      "hanzi": "网址",
+      "pinyin": "wǎngzhǐ",
+      "vi": "địa chỉ website",
+      "colloc": []
+    },
+    {
+      "hanzi": "微信号",
+      "pinyin": "Wēixìn hào",
+      "vi": "số/ID WeChat",
+      "colloc": []
+    },
+    {
+      "hanzi": "官网",
+      "pinyin": "guānwǎng",
+      "vi": "website chính thức",
+      "colloc": []
+    },
+    {
+      "hanzi": "目录",
+      "pinyin": "mùlù",
+      "vi": "catalogue, mục lục",
+      "colloc": []
+    },
+    {
+      "hanzi": "产品资料",
+      "pinyin": "chǎnpǐn zīliào",
+      "vi": "tài liệu sản phẩm",
+      "colloc": []
+    },
+    {
+      "hanzi": "公司简介",
+      "pinyin": "gōngsī jiǎnjiè",
+      "vi": "giới thiệu công ty",
+      "colloc": []
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-slis3a",
+      "hanzi": "麻烦您发给我这款产品的详细规格。",
+      "pinyin": "Máfan nín fā gěi wǒ zhè kuǎn chǎnpǐn de xiángxì guīgé.",
+      "vi": "Phiền anh gửi tôi thông số chi tiết của mẫu này.",
+      "hl": [
+        "详细规格"
+      ],
+      "word": null,
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1wotsgq",
+      "hanzi": "下单前请再核对一下产品的型号。",
+      "pinyin": "Xià dān qián qǐng zài héduì yíxià chǎnpǐn de xínghào.",
+      "vi": "Trước khi đặt đơn, xin kiểm tra lại model sản phẩm.",
+      "hl": [
+        "核对",
+        "型号"
+      ],
+      "word": null,
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1kh527z",
+      "hanzi": "这批货的订购数量是五十万件。",
+      "pinyin": "Zhè pī huò de dìnggòu shùliàng shì wǔshí wàn jiàn.",
+      "vi": "Số lượng đặt của lô hàng này là 500.000 cái.",
+      "hl": [
+        "订购数量"
+      ],
+      "word": null,
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-7nzzwp",
+      "hanzi": "我已经收到你们的报价单了，请问这个单价含税了吗？",
+      "pinyin": "Wǒ yǐjīng shōudào nǐmen de bàojiàdān le, qǐngwèn zhège dānjià hánshuì le ma?",
+      "vi": "Tôi nhận được báo giá rồi, đơn giá này đã gồm thuế chưa?",
+      "hl": [
+        "含税"
+      ],
+      "word": null,
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1nhot27",
+      "hanzi": "我计算了好几遍，这个总价和你们的报价单不一致。",
+      "pinyin": "Wǒ jìsuàn le hǎo jǐ biàn, zhège zǒngjià hé nǐmen de bàojiàdān bù yízhì.",
+      "vi": "Tôi tính mấy lượt rồi, tổng giá này không khớp với báo giá của các bạn.",
+      "hl": [
+        "计算了好几遍",
+        "总价",
+        "不一致"
+      ],
+      "word": null,
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-2e5jxx",
+      "hanzi": "方便提供一下这个订单的编号吗？我查询一下。",
+      "pinyin": "Fāngbiàn tígōng yíxià zhège dìngdān de biānhào ma? Wǒ cháxún yíxià.",
+      "vi": "Tiện cho tôi mã đơn này không? Tôi tra một chút.",
+      "hl": [
+        "提供",
+        "编号",
+        "查询"
+      ],
+      "word": null,
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1qozflq",
+      "hanzi": "现在是这批货的旺季，你们能加快/提前标准交期吗？",
+      "pinyin": "Xiànzài shì zhè pī huò de wàngjì, nǐmen néng jiākuài / tíqián biāozhǔn jiāoqī ma?",
+      "vi": "Đang mùa cao điểm của lô hàng, các bạn đẩy nhanh hạn giao chuẩn được không?",
+      "hl": [
+        "旺季",
+        "加快/提前"
+      ],
+      "word": null,
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1600l94",
+      "hanzi": "签合同前请仔细核对数据，确认没有问题后再签字。",
+      "pinyin": "Qiān hétong qián qǐng zǐxì héduì shùjù, quèrèn méiyǒu wèntí hòu zài qiānzì.",
+      "vi": "Trước khi ký hợp đồng hãy đối chiếu kỹ số liệu, xác nhận không có vấn đề rồi mới ký.",
+      "hl": [
+        "核对数据",
+        "确认没有问题",
+        "签字"
+      ],
+      "word": null,
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1k6cdaz",
+      "hanzi": "关于合同这件事，有什么问题请随时联系我确认。",
+      "pinyin": "Guānyú hétong zhè jiàn shì, yǒu shénme wèntí qǐng suíshí liánxì wǒ quèrèn.",
+      "vi": "Về hợp đồng, có vấn đề gì cứ liên hệ tôi để xác nhận bất cứ lúc nào.",
+      "hl": [
+        "随时联系我"
+      ],
+      "word": null,
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-ki7ss8",
+      "hanzi": "我联系不上这个项目的负责人。",
+      "pinyin": "Wǒ liánxì bu shàng zhège xiàngmù de fùzérén.",
+      "vi": "Tôi không liên hệ được với người phụ trách dự án này.",
+      "hl": [
+        "联系不上",
+        "负责人"
+      ],
+      "word": null,
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-sx9yio",
+      "hanzi": "我想先了解一下贵公司的具体需求。",
+      "pinyin": "Wǒ xiǎng xiān liǎojiě yíxià guì gōngsī de jùtǐ xūqiú.",
+      "vi": "Tôi muốn tìm hiểu trước nhu cầu cụ thể của quý công ty.",
+      "hl": [
+        "了解",
+        "贵公司",
+        "需求"
+      ],
+      "word": null,
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-162tscw",
+      "hanzi": "对我们来说，这是一次难得的合作机会。",
+      "pinyin": "Duì wǒmen lái shuō, zhè shì yí cì nándé de hézuò jīhuì.",
+      "vi": "Với chúng tôi, đây là cơ hội hợp tác hiếm có.",
+      "hl": [
+        "难得的合作机会"
+      ],
+      "word": null,
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1cphyqg",
+      "hanzi": "下周我要去中国洽谈合作项目，所以要请一天假。",
+      "pinyin": "Xià zhōu wǒ yào qù Zhōngguó qiàtán hézuò xiàngmù, suǒyǐ yào qǐng yì tiān jià.",
+      "vi": "Tuần sau tôi sang Trung Quốc đàm phán dự án hợp tác nên xin nghỉ một buổi.",
+      "hl": [
+        "洽谈合作项目"
+      ],
+      "word": null,
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1gyh9ye",
+      "hanzi": "我们公司的销售团队会一直跟进客户。",
+      "pinyin": "Wǒmen gōngsī de xiāoshòu tuánduì huì yìzhí gēnjìn kèhù.",
+      "vi": "Đội kinh doanh công ty chúng tôi luôn theo sát khách hàng.",
+      "hl": [
+        "销售团队",
+        "跟进"
+      ],
+      "word": null,
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-19z1coc",
+      "hanzi": "方便的话，麻烦您帮我转接一下市场部。",
+      "pinyin": "Fāngbiàn de huà, máfan nín bāng wǒ zhuǎnjiē yíxià shìchǎngbù.",
+      "vi": "Nếu tiện, phiền bạn chuyển máy giúp tôi sang phòng marketing.",
+      "hl": [
+        "方便的话",
+        "转接",
+        "市场部"
+      ],
+      "word": null,
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-11pbfy4",
+      "hanzi": "我们正在寻找价格合理的供应商。",
+      "pinyin": "Wǒmen zhèngzài xúnzhǎo jiàgé hélǐ de gōngyìngshāng.",
+      "vi": "Chúng tôi đang tìm nhà cung cấp giá hợp lý.",
+      "hl": [
+        "寻找",
+        "供应商"
+      ],
+      "word": null,
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-xaeien",
+      "hanzi": "如果您想见我们的王经理，请先到前台登记您的信息。",
+      "pinyin": "Rúguǒ nín xiǎng jiàn wǒmen de Wáng jīnglǐ, qǐng xiān dào qiántái dēngjì nín de xìnxī.",
+      "vi": "Nếu muốn gặp giám đốc Vương, mời anh đến lễ tân đăng ký thông tin trước.",
+      "hl": [
+        "前台登记"
+      ],
+      "word": null,
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1wrcb3j",
+      "hanzi": "麻烦您帮我转接分机135。",
+      "pinyin": "Máfan nín bāng wǒ zhuǎnjiē fēnjī yāo sān wǔ.",
+      "vi": "Phiền bạn chuyển máy nhánh 135 giúp tôi.",
+      "hl": [
+        "转接分机"
+      ],
+      "word": null,
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-11wazrv",
+      "hanzi": "请您扫描这个二维码，添加我的微信。",
+      "pinyin": "Qǐng nín sǎomiáo zhège èrwéimǎ, tiānjiā wǒ de Wēixìn.",
+      "vi": "Mời anh quét mã QR này để thêm WeChat của tôi.",
+      "hl": [
+        "扫描",
+        "二维码",
+        "添加"
+      ],
+      "word": null,
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1pqkwdo",
+      "hanzi": "发邮件时，请附上这批货的报价单，并抄送公司所有同事。",
+      "pinyin": "Fā yóujiàn shí, qǐng fùshàng zhè pī huò de bàojiàdān, bìng chāosòng gōngsī suǒyǒu tóngshì.",
+      "vi": "Khi gửi email, xin đính kèm báo giá lô hàng này và CC cho toàn bộ đồng nghiệp.",
+      "hl": [
+        "附上",
+        "抄送"
+      ],
+      "word": null,
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-gujvnm",
+      "hanzi": "交期是10月20日，对吗？",
+      "pinyin": "Jiāoqī shì 10 yuè 20 rì, duì ma?",
+      "vi": "Hạn giao hàng là ngày 20/10, đúng không?",
+      "hl": [],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-15c5gt6",
+      "hanzi": "这份报价单是含税价格，对吗？",
+      "pinyin": "Zhè fèn bàojiàdān shì hánshuì jiàgé, duì ma?",
+      "vi": "Báo giá này là giá đã gồm thuế, đúng không?",
+      "hl": [],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-3te5wn",
+      "hanzi": "我再确认一下单价8美元，总价8000美元，对吧？",
+      "pinyin": "Wǒ zài quèrèn yíxià dānjià 8 měiyuán, zǒngjià 8000 měiyuán, duì ba?",
+      "vi": "Tôi xác nhận lại lần nữa: đơn giá 8 USD, tổng giá 8.000 USD, đúng chứ?",
+      "hl": [],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-certrj",
+      "hanzi": "报价单上的单价写着8.5美元，信息是不是有误？",
+      "pinyin": "Bàojiàdān shàng de dānjià xiězhe 8.5 měiyuán, xìnxī shì bu shì yǒuwù?",
+      "vi": "Trên báo giá ghi đơn giá 8,5 USD, có phải thông tin bị sai không?",
+      "hl": [],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-oz5ely",
+      "hanzi": "不好意思，我把报价单上的总价搞错了。",
+      "pinyin": "Bù hǎoyìsi, wǒ bǎ bàojiàdān shàng de zǒngjià gǎocuò le.",
+      "vi": "Xin lỗi, tôi làm nhầm tổng giá trên báo giá rồi.",
+      "hl": [],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-1ije72o",
+      "hanzi": "您好！请问哪位负责原材料采购？",
+      "pinyin": "Nín hǎo! Qǐngwèn nǎ wèi fùzé yuáncáiliào cǎigòu?",
+      "vi": "Xin chào! Xin hỏi ai phụ trách mua nguyên vật liệu?",
+      "hl": [],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-1wq3mbg",
+      "hanzi": "麻烦您帮我转接一下采购部张经理的分机。",
+      "pinyin": "Máfan nín bāng wǒ zhuǎnjiē yíxià cǎigòubù Zhāng jīnglǐ de fēnjī.",
+      "vi": "Phiền anh/chị chuyển giúp tôi sang máy nhánh của giám đốc Trương phòng mua hàng.",
+      "hl": [],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-cpfxvj",
+      "hanzi": "吴经理回公司后，请她方便时给我回个电话，谢谢您！",
+      "pinyin": "Wú jīnglǐ huí gōngsī hòu, qǐng tā fāngbiàn shí gěi wǒ huí ge diànhuà, xièxie nín!",
+      "vi": "Khi giám đốc Ngô về công ty, nhờ chị ấy lúc tiện gọi lại cho tôi, cảm ơn anh/chị!",
+      "hl": [],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-supl03",
+      "hanzi": "为了方便后续沟通，方便加一下您的微信吗？",
+      "pinyin": "Wèile fāngbiàn hòuxù gōutōng, fāngbiàn jiā yíxià nín de Wēixìn ma?",
+      "vi": "Để tiện trao đổi sau này, có tiện cho tôi thêm WeChat của anh/chị không?",
+      "hl": [],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-9o5skh",
+      "hanzi": "zhang_trade@163.com 读作：zhang 下划线 trade 艾特 163 点 com。",
+      "pinyin": "zhang_trade@163.com dúzuò: zhang xiàhuáxiàn trade àitè yāo liù sān diǎn com.",
+      "vi": "Đọc là: zhang gạch dưới trade a còng 1-6-3 chấm com.",
+      "hl": [],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-1f98tzp",
+      "hanzi": "我们会把产品目录和详细介绍发给您，您可以先了解一下。",
+      "pinyin": "Wǒmen huì bǎ chǎnpǐn mùlù hé xiángxì jièshào fā gěi nín, nín kěyǐ xiān liǎojiě yíxià.",
+      "vi": "Chúng tôi sẽ gửi anh/chị danh mục sản phẩm và phần giới thiệu chi tiết, anh/chị có thể tìm hiểu trước.",
+      "hl": [],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-aohkb",
+      "hanzi": "黎经理您好！我想跟您核对一下报价单，确认信息无误。",
+      "pinyin": "Lí jīnglǐ nín hǎo! Wǒ xiǎng gēn nín héduì yíxià bàojiàdān, quèrèn xìnxī wúwù.",
+      "vi": "Chào giám đốc Lê! Tôi muốn đối chiếu báo giá với anh, xác nhận thông tin không có sai sót.",
+      "hl": [
+        "核对",
+        "无误"
+      ],
+      "word": null,
+      "group": "Nghe 1 · 报价更正单 (bàojià gēngzhèng dān) – phiếu sửa báo giá"
+    },
+    {
+      "id": "s-rpn7uq",
+      "hanzi": "产品编号是B508，订购数量是1000件，交期是10月20日。",
+      "pinyin": "Chǎnpǐn biānhào shì B508, dìnggòu shùliàng shì 1000 jiàn, jiāoqī shì 10 yuè 20 rì.",
+      "vi": "Mã sản phẩm là B508, số lượng đặt là 1.000 cái, hạn giao là ngày 20/10.",
+      "hl": [],
+      "word": null,
+      "group": "Nghe 1 · 报价更正单 (bàojià gēngzhèng dān) – phiếu sửa báo giá"
+    },
+    {
+      "id": "s-1wzck9g",
+      "hanzi": "不好意思，报价单上的单价写着8.5美元含税，信息有误。",
+      "pinyin": "Bù hǎoyìsi, bàojiàdān shàng de dānjià xiězhe 8.5 měiyuán hánshuì, xìnxī yǒuwù.",
+      "vi": "Xin lỗi, trên báo giá ghi đơn giá 8,5 USD đã gồm thuế, thông tin này bị sai.",
+      "hl": [
+        "信息有误"
+      ],
+      "word": null,
+      "group": "Nghe 1 · 报价更正单 (bàojià gēngzhèng dān) – phiếu sửa báo giá"
+    },
+    {
+      "id": "s-1bkl3fw",
+      "hanzi": "正确的单价应该是8美元未税，总价是8000美元。我马上重发一份给您。",
+      "pinyin": "Zhèngquè de dānjià yīnggāi shì 8 měiyuán wèishuì, zǒngjià shì 8000 měiyuán. Wǒ mǎshàng chóngfā yí fèn gěi nín.",
+      "vi": "Đơn giá đúng phải là 8 USD chưa thuế, tổng giá là 8.000 USD. Tôi gửi lại cho anh một bản ngay.",
+      "hl": [
+        "重发"
+      ],
+      "word": null,
+      "group": "Nghe 1 · 报价更正单 (bàojià gēngzhèng dān) – phiếu sửa báo giá"
+    },
+    {
+      "id": "s-18j4r51",
+      "hanzi": "您好，这里是南方集团，我是前台小张。请问有什么可以帮您？",
+      "pinyin": "Nín hǎo, zhèlǐ shì Nánfāng Jítuán, wǒ shì qiántái Xiǎo Zhāng. Qǐngwèn yǒu shénme kěyǐ bāng nín?",
+      "vi": "Xin chào, đây là Tập đoàn Nam Phương, tôi là Tiểu Trương ở lễ tân. Tôi có thể giúp gì cho anh/chị?",
+      "hl": [],
+      "word": null,
+      "group": "Nghe 2 · 前台来电记录 (qiántái láidiàn jìlù) – ghi chép cuộc gọi lễ tân"
+    },
+    {
+      "id": "s-135of4t",
+      "hanzi": "好的，原材料采购是由采购部的黄经理负责的，我帮您转接分机808。",
+      "pinyin": "Hǎo de, yuáncáiliào cǎigòu shì yóu cǎigòubù de Huáng jīnglǐ fùzé de, wǒ bāng nín zhuǎnjiē fēnjī bā líng bā.",
+      "vi": "Vâng, mua nguyên vật liệu do giám đốc Hoàng phòng mua hàng phụ trách, tôi chuyển anh/chị sang máy nhánh 808.",
+      "hl": [
+        "由",
+        "负责的"
+      ],
+      "word": null,
+      "group": "Nghe 2 · 前台来电记录 (qiántái láidiàn jìlù) – ghi chép cuộc gọi lễ tân"
+    },
+    {
+      "id": "s-e6wzdf",
+      "hanzi": "不好意思，黄经理的分机占线，他现在在开会。",
+      "pinyin": "Bù hǎoyìsi, Huáng jīnglǐ de fēnjī zhànxiàn, tā xiànzài zài kāihuì.",
+      "vi": "Xin lỗi, máy nhánh của giám đốc Hoàng đang bận, anh ấy đang họp.",
+      "hl": [
+        "占线"
+      ],
+      "word": null,
+      "group": "Nghe 2 · 前台来电记录 (qiántái láidiàn jìlù) – ghi chép cuộc gọi lễ tân"
+    },
+    {
+      "id": "s-1c9qad9",
+      "hanzi": "如果您方便，可以留下联系方式，我请他开完会给您回个电话。",
+      "pinyin": "Rúguǒ nín fāngbiàn, kěyǐ liúxià liánxì fāngshì, wǒ qǐng tā kāi wán huì gěi nín huí ge diànhuà.",
+      "vi": "Nếu tiện, anh/chị có thể để lại thông tin liên hệ, tôi sẽ nhờ anh ấy họp xong gọi lại cho anh/chị.",
+      "hl": [
+        "留下联系方式"
+      ],
+      "word": null,
+      "group": "Nghe 2 · 前台来电记录 (qiántái láidiàn jìlù) – ghi chép cuộc gọi lễ tân"
+    }
+  ],
+  "structures": [
+    {
+      "id": "g-ambgt3",
+      "pattern": "……是……，对吗？",
+      "pinyin": "…… shì ……, duì ma?",
+      "meaning": "… là …, đúng không? (Bài 4)",
+      "notes": [
+        "Dùng để **xác nhận lại thông tin với đối tác**."
+      ],
+      "examples": [
+        "s-gujvnm",
+        "s-15c5gt6"
+      ],
+      "tables": []
+    },
+    {
+      "id": "g-1knhf3s",
+      "pattern": "我再确认一下……",
+      "pinyin": "Wǒ zài quèrèn yíxià ……",
+      "meaning": "Tôi xác nhận lại một lần nữa… (Bài 4)",
+      "notes": [
+        "Chữ **再** (zài) cho thấy mình đã xác nhận rồi, giờ **chốt lần cuối** trước khi ký hoặc kết thúc cuộc gọi."
+      ],
+      "examples": [
+        "s-3te5wn"
+      ],
+      "tables": []
+    },
+    {
+      "id": "g-15aigq1",
+      "pattern": "……信息有误 / 把……搞错了",
+      "pinyin": "…… xìnxī yǒuwù / bǎ …… gǎocuò le",
+      "meaning": "thông tin bị sai / làm nhầm… (Bài 4)",
+      "notes": [
+        "Dùng cho mọi chỗ sai, không riêng báo giá. Cách nói đủ ý: **nhận chỗ sai → đưa cách giải quyết** (sửa, gửi lại)."
+      ],
+      "examples": [
+        "s-certrj",
+        "s-oz5ely"
+      ],
+      "tables": []
+    },
+    {
+      "id": "g-5nv1ud",
+      "pattern": "请问哪位负责 + …？",
+      "pinyin": "Qǐngwèn nǎ wèi fùzé …?",
+      "meaning": "Xin hỏi ai phụ trách…? (Bài 5)",
+      "notes": [
+        "Thay mảng phụ trách: 负责采购 / 负责销售 / 负责财务 / 负责人事 (fùzé cǎigòu / xiāoshòu / cáiwù / rénshì)."
+      ],
+      "examples": [
+        "s-1ije72o"
+      ],
+      "tables": []
+    },
+    {
+      "id": "g-1idly5x",
+      "pattern": "麻烦 + …",
+      "pinyin": "máfan …",
+      "meaning": "Phiền anh/chị… (Bài 5)",
+      "notes": [
+        "Nhờ ai làm việc gì **một cách lịch sự nhất có thể**."
+      ],
+      "examples": [
+        "s-1wq3mbg"
+      ],
+      "tables": []
+    },
+    {
+      "id": "g-1pg116f",
+      "pattern": "请A方便时给我回个电话",
+      "pinyin": "qǐng A fāngbiàn shí gěi wǒ huí ge diànhuà",
+      "meaning": "Nhờ A khi tiện gọi lại cho tôi (Bài 5)",
+      "notes": [
+        "Nói thẳng với người đó, hoặc nhờ người khác (lễ tân) nhắn lại."
+      ],
+      "examples": [
+        "s-cpfxvj"
+      ],
+      "tables": []
+    },
+    {
+      "id": "g-lbt55t",
+      "pattern": "……，方便 + … + 吗？",
+      "pinyin": "……, fāngbiàn … ma?",
+      "meaning": "…, có tiện … không? (Bài 6)",
+      "notes": [],
+      "examples": [
+        "s-supl03"
+      ],
+      "tables": []
+    },
+    {
+      "id": "g-vgxwga",
+      "pattern": "读邮箱和号码",
+      "pinyin": "dú yóuxiāng hé hàomǎ",
+      "meaning": "Đọc email và số (Bài 6) – cô nói là quan trọng nhất",
+      "notes": [
+        "Phần chữ là họ tên tiếng Trung (vd zhang = 张 Zhāng) thì đọc như chữ Hán. Không rõ thì **đánh vần từng chữ cái** tiếng Anh.",
+        "Số trong email, số điện thoại, máy nhánh: **đọc từng chữ số**. 163 đọc là **yāo liù sān**, không đọc **yìbǎi liùshísān**."
+      ],
+      "examples": [
+        "s-9o5skh"
+      ],
+      "tables": [
+        {
+          "head": [
+            "Ký hiệu",
+            "Đọc",
+            "Pinyin"
+          ],
+          "rows": [
+            [
+              "@",
+              "艾特 / 圈a / 花a / 小老鼠",
+              "àitè / quān a / huā a / xiǎo lǎoshǔ"
+            ],
+            [
+              ".",
+              "点",
+              "diǎn"
+            ],
+            [
+              "_",
+              "下划线",
+              "xiàhuáxiàn"
+            ],
+            [
+              "-",
+              "杠",
+              "gàng"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g-1yzxxb3",
+      "pattern": "（……）把 … + 发给 / 寄给 + A，……",
+      "pinyin": "(……) bǎ … fā gěi / jì gěi A, ……",
+      "meaning": "gửi … cho A (Bài 6)",
+      "notes": [],
+      "examples": [
+        "s-1f98tzp"
+      ],
+      "tables": []
+    }
+  ],
+  "patterns": [],
+  "notes": [
+    "**财务部 ≠ 会计** (cáiwùbù ≠ kuàijì). 财务部 là **bộ phận** tài chính kế toán. 会计 là **nghề** kế toán. 人事部 (rénshìbù) là phòng nhân sự.",
+    "**联系不上 ≠ 不能联系** (liánxì bu shàng ≠ bù néng liánxì). 不能 là bản thân không có khả năng làm (vd ở chỗ không có sóng). Muốn nói \"gọi mãi không liên lạc được ai\" thì dùng **联系不上**.",
+    "**遍 vs 次** (biàn vs cì). Muốn nhấn mạnh \"tính lại từ đầu đến cuối, rà soát toàn bộ\" thì dùng **遍**: 计算了好几遍 (jìsuàn le hǎo jǐ biàn).",
+    "**不一样 / 不一致** (bù yíyàng / bù yízhì): đều là \"không giống, không khớp\". Trong số liệu thương mại cô gợi ý **不一致**; từ mở rộng **不符** (bùfú) cũng dùng được.",
+    "**Đẩy nhanh hạn giao**: **加快** (jiākuài) hoặc **提前** (tíqián) + 标准交期. Mùa cao điểm là **旺季** (wàngjì).",
+    "**提供 vs 查询** (tígōng vs cháxún): 提供 là **cung cấp** (bên kia đưa mã), 查询 là **tra cứu** (mình tra).",
+    "**贵公司** đọc là **guì** gōngsī (quý công ty). Cô sửa một bạn đọc nhầm thanh nghe thành 鬼 (guǐ, con ma).",
+    "**难得** (nándé) = hiếm có: 难得的合作机会.",
+    "**前台 + 登记** (dēngjì): khách đến gặp sếp thì \"đến lễ tân đăng ký thông tin trước\".",
+    "**留言** (liúyán) = để lại lời nhắn (vd tin nhắn thoại). Dùng khi nhờ lễ tân nhắn lại.",
+    "**邮箱 ≠ 邮件** (yóuxiāng ≠ yóujiàn): 邮箱 là **địa chỉ email**, 邮件 là **lá thư/nội dung email**.",
+    "**添加 vs 加** (tiānjiā vs jiā): nghĩa như nhau. **添加** trang trọng hơn, cô khuyên dùng trong giao tiếp thương mại: 添加微信 / 添加好友 / 添加联系人.",
+    "**发送 vs 发** (fāsòng vs fā): như trên, **发送** trang trọng hơn.",
+    "**附 / 附件 / 附上**: 附件 là danh từ (tệp đính kèm). Muốn nói động từ \"đính kèm\" thì dùng **附** hoặc **附上**. Không dùng 添加 cho \"đính kèm\".",
+    "**抄送 + người**: 抄送A (chāosòng A), nói gọn là đủ, không cần câu vòng vo.",
+    "**查收** = 查 (kiểm tra) + 收 (nhận). **提醒** dùng theo mẫu A提醒B.",
+    "**Dùng câu chữ 把** khi nói đã gửi/làm gì với tài liệu. Cô nói quen rồi thì nói giống người Trung, \"người ta nghe sẽ thấy ngữ pháp mình giỏi\".",
+    "**Lễ tân phải hỏi rõ**: người gọi là ai, cần gặp ai, để làm gì, có ai giới thiệu không. Người gọi phải nói rõ thân phận và mục đích."
+  ],
+  "comparisons": [
+    {
+      "title": "So sánh 是……，对吗？ và 我再确认一下……",
+      "head": [
+        "",
+        "……是……，对吗？",
+        "我再确认一下……"
+      ],
+      "rows": [
+        [
+          "Pinyin",
+          "…… shì ……, duì ma?",
+          "wǒ zài quèrèn yíxià……"
+        ],
+        [
+          "Dùng khi",
+          "hỏi lại một chi tiết đang nói",
+          "tổng kết nhiều chi tiết trước khi chốt"
+        ],
+        [
+          "Theo sau là",
+          "một thông tin (ngày, giá, mã…)",
+          "một chuỗi thông tin, cuối câu thường có 对吧/对吗 (duì ba / duì ma)"
+        ],
+        [
+          "Vị trí trong cuộc gọi",
+          "giữa cuộc gọi",
+          "cuối cuộc gọi, hoặc sau khi sửa lỗi (thẻ C)"
+        ]
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "title": "Bài khóa",
+      "lines": [
+        {
+          "who": "B · 前台小张",
+          "hanzi": "您好，这里是南方集团。请问您找哪位？",
+          "pinyin": "Nín hǎo, zhèlǐ shì Nánfāng Jítuán. Qǐngwèn nín zhǎo nǎ wèi?",
+          "hl": []
+        },
+        {
+          "who": "A · 阿美",
+          "hanzi": "您好！我是越南龙升公司的阿美。请问哪位负责原材料采购？麻烦您帮我转接一下。",
+          "pinyin": "Nín hǎo! Wǒ shì Yuènán Lóngshēng gōngsī de Āměi. Qǐngwèn nǎ wèi fùzé yuáncáiliào cǎigòu? Máfan nín bāng wǒ zhuǎnjiē yíxià.",
+          "hl": [
+            "请问哪位负责",
+            "麻烦您帮我转接一下"
+          ]
+        },
+        {
+          "who": "B · 前台小张",
+          "hanzi": "采购部的黄经理负责，我帮您转接分机808。",
+          "pinyin": "Cǎigòubù de Huáng jīnglǐ fùzé, wǒ bāng nín zhuǎnjiē fēnjī bā líng bā.",
+          "hl": [
+            "转接分机"
+          ]
+        },
+        {
+          "who": "A · 阿美",
+          "hanzi": "黄经理您好！我想跟您核对一下报价单。单价写着8.5美元含税，信息是不是有误？正确的应该是8美元未税。",
+          "pinyin": "Huáng jīnglǐ nín hǎo! Wǒ xiǎng gēn nín héduì yíxià bàojiàdān. Dānjià xiězhe 8.5 měiyuán hánshuì, xìnxī shì bu shì yǒuwù? Zhèngquè de yīnggāi shì 8 měiyuán wèishuì.",
+          "hl": [
+            "核对",
+            "信息是不是有误"
+          ]
+        },
+        {
+          "who": "B · 黄经理",
+          "hanzi": "哦，是这样。那总价是多少？",
+          "pinyin": "Ò, shì zhèyàng. Nà zǒngjià shì duōshao?",
+          "hl": []
+        },
+        {
+          "who": "A · 阿美",
+          "hanzi": "1000件，总价8000美元。我再确认一下：交期是10月20日，对吗？",
+          "pinyin": "Yìqiān jiàn, zǒngjià bāqiān měiyuán. Wǒ zài quèrèn yíxià: jiāoqī shì 10 yuè 20 rì, duì ma?",
+          "hl": [
+            "我再确认一下",
+            "对吗"
+          ]
+        },
+        {
+          "who": "B · 黄经理",
+          "hanzi": "对。你把更正后的报价单发到我邮箱吧：huang下划线cg艾特nanfang点com。",
+          "pinyin": "Duì. Nǐ bǎ gēngzhèng hòu de bàojiàdān fādào wǒ yóuxiāng ba: huang xiàhuáxiàn cg àitè nanfang diǎn com.",
+          "hl": [
+            "把",
+            "发到"
+          ]
+        },
+        {
+          "who": "A · 阿美",
+          "hanzi": "好的，huang_cg@nanfang.com。我马上发，发完在微信上提醒您查收。",
+          "pinyin": "Hǎo de, huang_cg@nanfang.com. Wǒ mǎshàng fā, fā wán zài Wēixìn shàng tíxǐng nín cháshōu.",
+          "hl": [
+            "提醒您查收"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,13 +1,12 @@
 {
-  "lesson": 1,
-  "title": "幸会幸会",
-  "titlePinyin": "Xìnghuì xìnghuì",
-  "titleVi": "Rất hân hạnh được làm quen",
-  "source": "pptx",
   "id": "b1-1",
+  "lesson": 1,
   "session": 1,
-  "date": "",
-  "topic": "mở đầu cuộc gọi thương mại: chào hỏi, giới thiệu tên, công ty và mảng phụ trách",
+  "date": "2026-11-09",
+  "title": "幸会幸会",
+  "titlePinyin": "Xìng huì xìng huì",
+  "titleVi": "Rất hân hạnh được làm quen",
+  "topic": "mở đầu một cuộc gọi kinh doanh: chào hỏi, giới thiệu tên, công ty và mảng phụ trách",
   "vocab": [
     {
       "hanzi": "商务",
@@ -22,6 +21,11 @@
         {
           "hanzi": "商务合作",
           "pinyin": "shāngwù hézuò",
+          "star": false
+        },
+        {
+          "hanzi": "国际商务往来",
+          "pinyin": "guójì shāngwù wǎnglái",
           "star": false
         }
       ]
@@ -40,6 +44,11 @@
           "hanzi": "拜访客户",
           "pinyin": "bàifǎng kèhù",
           "star": false
+        },
+        {
+          "hanzi": "老客户",
+          "pinyin": "lǎo kèhù",
+          "star": false
         }
       ]
     },
@@ -56,6 +65,11 @@
         {
           "hanzi": "业务范围",
           "pinyin": "yèwù fànwéi",
+          "star": false
+        },
+        {
+          "hanzi": "业务能力",
+          "pinyin": "yèwù nénglì",
           "star": false
         }
       ]
@@ -74,6 +88,11 @@
           "hanzi": "合作意向",
           "pinyin": "hézuò yìxiàng",
           "star": false
+        },
+        {
+          "hanzi": "达成合作意向",
+          "pinyin": "dáchéng hézuò yìxiàng",
+          "star": false
         }
       ]
     },
@@ -90,6 +109,11 @@
         {
           "hanzi": "负责销售",
           "pinyin": "fùzé xiāoshòu",
+          "star": false
+        },
+        {
+          "hanzi": "对工作负责",
+          "pinyin": "duì gōngzuò fùzé",
           "star": false
         }
       ]
@@ -108,6 +132,11 @@
           "hanzi": "联系对方",
           "pinyin": "liánxì duìfāng",
           "star": false
+        },
+        {
+          "hanzi": "主动联系",
+          "pinyin": "zhǔdòng liánxì",
+          "star": false
         }
       ]
     },
@@ -125,19 +154,175 @@
           "hanzi": "对接人员",
           "pinyin": "duìjiē rényuán",
           "star": false
+        },
+        {
+          "hanzi": "做好对接",
+          "pinyin": "zuòhǎo duìjiē",
+          "star": false
         }
       ]
     }
   ],
-  "extra": [],
+  "extra": [
+    {
+      "hanzi": "良好的沟通能力",
+      "pinyin": "liánghǎo de gōutōng nénglì",
+      "vi": "khả năng giao tiếp tốt",
+      "colloc": []
+    },
+    {
+      "hanzi": "建立信任",
+      "pinyin": "jiànlì xìnrèn",
+      "vi": "tạo dựng lòng tin",
+      "colloc": []
+    },
+    {
+      "hanzi": "展会",
+      "pinyin": "zhǎnhuì",
+      "vi": "hội chợ triển lãm",
+      "colloc": []
+    },
+    {
+      "hanzi": "达成",
+      "pinyin": "dáchéng",
+      "vi": "đạt được (mục tiêu, thỏa thuận)",
+      "colloc": []
+    },
+    {
+      "hanzi": "国际商务往来",
+      "pinyin": "guójì shāngwù wǎnglái",
+      "vi": "giao thương quốc tế",
+      "colloc": []
+    },
+    {
+      "hanzi": "推介",
+      "pinyin": "tuījiè",
+      "vi": "giới thiệu, chào hàng",
+      "colloc": []
+    },
+    {
+      "hanzi": "干果",
+      "pinyin": "gānguǒ",
+      "vi": "hạt khô, quả khô",
+      "colloc": []
+    },
+    {
+      "hanzi": "新到货",
+      "pinyin": "xīn dàohuò",
+      "vi": "hàng mới về",
+      "colloc": []
+    },
+    {
+      "hanzi": "定期",
+      "pinyin": "dìngqī",
+      "vi": "định kỳ",
+      "colloc": []
+    },
+    {
+      "hanzi": "维持长期合作关系",
+      "pinyin": "wéichí chángqī hézuò guānxì",
+      "vi": "duy trì quan hệ hợp tác lâu dài",
+      "colloc": []
+    },
+    {
+      "hanzi": "信任与支持",
+      "pinyin": "xìnrèn yǔ zhīchí",
+      "vi": "tin tưởng và ủng hộ",
+      "colloc": []
+    },
+    {
+      "hanzi": "共创美好",
+      "pinyin": "gòngchuàng měihǎo",
+      "vi": "cùng nhau tạo dựng điều tốt đẹp",
+      "colloc": []
+    },
+    {
+      "hanzi": "华南地区",
+      "pinyin": "Huánán dìqū",
+      "vi": "khu vực Hoa Nam (miền Nam Trung Quốc: Quảng Đông, Quảng Tây…)",
+      "colloc": []
+    },
+    {
+      "hanzi": "公司规模扩大",
+      "pinyin": "gōngsī guīmó kuòdà",
+      "vi": "quy mô công ty mở rộng",
+      "colloc": []
+    },
+    {
+      "hanzi": "业务能力",
+      "pinyin": "yèwù nénglì",
+      "vi": "năng lực nghiệp vụ",
+      "colloc": []
+    },
+    {
+      "hanzi": "大订单",
+      "pinyin": "dà dìngdān",
+      "vi": "đơn hàng lớn",
+      "colloc": []
+    },
+    {
+      "hanzi": "顺顺利利",
+      "pinyin": "shùnshùn lìlì",
+      "vi": "thuận buồm xuôi gió",
+      "colloc": []
+    },
+    {
+      "hanzi": "服装代工",
+      "pinyin": "fúzhuāng dàigōng",
+      "vi": "gia công quần áo",
+      "colloc": []
+    },
+    {
+      "hanzi": "具体细节",
+      "pinyin": "jùtǐ xìjié",
+      "vi": "chi tiết cụ thể",
+      "colloc": []
+    },
+    {
+      "hanzi": "确保按时交货",
+      "pinyin": "quèbǎo ànshí jiāohuò",
+      "vi": "đảm bảo giao hàng đúng hạn",
+      "colloc": []
+    },
+    {
+      "hanzi": "尽心尽力",
+      "pinyin": "jìnxīn jìnlì",
+      "vi": "tận tâm tận lực",
+      "colloc": []
+    },
+    {
+      "hanzi": "单位",
+      "pinyin": "dānwèi",
+      "vi": "đơn vị công tác",
+      "colloc": []
+    },
+    {
+      "hanzi": "运动鞋公司",
+      "pinyin": "yùndòngxié gōngsī",
+      "vi": "công ty giày thể thao (cô sửa cho một bạn)",
+      "colloc": []
+    },
+    {
+      "hanzi": "电子商务",
+      "pinyin": "diànzǐ shāngwù",
+      "vi": "thương mại điện tử",
+      "colloc": []
+    },
+    {
+      "hanzi": "你学汉语多久了？",
+      "pinyin": "Nǐ xué Hànyǔ duō jiǔ le?",
+      "vi": "Bạn học tiếng Trung bao lâu rồi? (cô hỏi khi làm quen)",
+      "colloc": []
+    }
+  ],
   "sentences": [
     {
       "id": "s-1k8tcl6",
       "hanzi": "在跨国贸易中，良好的商务沟通能力能帮助我们快速建立信任。",
       "pinyin": "Zài kuàguó màoyì zhōng, liánghǎo de shāngwù gōutōng nénglì néng bāngzhù wǒmen kuàisù jiànlì xìnrèn.",
-      "vi": "Trong thương mại xuyên quốc gia, khả năng giao tiếp thương mại tốt giúp chúng ta nhanh chóng tạo dựng lòng tin.",
+      "vi": "Trong thương mại xuyên quốc gia, khả năng giao tiếp thương mại tốt giúp ta nhanh chóng tạo dựng lòng tin.",
       "hl": [
-        "商务"
+        "商务沟通"
       ],
       "word": "商务",
       "group": "Câu ví dụ"
@@ -148,7 +333,7 @@
       "pinyin": "Wǒmen liǎng jiā gōngsī zài zhǎnhuì shang dáchéng le chūbù de shāngwù hézuò yìxiàng.",
       "vi": "Hai công ty chúng tôi đã đạt được ý định hợp tác thương mại bước đầu tại hội chợ.",
       "hl": [
-        "商务"
+        "商务合作意向"
       ],
       "word": "商务",
       "group": "Câu ví dụ"
@@ -159,7 +344,7 @@
       "pinyin": "Zhè jiā gōngsī zhuānmén cóngshì guójì shāngwù wǎnglái.",
       "vi": "Công ty này chuyên làm về giao dịch thương mại quốc tế.",
       "hl": [
-        "商务"
+        "国际商务往来"
       ],
       "word": "商务",
       "group": "Câu ví dụ"
@@ -168,9 +353,9 @@
       "id": "s-c4ohrr",
       "hanzi": "我今天需要打电话联系客户，推介我们新到货的越南干果。",
       "pinyin": "Wǒ jīntiān xūyào dǎ diànhuà liánxì kèhù, tuījiè wǒmen xīn dàohuò de Yuènán gānguǒ.",
-      "vi": "Hôm nay tôi cần gọi điện liên hệ khách hàng để giới thiệu lô hạt khô Việt Nam mới về.",
+      "vi": "Hôm nay tôi cần gọi điện liên hệ khách hàng, giới thiệu lô hạt khô Việt Nam mới về.",
       "hl": [
-        "客户"
+        "联系客户"
       ],
       "word": "客户",
       "group": "Câu ví dụ"
@@ -179,20 +364,20 @@
       "id": "s-wsxrrj",
       "hanzi": "定期拜访客户是销售人员维持长期合作关系的重要工作。",
       "pinyin": "Dìngqī bàifǎng kèhù shì xiāoshòu rényuán wéichí chángqī hézuò guānxì de zhòngyào gōngzuò.",
-      "vi": "Thăm khách hàng định kỳ là việc quan trọng để nhân viên bán hàng duy trì quan hệ hợp tác lâu dài.",
+      "vi": "Thăm khách hàng định kỳ là việc quan trọng để nhân viên bán hàng giữ quan hệ hợp tác lâu dài.",
       "hl": [
-        "客户"
+        "拜访客户"
       ],
       "word": "客户",
       "group": "Câu ví dụ"
     },
     {
-      "id": "s-1h4konh",
-      "hanzi": "感谢老客户的信任与支持，每一次回购都是对我最大的肯定。",
-      "pinyin": "Gǎnxiè lǎo kèhù de xìnrèn yǔ zhīchí, měi yí cì huígòu dōu shì duì wǒ zuì dà de kěndìng.",
-      "vi": "Cảm ơn khách hàng cũ đã tin tưởng và ủng hộ, mỗi lần mua lại là sự ghi nhận lớn nhất đối với tôi.",
+      "id": "s-18q1l88",
+      "hanzi": "感谢老客户的信任与支持，每一次回购都是对我最大的肯定。期待与您继续合作，共创美好。",
+      "pinyin": "Gǎnxiè lǎo kèhù de xìnrèn yǔ zhīchí, měi yí cì huígòu dōu shì duì wǒ zuì dà de kěndìng. Qīdài yǔ nín jìxù hézuò, gòngchuàng měihǎo.",
+      "vi": "Cảm ơn khách quen đã tin tưởng ủng hộ, mỗi lần mua lại là sự công nhận lớn nhất với tôi. Mong tiếp tục hợp tác, cùng nhau phát triển.",
       "hl": [
-        "客户"
+        "老客户"
       ],
       "word": "客户",
       "group": "Câu ví dụ"
@@ -201,9 +386,10 @@
       "id": "s-1b7l3q0",
       "hanzi": "我在公司主要负责大米出口与批发的业务。",
       "pinyin": "Wǒ zài gōngsī zhǔyào fùzé dàmǐ chūkǒu yǔ pīfā de yèwù.",
-      "vi": "Ở công ty tôi chủ yếu phụ trách mảng xuất khẩu và bán buôn gạo.",
+      "vi": "Ở công ty tôi chủ yếu phụ trách mảng xuất khẩu và bán sỉ gạo.",
       "hl": [
-        "业务"
+        "负责",
+        "的业务"
       ],
       "word": "业务",
       "group": "Câu ví dụ"
@@ -212,9 +398,9 @@
       "id": "s-16pajbk",
       "hanzi": "随着公司规模扩大，我们的业务范围已经拓展到了华南地区。",
       "pinyin": "Suízhe gōngsī guīmó kuòdà, wǒmen de yèwù fànwéi yǐjīng tuòzhǎn dào le Huánán dìqū.",
-      "vi": "Cùng với việc công ty mở rộng quy mô, phạm vi kinh doanh của chúng tôi đã mở rộng tới khu vực Hoa Nam.",
+      "vi": "Cùng với việc công ty mở rộng quy mô, phạm vi kinh doanh đã mở tới khu vực Hoa Nam.",
       "hl": [
-        "业务"
+        "业务范围"
       ],
       "word": "业务",
       "group": "Câu ví dụ"
@@ -222,10 +408,10 @@
     {
       "id": "s-147rj61",
       "hanzi": "张经理的业务能力非常突出，这个月接到了好几个大订单。",
-      "pinyin": "Zhāng jīnglǐ de yèwù nénglì fēicháng tūchū, zhège yuè jiēdào le hǎo jǐ ge dà dìngdān.",
-      "vi": "Năng lực nghiệp vụ của giám đốc Trương rất nổi bật, tháng này đã nhận được mấy đơn hàng lớn.",
+      "pinyin": "Zhāng jīnglǐ de yèwù nénglì fēicháng tūchū, zhège yuè jiēdào le hǎo jǐ gè dà dìngdān.",
+      "vi": "Năng lực nghiệp vụ của giám đốc Trương rất nổi bật, tháng này nhận được mấy đơn lớn.",
       "hl": [
-        "业务"
+        "业务能力"
       ],
       "word": "业务",
       "group": "Câu ví dụ"
@@ -234,9 +420,9 @@
       "id": "s-18xacfw",
       "hanzi": "我们非常希望能与贵公司洽谈合作，讨论大米采购细节。",
       "pinyin": "Wǒmen fēicháng xīwàng néng yǔ guì gōngsī qiàtán hézuò, tǎolùn dàmǐ cǎigòu xìjié.",
-      "vi": "Chúng tôi rất mong được trao đổi hợp tác với quý công ty, bàn về chi tiết thu mua gạo.",
+      "vi": "Chúng tôi rất mong được bàn bạc hợp tác với quý công ty, trao đổi chi tiết thu mua gạo.",
       "hl": [
-        "合作"
+        "洽谈合作"
       ],
       "word": "合作",
       "group": "Câu ví dụ"
@@ -245,9 +431,9 @@
       "id": "s-1xwf6op",
       "hanzi": "经过洽谈，双方初步达成了合作意向。",
       "pinyin": "Jīngguò qiàtán, shuāngfāng chūbù dáchéng le hézuò yìxiàng.",
-      "vi": "Sau khi trao đổi, hai bên đã đạt được ý định hợp tác bước đầu.",
+      "vi": "Sau khi đàm phán, hai bên đã bước đầu đạt được ý định hợp tác.",
       "hl": [
-        "合作"
+        "合作意向"
       ],
       "word": "合作",
       "group": "Câu ví dụ"
@@ -255,10 +441,10 @@
     {
       "id": "s-jc1iki",
       "hanzi": "感谢贵公司的信任，预祝我们这次合作顺顺利利！",
-      "pinyin": "Gǎnxiè guì gōngsī de xìnrèn, yùzhù wǒmen zhè cì hézuò shùnshùnlìlì!",
-      "vi": "Cảm ơn sự tin tưởng của quý công ty, chúc lần hợp tác này của chúng ta thuận buồm xuôi gió!",
+      "pinyin": "Gǎnxiè guì gōngsī de xìnrèn, yùzhù wǒmen zhè cì hézuò shùnshùn lìlì!",
+      "vi": "Cảm ơn sự tin tưởng của quý công ty, chúc lần hợp tác này thuận buồm xuôi gió!",
       "hl": [
-        "合作"
+        "合作顺顺利利"
       ],
       "word": "合作",
       "group": "Câu ví dụ"
@@ -267,9 +453,9 @@
       "id": "s-1gb14av",
       "hanzi": "请问贵公司哪位同事负责采购？我想跟他介绍一下我们的服装代工。",
       "pinyin": "Qǐngwèn guì gōngsī nǎ wèi tóngshì fùzé cǎigòu? Wǒ xiǎng gēn tā jièshào yíxià wǒmen de fúzhuāng dàigōng.",
-      "vi": "Xin hỏi đồng nghiệp nào bên quý công ty phụ trách thu mua? Tôi muốn giới thiệu với anh ấy dịch vụ gia công may mặc của chúng tôi.",
+      "vi": "Xin hỏi đồng nghiệp nào bên quý công ty phụ trách thu mua? Tôi muốn giới thiệu dịch vụ gia công may mặc của chúng tôi.",
       "hl": [
-        "负责"
+        "负责采购"
       ],
       "word": "负责",
       "group": "Câu ví dụ"
@@ -280,7 +466,8 @@
       "pinyin": "Wǒ shì Āměi, zài gōngsī zhǔyào fùzé xiāoshòu, zhuānmén duìjiē Zhōngguó shìchǎng.",
       "vi": "Tôi là A Mỹ, ở công ty chủ yếu phụ trách bán hàng, chuyên làm việc với thị trường Trung Quốc.",
       "hl": [
-        "负责"
+        "负责销售",
+        "对接"
       ],
       "word": "负责",
       "group": "Câu ví dụ"
@@ -289,9 +476,9 @@
       "id": "s-16wnp71",
       "hanzi": "他对自己的工作非常负责，每天都尽心尽力地完成任务。",
       "pinyin": "Tā duì zìjǐ de gōngzuò fēicháng fùzé, měitiān dōu jìnxīn jìnlì de wánchéng rènwù.",
-      "vi": "Anh ấy rất có trách nhiệm với công việc, ngày nào cũng tận tâm tận lực hoàn thành nhiệm vụ.",
+      "vi": "Anh ấy rất có trách nhiệm với công việc, ngày nào cũng tận tâm hoàn thành nhiệm vụ.",
       "hl": [
-        "负责"
+        "对自己的工作非常负责"
       ],
       "word": "负责",
       "group": "Câu ví dụ"
@@ -302,7 +489,7 @@
       "pinyin": "Zhè cì liánxì nín, shì xiǎng gēn nín liǎojiě yíxià xià jìdù de fúzhuāng cǎigòu jìhuà.",
       "vi": "Lần này liên hệ anh/chị là muốn tìm hiểu kế hoạch thu mua quần áo quý sau.",
       "hl": [
-        "联系"
+        "联系您"
       ],
       "word": "联系",
       "group": "Câu ví dụ"
@@ -311,9 +498,9 @@
       "id": "s-xb3rk6",
       "hanzi": "我会主动联系对方，确认明天商务会谈的具体时间。",
       "pinyin": "Wǒ huì zhǔdòng liánxì duìfāng, quèrèn míngtiān shāngwù huìtán de jùtǐ shíjiān.",
-      "vi": "Tôi sẽ chủ động liên hệ bên kia để xác nhận thời gian cụ thể của buổi đàm phán thương mại ngày mai.",
+      "vi": "Tôi sẽ chủ động liên hệ bên kia để xác nhận giờ cụ thể của buổi đàm phán ngày mai.",
       "hl": [
-        "联系"
+        "主动联系对方"
       ],
       "word": "联系",
       "group": "Câu ví dụ"
@@ -322,9 +509,9 @@
       "id": "s-qym4s0",
       "hanzi": "双方业务对接人员需要保持联系，以及时沟通生产进度。",
       "pinyin": "Shuāngfāng yèwù duìjiē rényuán xūyào bǎochí liánxì, yǐ jíshí gōutōng shēngchǎn jìndù.",
-      "vi": "Nhân viên phụ trách kết nối của hai bên cần giữ liên lạc để kịp thời trao đổi tiến độ sản xuất.",
+      "vi": "Người phụ trách kết nối hai bên cần giữ liên lạc để kịp thời trao đổi tiến độ sản xuất.",
       "hl": [
-        "联系"
+        "保持联系"
       ],
       "word": "联系",
       "group": "Câu ví dụ"
@@ -333,9 +520,9 @@
       "id": "s-165bnz1",
       "hanzi": "我是负责跟贵公司对接业务的人员，我叫阿明。",
       "pinyin": "Wǒ shì fùzé gēn guì gōngsī duìjiē yèwù de rényuán, wǒ jiào Āmíng.",
-      "vi": "Tôi là người phụ trách làm việc với quý công ty, tôi tên là A Minh.",
+      "vi": "Tôi là người phụ trách làm việc với quý công ty, tôi tên A Minh.",
       "hl": [
-        "对接"
+        "对接业务"
       ],
       "word": "对接",
       "group": "Câu ví dụ"
@@ -344,9 +531,9 @@
       "id": "s-161f6r5",
       "hanzi": "请问这个代工项目的具体细节由哪位对接人员负责？",
       "pinyin": "Qǐngwèn zhège dàigōng xiàngmù de jùtǐ xìjié yóu nǎ wèi duìjiē rényuán fùzé?",
-      "vi": "Xin hỏi chi tiết cụ thể của dự án gia công này do người phụ trách kết nối nào đảm nhiệm?",
+      "vi": "Xin hỏi chi tiết dự án gia công này do người phụ trách kết nối nào lo?",
       "hl": [
-        "对接"
+        "对接人员"
       ],
       "word": "对接",
       "group": "Câu ví dụ"
@@ -357,79 +544,43 @@
       "pinyin": "Liǎng jiā gōngsī tuánduì xūyào zuòhǎo duìjiē, quèbǎo dìngdān ànshí jiāohuò.",
       "vi": "Đội ngũ hai công ty cần phối hợp tốt để đảm bảo đơn hàng giao đúng hạn.",
       "hl": [
-        "对接"
+        "做好对接"
       ],
       "word": "对接",
       "group": "Câu ví dụ"
     },
     {
-      "id": "s-pfzyei",
-      "hanzi": "我们想跟贵公司介绍一下这种优质大米。",
-      "pinyin": "Wǒmen xiǎng gēn guì gōngsī jièshào yíxià zhè zhǒng yōuzhì dàmǐ.",
-      "vi": "Chúng tôi muốn giới thiệu với quý công ty loại gạo chất lượng cao này.",
+      "id": "s-1uu9k2r",
+      "hanzi": "我在ABC公司负责销售业务。",
+      "pinyin": "Wǒ zài ABC gōngsī fùzé xiāoshòu yèwù.",
+      "vi": "Tôi phụ trách mảng kinh doanh ở công ty ABC.",
       "hl": [
-        "想",
-        "希望"
+        "负责销售业务"
       ],
       "word": null,
       "group": "Cấu trúc"
     },
     {
-      "id": "s-12du5w9",
-      "hanzi": "您好！我们希望与贵公司洽谈服装代工合作。",
-      "pinyin": "Nín hǎo! Wǒmen xīwàng yǔ guì gōngsī qiàtán fúzhuāng dàigōng hézuò.",
-      "vi": "Xin chào! Chúng tôi mong được trao đổi hợp tác gia công may mặc với quý công ty.",
+      "id": "s-86lsai",
+      "hanzi": "我是负责跟贵公司对接业务的人员。",
+      "pinyin": "Wǒ shì fùzé gēn guì gōngsī duìjiē yèwù de rényuán.",
+      "vi": "Tôi là người phụ trách làm việc với quý công ty.",
       "hl": [
-        "想",
-        "希望"
+        "跟贵公司对接业务"
       ],
       "word": null,
       "group": "Cấu trúc"
     },
     {
-      "id": "s-1v773cv",
-      "hanzi": "下周我们希望能有机会来拜访贵公司采购部。",
-      "pinyin": "Xià zhōu wǒmen xīwàng néng yǒu jīhuì lái bàifǎng guì gōngsī cǎigòubù.",
-      "vi": "Tuần sau chúng tôi mong có cơ hội đến thăm phòng thu mua của quý công ty.",
+      "id": "s-1h4konh",
+      "hanzi": "感谢老客户的信任与支持，每一次回购都是对我最大的肯定。",
+      "pinyin": "Gǎnxiè lǎo kèhù de xìnrèn yǔ zhīchí, měi yí cì huígòu dōu shì duì wǒ zuì dà de kěndìng.",
+      "vi": "Cảm ơn khách hàng cũ đã tin tưởng và ủng hộ, mỗi lần mua lại là sự ghi nhận lớn nhất đối với tôi.",
       "hl": [
-        "想",
-        "希望"
+        "客户"
       ],
-      "word": null,
-      "group": "Cấu trúc"
-    },
-    {
-      "id": "s-ne5myi",
-      "hanzi": "我在越南A公司主要负责水果出口业务。",
-      "pinyin": "Wǒ zài Yuènán A gōngsī zhǔyào fùzé shuǐguǒ chūkǒu yèwù.",
-      "vi": "Tôi chủ yếu phụ trách mảng xuất khẩu trái cây ở công ty A Việt Nam.",
-      "hl": [
-        "负责"
-      ],
-      "word": null,
-      "group": "Cấu trúc"
-    },
-    {
-      "id": "s-9wcnhe",
-      "hanzi": "我是张经理，在百果园集团主要负责东南亚采购。",
-      "pinyin": "Wǒ shì Zhāng jīnglǐ, zài Bǎiguǒyuán jítuán zhǔyào fùzé Dōngnányà cǎigòu.",
-      "vi": "Tôi là giám đốc Trương, ở tập đoàn Bách Quả Viên chủ yếu phụ trách thu mua khu vực Đông Nam Á.",
-      "hl": [
-        "负责"
-      ],
-      "word": null,
-      "group": "Cấu trúc"
-    },
-    {
-      "id": "s-lboqxh",
-      "hanzi": "我负责跟贵公司的业务对接与售后服务。",
-      "pinyin": "Wǒ fùzé gēn guì gōngsī de yèwù duìjiē yǔ shòuhòu fúwù.",
-      "vi": "Tôi phụ trách kết nối nghiệp vụ và dịch vụ hậu mãi với quý công ty.",
-      "hl": [
-        "负责"
-      ],
-      "word": null,
-      "group": "Cấu trúc"
+      "word": "客户",
+      "group": "Câu ví dụ (slide)"
     },
     {
       "id": "s-9msnfr",
@@ -515,122 +666,110 @@
   ],
   "structures": [
     {
-      "id": "g-1k3yibn",
-      "pattern": "想 / 希望 + nội dung",
-      "pinyin": "xiǎng / xīwàng + …",
-      "meaning": "muốn / mong muốn làm việc gì (nêu mong muốn trao đổi, hợp tác)",
+      "id": "g-1227fhy",
+      "pattern": "我在 + đơn vị + (主要)负责 + …… + 业务",
+      "pinyin": "(Wǒ zài … (zhǔyào) fùzé … yèwù)",
+      "meaning": "Tôi phụ trách mảng … ở …",
       "notes": [
-        "**想** (xiǎng): giới thiệu sản phẩm hoặc đề xuất việc muốn làm.",
-        "**希望** (xīwàng): bày tỏ mong muốn, cơ hội hợp tác."
+        "Mẫu cô ghi lên bảng: 你们在单位负责什么业务？ *Nǐmen zài dānwèi fùzé shénme yèwù?* (Ở đơn vị các bạn phụ trách mảng gì?)"
       ],
-      "tables": [],
       "examples": [
-        "s-pfzyei",
-        "s-12du5w9",
-        "s-1v773cv"
-      ]
+        "s-1uu9k2r"
+      ],
+      "tables": []
     },
     {
-      "id": "g-cazu7z",
-      "pattern": "负责 + lĩnh vực / công việc",
-      "pinyin": "fùzé + …",
-      "meaning": "phụ trách mảng / công việc gì (giới thiệu mảng phụ trách)",
+      "id": "g-1olxjvo",
+      "pattern": "在",
+      "pinyin": "+ nơi chốn + hành động (zài …)",
+      "meaning": "",
       "notes": [
-        "Ai? Người / bộ phận phụ trách. Làm gì? Lĩnh vực, khách hàng hoặc công việc cụ thể."
+        "Cô hỏi: \"Tôi mua cái này tại siêu thị\" là 我**在超市**买这个 (wǒ zài chāoshì mǎi zhège), không nói 我买这个在超市. Cô dọa: buổi sau ai đặt 在 ở cuối câu thì \"biết tay\"."
       ],
-      "tables": [],
+      "examples": [],
+      "tables": []
+    },
+    {
+      "id": "g-hb4u91",
+      "pattern": "跟",
+      "pinyin": "+ người + hành động (gēn …)",
+      "meaning": "",
+      "notes": [
+        "我**跟你学习**汉语。 *Wǒ gēn nǐ xuéxí Hànyǔ.* → Tôi học tiếng Trung với bạn."
+      ],
       "examples": [
-        "s-ne5myi",
-        "s-9wcnhe",
-        "s-lboqxh"
-      ]
+        "s-86lsai"
+      ],
+      "tables": []
+    },
+    {
+      "id": "g-1xb07y",
+      "pattern": "由 + người/bộ phận + 负责",
+      "pinyin": "(yóu … fùzé)",
+      "meaning": "do … phụ trách",
+      "notes": [],
+      "examples": [],
+      "tables": []
     }
   ],
-  "patterns": [],
+  "patterns": [
+    {
+      "pattern": "在……中",
+      "pinyin": "zài … zhōng",
+      "vi": "trong … (vd 在跨国贸易中 trong thương mại quốc tế)"
+    },
+    {
+      "pattern": "随着……扩大",
+      "pinyin": "suízhe … kuòdà",
+      "vi": "cùng với việc … mở rộng"
+    },
+    {
+      "pattern": "预祝……顺利",
+      "pinyin": "yùzhù … shùnlì",
+      "vi": "chúc trước … thuận lợi"
+    },
+    {
+      "pattern": "对……负责",
+      "pinyin": "duì … fùzé",
+      "vi": "có trách nhiệm với …"
+    },
+    {
+      "pattern": "能说得具体一点吗？",
+      "pinyin": "Néng shuō de jùtǐ yìdiǎn ma?",
+      "vi": "Anh/chị nói cụ thể hơn một chút được không?"
+    },
+    {
+      "pattern": "专门从事……",
+      "pinyin": "zhuānmén cóngshì …",
+      "vi": "chuyên làm trong lĩnh vực …"
+    }
+  ],
   "notes": [
-    "**Mở đầu đúng cách** (slide Đối chiếu): đừng đi thẳng vào bán hàng. Chào hỏi lịch sự, **xác nhận người nghe** (请问是……吗？) rồi **giới thiệu bản thân**.",
-    "**Chốt P1 – 01**: nêu **tên, công ty và mảng phụ trách** ngay khi giới thiệu.",
-    "**Chốt P1 – 02**: nói rõ **mong muốn trao đổi hoặc hợp tác** (想 / 希望……).",
-    "**Chốt P1 – 03**: khách đang bận thì **tôn trọng thời gian** và kết thúc phù hợp.",
-    "**Đầu ra**: thực hiện cuộc gọi Cold Call **45 giây**: tên, công ty, mảng phụ trách.",
-    "*(Bài này chưa có bản tóm tắt buổi học. Nội dung lấy từ slide, bản dịch do Claude dịch.)*"
+    "**Từ trong khóa này mang văn phong trang trọng, gần văn viết.** Ví dụ **良好** (liánghǎo) trang trọng hơn **好** (hǎo). Trong giao tiếp làm ăn nên tập dùng **kính ngữ** (您 nín, 贵公司 guì gōngsī).",
+    "**Ba từ \"khách hàng\"**, phải dùng cho đúng:\n- **客户** (kèhù): khách hàng thương mại **B2B**, công ty với công ty, hợp tác lâu dài, có hợp đồng.\n- **顾客** (gùkè): khách **mua lẻ** ở cửa hàng, siêu thị, tiệm tạp hóa.\n- **客人** (kèrén): khách **dùng dịch vụ** (homestay, nhà hàng, tiệm gội đầu, taxi). Nghĩa khác: **khách đến nhà chơi**.",
+    "**Lượng từ 家 (jiā) và 所 (suǒ):**\n- **家** dùng cho nơi **có hoạt động mua bán**, \"có đồng tiền ra vào\": 一家公司 (yì jiā gōngsī), 一家商店 (yì jiā shāngdiàn), ngân hàng, siêu thị.\n- **所** dùng cho **cơ quan, trường học, đơn vị nhà nước**: 一所学校 (yì suǒ xuéxiào). Trường học **không** dùng 家.\n- Với 公司 dùng **家** hay **个** (gè) đều được. Nói thì tùy ý, **viết thì dùng 家**.",
+    "**拜访** (bàifǎng) hiểu là **đến thăm** (đối tác, khách hàng). Đừng dịch \"bái phỏng\". 拜访客户 = đi thăm khách hàng.",
+    "**初步** (chūbù) là **bước đầu**, không hẳn là \"sơ bộ\". 步 (bù) là \"bước\".",
+    "**意向** (yìxiàng): có xu hướng, có nguyện vọng làm gì. 合作意向 (hézuò yìxiàng) = nguyện vọng hợp tác.",
+    "**专门** (zhuānmén) là **chú trọng vào một mảng**, không liên quan \"chuyên môn, chuyên nghiệp\". Vd làm ở ngân hàng nhưng chỉ làm một bộ phận. Cô dặn: **đừng học từ chỉ bằng nghĩa tiếng Việt**, phải hiểu từ dùng thế nào, nếu không sẽ bị hạn chế cách dùng.",
+    "**从事** (cóngshì): làm trong một ngành nghề, lĩnh vực nào đó.",
+    "**跨国贸易** (kuàguó màoyì) = thương mại xuyên quốc gia = thương mại quốc tế. 跨 (kuà) là vượt qua. **商务** (shāngwù) và **贸易** (màoyì) đều là thương mại. **商务汉语** (shāngwù Hànyǔ) = tiếng Trung thương mại, đúng môn đang học.",
+    "**业务 đọc là yèwù.** Nghĩa gốc là \"nghiệp vụ\", trong bài hiểu là **mảng kinh doanh, công việc kinh doanh**.",
+    "**大米** (dàmǐ) là **hạt gạo**; **米饭** (mǐfàn) là cơm. **出口** (chūkǒu) xuất khẩu, **进口** (jìnkǒu) nhập khẩu, **进出口** (jìnchūkǒu) xuất nhập khẩu. **批发** (pīfā) bán sỉ, **零售** (língshòu) bán lẻ.",
+    "**拓展** (tuòzhǎn, mở rộng) chỉ dùng cho **thị trường, mảng kinh doanh, tầm nhìn**. Mở rộng nhà, đất thì **không** dùng 拓展.",
+    "**突出** (tūchū) không chỉ là \"rất giỏi\". Nó là **vượt trội hơn mặt bằng chung**: người khác làm được 1, bạn làm được 4.",
+    "**洽谈** (qiàtán) là đàm phán, bàn bạc, **trang trọng hơn 谈** (tán).",
+    "**采购** (cǎigòu): **thu mua số lượng lớn cho công ty**. 采购部 (cǎigòubù) = bộ phận thu mua. **细节** (xìjié) = chi tiết.",
+    "**预祝** (yùzhù): **chúc trước** một việc sắp xảy ra. Vd học viên báo cuối năm đi Trung Quốc công tác, cô nói 预祝你出差顺利 (yùzhù nǐ chūchāi shùnlì).",
+    "**对接** (duìjiē): kết nối, làm việc giữa công ty với công ty, nhân viên với công ty. Tự giới thiệu: 我专门对接中国市场 (wǒ zhuānmén duìjiē Zhōngguó shìchǎng), tôi chuyên làm với thị trường Trung Quốc.",
+    "**代工** (dàigōng): **gia công theo yêu cầu** (hàng OEM). 代工项目 (dàigōng xiàngmù) = dự án gia công.",
+    "**负责 có 2 cách dùng**: động từ \"phụ trách\" (负责采购 fùzé cǎigòu), và tính từ \"**có trách nhiệm**\" (他很负责 tā hěn fùzé, 对工作非常负责 duì gōngzuò fēicháng fùzé).",
+    "**回购** (huígòu): mua lại. Trên Taobao có **回购率** (huígòulǜ), tỉ lệ mua lại. 率 (lǜ) là tỉ lệ.",
+    "**联系 (liánxì) ≠ 练习 (liànxí).** Một bạn nói 不常联系 để nói \"ít luyện tập\". Cô sửa: \"luyện tập\" là **练习**, còn **联系** là liên hệ.",
+    "**词汇** (cíhuì), từ vựng, không đọc \"zhǐhuì\".",
+    "**纺织** (fǎngzhī) là ngành dệt may. **销售** (xiāoshòu) bán hàng, **销售员** (xiāoshòuyuán) nhân viên bán hàng. **有限公司** (yǒuxiàn gōngsī) = công ty TNHH. **科技** (kējì) = kỹ thuật, công nghệ.",
+    "**Đừng sợ sai.** Cô nói: học ngoại ngữ là để người khác hiểu mình. Ngữ pháp đúng hay sai, từ có biết hay không, không quan trọng bằng việc dám nói. Hãy **勇敢一点，自信一点** (yǒnggǎn yìdiǎn, zìxìn yìdiǎn)."
   ],
   "comparisons": [],
-  "dialogues": [
-    {
-      "title": "Hội thoại: 阿明 và 王经理",
-      "lines": [
-        {
-          "who": "A · 阿明",
-          "hanzi": "您好！请问是海天贸易公司的王经理吗？",
-          "pinyin": "Nín hǎo! Qǐngwèn shì Hǎitiān màoyì gōngsī de Wáng jīnglǐ ma?",
-          "vi": "Xin chào! Xin hỏi có phải giám đốc Vương của công ty thương mại Hải Thiên không ạ?",
-          "hl": []
-        },
-        {
-          "who": "B · 王经理",
-          "hanzi": "我是王经理。请问您是哪位？",
-          "pinyin": "Wǒ shì Wáng jīnglǐ. Qǐngwèn nín shì nǎ wèi?",
-          "vi": "Tôi là giám đốc Vương. Xin hỏi anh là ai?",
-          "hl": []
-        },
-        {
-          "who": "A · 阿明",
-          "hanzi": "王经理您好！我是越南明发农产公司的阿明。我们在越南主要负责热带水果出口业务。",
-          "pinyin": "Wáng jīnglǐ nín hǎo! Wǒ shì Yuènán Míngfā nóngchǎn gōngsī de Āmíng. Wǒmen zài Yuènán zhǔyào fùzé rèdài shuǐguǒ chūkǒu yèwù.",
-          "vi": "Chào giám đốc Vương! Tôi là A Minh của công ty nông sản Minh Phát, Việt Nam. Ở Việt Nam chúng tôi chủ yếu làm mảng xuất khẩu trái cây nhiệt đới.",
-          "hl": []
-        },
-        {
-          "who": "B · 王经理",
-          "hanzi": "明发公司啊。请问有什么事吗？",
-          "pinyin": "Míngfā gōngsī a. Qǐngwèn yǒu shénme shì ma?",
-          "vi": "Công ty Minh Phát à. Xin hỏi có việc gì không?",
-          "hl": []
-        },
-        {
-          "who": "A · 阿明",
-          "hanzi": "这次联系您，是听说贵公司最近有一批鲜果采购的需求，我们希望与贵公司洽谈一下榴莲供应合作。请问您现在方便吗？",
-          "pinyin": "Zhè cì liánxì nín, shì tīngshuō guì gōngsī zuìjìn yǒu yì pī xiānguǒ cǎigòu de xūqiú, wǒmen xīwàng yǔ guì gōngsī qiàtán yíxià liúlián gōngyìng hézuò. Qǐngwèn nín xiànzài fāngbiàn ma?",
-          "vi": "Lần này liên hệ anh là vì nghe nói quý công ty gần đây có nhu cầu thu mua một lô trái cây tươi, chúng tôi mong được trao đổi hợp tác cung ứng sầu riêng. Bây giờ anh có tiện không ạ?",
-          "hl": []
-        },
-        {
-          "who": "B · 王经理",
-          "hanzi": "我现在正要进车间开会，恐怕不太方便。",
-          "pinyin": "Wǒ xiànzài zhèng yào jìn chējiān kāihuì, kǒngpà bú tài fāngbiàn.",
-          "vi": "Bây giờ tôi đang chuẩn bị vào xưởng họp, e là không tiện lắm.",
-          "hl": []
-        },
-        {
-          "who": "A · 阿明",
-          "hanzi": "好的，那我不打扰您开会了。我稍后把我们公司的产品目录和报价发到您邮箱，您先看看。",
-          "pinyin": "Hǎo de, nà wǒ bù dǎrǎo nín kāihuì le. Wǒ shāohòu bǎ wǒmen gōngsī de chǎnpǐn mùlù hé bàojià fā dào nín yóuxiāng, nín xiān kànkan.",
-          "vi": "Vâng, vậy tôi không làm phiền anh họp nữa. Lát nữa tôi sẽ gửi catalogue và báo giá của công ty vào email của anh, anh xem trước ạ.",
-          "hl": []
-        },
-        {
-          "who": "B · 王经理",
-          "hanzi": "好的，行。发我微信也可以。",
-          "pinyin": "Hǎo de, xíng. Fā wǒ Wēixìn yě kěyǐ.",
-          "vi": "Được, được. Gửi qua WeChat cho tôi cũng được.",
-          "hl": []
-        },
-        {
-          "who": "A · 阿明",
-          "hanzi": "好的，谢谢您，祝您工作顺利！再见！",
-          "pinyin": "Hǎo de, xièxie nín, zhù nín gōngzuò shùnlì! Zàijiàn!",
-          "vi": "Vâng, cảm ơn anh, chúc anh công việc thuận lợi! Tạm biệt!",
-          "hl": []
-        },
-        {
-          "who": "B · 王经理",
-          "hanzi": "再见！",
-          "pinyin": "Zàijiàn!",
-          "vi": "Tạm biệt!",
-          "hl": []
-        }
-      ]
-    }
-  ]
+  "dialogues": []
 }

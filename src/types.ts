@@ -11,6 +11,8 @@ export type Note = string | { table: Table }
 export interface Session {
   id: string
   lesson: number
+  /** Buổi dự án tổng hợp (Dự án N), lesson = 3N + 0.5 để xếp sau Bài 3N */
+  project?: number
   session: number
   date: string
   title: string
