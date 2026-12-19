@@ -45,17 +45,77 @@ function utter(text: string, slow: boolean, slot: VoiceSlot) {
   return u
 }
 
+// ---- File âm thanh tạo sẵn (scripts/make_audio.py) ----
+import audioIndex from './data/audio-index.json'
+const audioSet = new Set<string>(audioIndex as string[])
+const audioBase = import.meta.env.BASE_URL + 'audio/'
+
+/** Phải khớp với norm() và fnv() trong scripts/make_audio.py */
+const norm = (t: string) => t.replace(/[…]+/g, '，').replace(/\s+/g, ' ').trim()
+function fnv(s: string) {
+  let h = 0x811c9dc5
+  for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0 }
+  return h.toString(16).padStart(8, '0')
+}
+function audioUrl(text: string, slot: VoiceSlot): string | null {
+  if (!getState().settings.useAudio) return null
+  const t = norm(text)
+  for (const sl of slot === 2 ? [2, 1] : [1, 2]) {
+    const k = fnv(`${sl}|${t}`)
+    if (audioSet.has(k)) return audioBase + k + '.mp3'
+  }
+  return null
+}
+export const hasAudio = (text: string, slot: VoiceSlot = 1) => audioUrl(text, slot) !== null
+
+// Dùng chung một thẻ <audio>: iOS cho phát tiếp không cần chạm sau khi đã phát một lần bằng thao tác của người dùng
+let player: HTMLAudioElement | null = null
+let seqId = 0
+function getPlayer() {
+  if (!player) { player = new Audio(); player.preload = 'auto' }
+  return player
+}
+function stopAll() {
+  seqId++
+  if (player) { player.onended = null; player.onerror = null; player.pause() }
+  if (ttsSupported) speechSynthesis.cancel()
+}
+
+function playOne(text: string, slow: boolean, slot: VoiceSlot, done?: () => void) {
+  const url = audioUrl(text, slot)
+  const rate = getState().settings.rate
+  if (url) {
+    const p = getPlayer()
+    p.onended = () => done?.()
+    p.onerror = () => { if (ttsSupported) { const u = utter(text, slow, slot); u.onend = () => done?.(); speechSynthesis.speak(u) } else done?.() }
+    p.src = url
+    // Tốc độ 0.85 trong Cài đặt = tốc độ gốc của file
+    const r = Math.min(2, Math.max(0.5, rate / 0.85))
+    p.playbackRate = slow ? Math.max(0.5, r * 0.65) : r
+    ;(p as any).preservesPitch = true
+    p.play().catch(() => p.onerror?.(new Event('error')))
+    return
+  }
+  if (!ttsSupported) { done?.(); return }
+  const u = utter(text, slow, slot)
+  u.onend = () => done?.()
+  speechSynthesis.speak(u)
+}
+
 export function speak(text: string, slow = false, slot: VoiceSlot = 1) {
-  if (!ttsSupported) return
-  speechSynthesis.cancel()
-  speechSynthesis.speak(utter(text, slow, slot))
+  stopAll()
+  playOne(text, slow, slot)
 }
 
 /** Đọc lần lượt nhiều câu, mỗi câu một giọng. */
 export function speakSeq(items: { text: string; slot: VoiceSlot }[]) {
-  if (!ttsSupported) return
-  speechSynthesis.cancel()
-  for (const it of items) speechSynthesis.speak(utter(it.text, false, it.slot))
+  stopAll()
+  const id = seqId
+  const next = (i: number) => {
+    if (id !== seqId || i >= items.length) return
+    playOne(items[i].text, false, items[i].slot, () => setTimeout(() => next(i + 1), 250))
+  }
+  next(0)
 }
 
 /** Vai trong hội thoại: vai xuất hiện thứ 2, 4… dùng giọng 2. Lời dẫn dùng giọng 1. */

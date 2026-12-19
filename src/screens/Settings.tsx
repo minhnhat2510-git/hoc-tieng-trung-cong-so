@@ -59,15 +59,16 @@ export function Settings() {
 
         <h3>Hiển thị và âm thanh</h3>
         <label class="check"><input type="checkbox" checked={s.showPinyin} onChange={(e) => set('showPinyin', (e.target as HTMLInputElement).checked)} /> Hiện pinyin dưới câu (chạm vào pinyin để ẩn/hiện từng câu)</label>
+        <label class="check"><input type="checkbox" checked={s.useAudio} onChange={(e) => set('useAudio', (e.target as HTMLInputElement).checked)} /> Dùng giọng thu sẵn: Xiaoxiao (nữ) và Yunxi (nam, vai thứ hai trong bài khóa)</label>
         <label class="check"><input type="checkbox" checked={s.autoSpeak} onChange={(e) => set('autoSpeak', (e.target as HTMLInputElement).checked)} /> Tự đọc từ khi lật thẻ mới</label>
         {ttsSupported ? (
           <>
             <label>Tốc độ đọc: {s.rate.toFixed(2)}
               <input type="range" min={0.5} max={1.2} step={0.05} value={s.rate} onInput={(e) => set('rate', Number((e.target as HTMLInputElement).value))} />
             </label>
-            <label>Giọng đọc
+            <label>Giọng máy (dùng khi tắt giọng thu sẵn hoặc câu chưa có file)
               <select value={s.voiceURI} onChange={(e) => set('voiceURI', (e.target as HTMLSelectElement).value)}>
-                <option value="">Mặc định của máy (khuyên dùng)</option>
+                <option value="">Mặc định của máy</option>
                 {voices.map((v) => <option value={v.voiceURI}>{v.name} ({v.lang})</option>)}
               </select>
             </label>
