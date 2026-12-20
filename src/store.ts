@@ -2,7 +2,7 @@ import { useEffect, useState } from 'preact/hooks'
 import type { Attempt, Drill, Report } from './attempts'
 
 export interface CardState { due: number; ivl: number; ease: number; reps: number; lapses: number; last: number }
-export interface Settings { newPerDay: number; revPerDay: number; includeExtra: boolean; sentCards: boolean; sentPerDay: number; showPinyin: boolean; rate: number; autoSpeak: boolean; voiceURI: string; voiceURI2: string; useAudio: boolean }
+export interface Settings { newPerDay: number; revPerDay: number; includeExtra: boolean; sentCards: boolean; sentPerDay: number; showPinyin: boolean; rate: number; autoSpeak: boolean; voiceURI: string; voiceURI2: string; useAudio: boolean; claudeChat: string; claudeIntroFor: string }
 export interface Flag { label: string; at: number; note: string }
 export interface DayLog { new: number; rev: number; newSent?: number }
 export interface State {
@@ -17,7 +17,7 @@ export interface State {
 }
 
 const KEY = 'tq-ontap.v1'
-export const defaultSettings: Settings = { newPerDay: 15, revPerDay: 100, includeExtra: true, sentCards: true, sentPerDay: 5, showPinyin: true, rate: 0.85, autoSpeak: false, voiceURI: '', voiceURI2: '', useAudio: true }
+export const defaultSettings: Settings = { newPerDay: 15, revPerDay: 100, includeExtra: true, sentCards: true, sentPerDay: 5, showPinyin: true, rate: 0.85, autoSpeak: false, voiceURI: '', voiceURI2: '', useAudio: true, claudeChat: '', claudeIntroFor: '' }
 
 function load(): State {
   try {

@@ -16,6 +16,7 @@ export function AttemptView({ a, compact }: { a: Attempt; compact?: boolean }) {
   const [paste, setPaste] = useState(false)
   const [text, setText] = useState('')
   const [err, setErr] = useState('')
+  const [note, setNote] = useState('')
   const v = a.fb?.verdict ?? a.auto
   const stop = (e: Event) => e.stopPropagation()
   return (
@@ -50,10 +51,18 @@ export function AttemptView({ a, compact }: { a: Attempt; compact?: boolean }) {
 
       {!compact && (
         <div class="row-btns">
-          <button class="btn sm" onClick={() => askClaude(a)}>🤖 Hỏi Claude</button>
-          <button class="btn sm" onClick={() => setPaste(!paste)}>📋 Dán nhận xét</button>
+          <button class="btn sm" onClick={async () => setNote(await askClaude(a))}>🤖 Hỏi Claude</button>
+          <button class="btn sm" onClick={async () => {
+            // Thử đọc thẳng bộ nhớ tạm (iPhone hỏi "Dán"); không được thì mở ô dán tay
+            try {
+              const t = await navigator.clipboard.readText()
+              if (t && !savePasted(a.id, t)) { setPaste(false); setNote('Đã lưu nhận xét vào Sổ lỗi.'); return }
+            } catch { /* bỏ qua */ }
+            setPaste(!paste)
+          }}>📋 Dán nhận xét</button>
         </div>
       )}
+      {!compact && note && <div class="small ok-note">{note}</div>}
       {!compact && paste && (
         <div class="paste-box">
           <p class="muted small">Chép toàn bộ câu trả lời của Claude (hoặc chỉ khối JSON cuối) rồi dán vào đây.</p>

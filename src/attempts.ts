@@ -1,6 +1,6 @@
 // Bài làm dịch câu: lưu câu người học gõ, so sánh với đáp án, nhận xét từ Claude và câu luyện lỗi.
 import type { Card } from './types'
-import { setState, today } from './store'
+import { getState, setState, today } from './store'
 
 export type Verdict = 'dung' | 'gan' | 'sai'
 export interface ErrItem { loai: string; sai: string; sua: string; vi_sao: string }
@@ -79,30 +79,49 @@ export function recordAttempt(sent: { id: string; vi: string; hanzi: string; pin
   return at
 }
 
-// ---------- Hỏi Claude (ứng dụng Claude) ----------
-export function claudePrompt(a: Attempt): string {
-  return `Mình đang học tiếng Trung công sở (trình độ sơ–trung cấp). Hãy chấm câu dịch Việt → Trung của mình.
+// ---------- Hỏi Claude (dùng một chat cố định trong ứng dụng Claude) ----------
+const INTRO = `Mình đang học tiếng Trung công sở (trình độ sơ–trung cấp). Trong chat này mình sẽ gửi lần lượt từng câu dịch Việt → Trung để bạn chấm. Mỗi câu gồm: id, câu tiếng Việt, đáp án tham khảo, câu mình viết.
 
-Câu tiếng Việt: ${a.vi}
-Đáp án tham khảo: ${a.answer} (${a.answerPy})
-Câu mình viết: ${a.input}
-
-Yêu cầu:
+Với mỗi câu:
 1. Câu của mình đúng, gần đúng hay sai? Nếu khác đáp án nhưng vẫn đúng và tự nhiên thì coi là đúng.
 2. Liệt kê từng lỗi: chỗ sai, nên sửa thành gì, và vì sao (ngữ pháp, dùng từ, trật tự từ, thiếu/thừa từ, văn phong, chữ viết). Mọi chữ Hán đều kèm pinyin.
 3. Viết lại câu của mình cho đúng và tự nhiên, giữ tối đa cách dùng từ và cấu trúc của mình (sửa ít nhất có thể).
-4. Nếu có, nêu 1 mẹo ngắn để lần sau không sai.
+4. Nếu có, nêu 1 mẹo ngắn để lần sau không sai. Nếu mình lặp lại lỗi đã mắc ở câu trước trong chat này thì nhắc mình.
 
-Trả lời bằng tiếng Việt, ngắn gọn. Cuối cùng thêm một khối mã JSON đúng mẫu dưới đây (giữ nguyên "tq") để mình dán vào app:
+Trả lời bằng tiếng Việt, ngắn gọn. Cuối mỗi câu trả lời thêm một khối mã JSON đúng mẫu dưới đây, "tq" là id của câu, để mình dán vào app:
 \`\`\`json
-{"tq":"${a.id}","verdict":"dung|gan|sai","errors":[{"loai":"ngữ pháp|dùng từ|trật tự từ|thiếu từ|thừa từ|văn phong|chữ viết","sai":"…","sua":"…","vi_sao":"…"}],"sua_theo_ban":"câu đã sửa theo cách nói của mình","pinyin":"pinyin của câu đã sửa","ghi_chu":"mẹo ngắn"}
+{"tq":"<id>","verdict":"dung|gan|sai","errors":[{"loai":"ngữ pháp|dùng từ|trật tự từ|thiếu từ|thừa từ|văn phong|chữ viết","sai":"…","sua":"…","vi_sao":"…"}],"sua_theo_ban":"câu đã sửa theo cách nói của mình","pinyin":"pinyin của câu đã sửa","ghi_chu":"mẹo ngắn"}
 \`\`\``
+
+function itemText(a: Attempt) {
+  return `Câu cần chấm (id: ${a.id})
+Câu tiếng Việt: ${a.vi}
+Đáp án tham khảo: ${a.answer} (${a.answerPy})
+Câu mình viết: ${a.input}`
 }
 
-export async function askClaude(a: Attempt) {
-  const p = claudePrompt(a)
-  try { await navigator.clipboard.writeText(p) } catch { /* có thể bị chặn, vẫn mở Claude */ }
-  window.open('https://claude.ai/new?q=' + encodeURIComponent(p), '_blank')
+/** Lần đầu với một chat thì kèm hướng dẫn chấm, các lần sau chỉ gửi câu cần chấm. */
+export function claudePrompt(a: Attempt): { text: string; withIntro: boolean } {
+  const st = getState().settings
+  const key = st.claudeChat || 'new'
+  const withIntro = !st.claudeChat || st.claudeIntroFor !== key
+  return { text: withIntro ? INTRO + '\n\n' + itemText(a) : itemText(a), withIntro }
+}
+
+/** Chép yêu cầu vào bộ nhớ tạm. Không mở link: trên iPhone, link mở từ app trên màn hình chính để lại một trang trắng. */
+export async function askClaude(a: Attempt): Promise<string> {
+  const { text, withIntro } = claudePrompt(a)
+  try {
+    await navigator.clipboard.writeText(text)
+  } catch {
+    return 'Không chép được vào bộ nhớ tạm. Hãy thử lại.'
+  }
+  const st = getState().settings
+  if (st.claudeChat && withIntro) setState((s) => { s.settings.claudeIntroFor = st.claudeChat })
+  const where = st.claudeChat ? 'chat chấm bài' : 'một chat mới'
+  return withIntro
+    ? `Đã chép yêu cầu (kèm hướng dẫn chấm). Mở ứng dụng Claude → ${where} → dán và gửi.`
+    : 'Đã chép câu cần chấm. Mở ứng dụng Claude → chat chấm bài → dán và gửi.'
 }
 
 /** Tìm khối JSON có "tq" trong đoạn văn bản dán vào. */

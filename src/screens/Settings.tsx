@@ -77,6 +77,18 @@ export function Settings() {
           </>
         ) : <p class="warn small">Trình duyệt này không hỗ trợ đọc.</p>}
 
+        <h3>Hỏi Claude</h3>
+        <label>Link chat chấm bài (để mọi câu chấm trong cùng một chat)
+          <input type="url" placeholder="https://claude.ai/chat/…" value={s.claudeChat}
+            onChange={(e) => set('claudeChat', (e.target as HTMLInputElement).value.trim())} />
+        </label>
+        <p class="muted small">Mở ứng dụng Claude, tạo một chat mới, bấm tên chat → Chia sẻ/Sao chép link (hoặc mở chat trên claude.ai rồi chép địa chỉ), dán vào đây. Lần đầu bấm "Hỏi Claude", app chép kèm hướng dẫn chấm; các lần sau chỉ chép câu cần chấm.</p>
+        {s.claudeChat && (
+          <div class="row-btns">
+            <button class="btn sm" disabled={s.claudeIntroFor !== s.claudeChat} onClick={() => set('claudeIntroFor', '')}>Gửi lại hướng dẫn chấm ở lần hỏi sau</button>
+          </div>
+        )}
+
         <h3>Sao lưu tiến độ</h3>
         <p class="muted small">Tiến độ chỉ lưu trên máy này. Xóa app khỏi màn hình chính là mất. Nên sao lưu mỗi tuần (lưu vào Tệp hoặc gửi cho chính mình).</p>
         <div class="row-btns">
