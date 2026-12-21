@@ -14,8 +14,9 @@ export function ErrorBook({ onExit, cram }: { onExit: () => void; cram: (cards: 
   const [type, setType] = useState<string | null>(null)
   const [msg, setMsg] = useState('')
 
-  const verdict = (a: Attempt) => a.fb?.verdict ?? a.auto
-  const wrong = st.attempts.filter((a) => verdict(a) !== 'dung')
+  // Sổ lỗi chỉ tính theo nhận xét của Claude, không theo độ giống chữ với đáp án gốc
+  const verdict = (a: Attempt) => a.fb?.verdict
+  const wrong = st.attempts.filter((a) => a.fb && verdict(a) !== 'dung')
   const pending = st.attempts.filter((a) => a.fb?.src !== 'claude-code').length
 
   // Đếm lỗi theo loại (chỉ những câu đã có nhận xét)
@@ -26,7 +27,7 @@ export function ErrorBook({ onExit, cram }: { onExit: () => void; cram: (cards: 
   }, [st.attempts])
 
   let list = [...st.attempts].reverse()
-  if (filter === 'wrong') list = list.filter((a) => verdict(a) !== 'dung')
+  if (filter === 'wrong') list = list.filter((a) => a.fb && verdict(a) !== 'dung')
   if (filter === 'nofb') list = list.filter((a) => !a.fb)
   if (type) list = list.filter((a) => a.fb?.errors.some((e) => e.loai === type))
 
@@ -34,7 +35,7 @@ export function ErrorBook({ onExit, cram }: { onExit: () => void; cram: (cards: 
     // Câu sai/gần đúng (lần làm gần nhất của mỗi câu) + câu luyện lỗi
     const last = new Map<string, Attempt>()
     for (const a of st.attempts) last.set(a.sentId, a)
-    const ids = new Set([...last.values()].filter((a) => verdict(a) !== 'dung').map((a) => a.sentId))
+    const ids = new Set([...last.values()].filter((a) => a.fb && verdict(a) !== 'dung').map((a) => a.sentId))
     const cards: Card[] = [
       ...translatable.filter((t) => ids.has(t.sent.id)).map((t) => ({ id: 'sent:' + t.sent.id, kind: 'sent' as const, ...t })),
       ...drillCards(st.drills).filter((c) => c.kind === 'sent' && (ids.has(c.sent.id) || !st.cards[c.id])),
@@ -52,7 +53,7 @@ export function ErrorBook({ onExit, cram }: { onExit: () => void; cram: (cards: 
       <div class="pad">
         <div class="stat-row">
           <div class="stat"><b>{st.attempts.length}</b><span>câu đã làm</span></div>
-          <div class="stat"><b>{wrong.length}</b><span>sai / gần đúng</span></div>
+          <div class="stat"><b>{wrong.length}</b><span>Claude chấm chưa đúng</span></div>
           <div class="stat"><b>{st.drills.length}</b><span>câu luyện lỗi</span></div>
         </div>
 
@@ -94,7 +95,7 @@ export function ErrorBook({ onExit, cram }: { onExit: () => void; cram: (cards: 
 
         <h3>Bài làm</h3>
         <div class="seg">
-          {([['wrong', 'Sai / gần đúng'], ['nofb', 'Chưa có nhận xét'], ['all', 'Tất cả']] as [Filter, string][]).map(([k, l]) => (
+          {([['wrong', 'Cần sửa'], ['nofb', 'Chưa có nhận xét'], ['all', 'Tất cả']] as [Filter, string][]).map(([k, l]) => (
             <button class={filter === k ? 'on' : ''} onClick={() => setFilter(k)}>{l}</button>
           ))}
         </div>
@@ -102,8 +103,8 @@ export function ErrorBook({ onExit, cram }: { onExit: () => void; cram: (cards: 
         {list.slice(0, 100).map((a) => (
           <div class="attempt-item">
             <div class="vi-sm"><b>{a.vi}</b></div>
-            <div class="muted small">{new Date(a.at).toLocaleDateString('vi-VN')} · Đáp án: <span class="hz">{a.answer}</span></div>
-            <AttemptView a={a} />
+            <div class="muted small">{new Date(a.at).toLocaleDateString('vi-VN')} · Đáp án gốc: <span class="hz">{a.answer}</span></div>
+            <AttemptView a={a} book />
           </div>
         ))}
       </div>

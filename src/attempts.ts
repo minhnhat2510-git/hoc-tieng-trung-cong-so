@@ -83,7 +83,7 @@ export function recordAttempt(sent: { id: string; vi: string; hanzi: string; pin
 const INTRO = `Mình đang học tiếng Trung công sở (trình độ sơ–trung cấp). Trong chat này mình sẽ gửi lần lượt từng câu dịch Việt → Trung để bạn chấm. Mỗi câu gồm: id, câu tiếng Việt, đáp án tham khảo, câu mình viết.
 
 Với mỗi câu:
-1. Câu của mình đúng, gần đúng hay sai? Nếu khác đáp án nhưng vẫn đúng và tự nhiên thì coi là đúng.
+1. Câu của mình đúng, gần đúng hay sai? Đáp án chỉ để tham khảo: câu khác đáp án nhưng vẫn đúng và tự nhiên thì coi là đúng, đừng sửa cho giống đáp án.
 2. Liệt kê từng lỗi: chỗ sai, nên sửa thành gì, và vì sao (ngữ pháp, dùng từ, trật tự từ, thiếu/thừa từ, văn phong, chữ viết). Mọi chữ Hán đều kèm pinyin.
 3. Viết lại câu của mình cho đúng và tự nhiên, giữ tối đa cách dùng từ và cấu trúc của mình (sửa ít nhất có thể).
 4. Nếu có, nêu 1 mẹo ngắn để lần sau không sai. Nếu mình lặp lại lỗi đã mắc ở câu trước trong chat này thì nhắc mình.

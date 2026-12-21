@@ -11,8 +11,20 @@ export function DiffLine({ a }: { a: Attempt }) {
   )
 }
 
-/** Kết quả một lần làm: so sánh tự động, nhận xét (nếu có), Hỏi Claude, dán nhận xét. */
-export function AttemptView({ a, compact }: { a: Attempt; compact?: boolean }) {
+function fix(a: Attempt) {
+  if (!a.fb?.sua_theo_ban) return null
+  return (
+    <div class="fb-fix">
+      <div class="muted small">Sửa theo cách nói của bạn:</div>
+      <div class="hz">{a.fb.sua_theo_ban}</div>
+      {a.fb.pinyin && <div class="py-inline">{a.fb.pinyin}</div>}
+    </div>
+  )
+}
+
+/** Kết quả một lần làm: so sánh tự động, nhận xét (nếu có), Hỏi Claude, dán nhận xét.
+ *  book: dùng trong Sổ lỗi — bỏ so sánh tự động với đáp án gốc, lấy câu sửa theo cách nói của người học làm trọng tâm. */
+export function AttemptView({ a, compact, book }: { a: Attempt; compact?: boolean; book?: boolean }) {
   const [paste, setPaste] = useState(false)
   const [text, setText] = useState('')
   const [err, setErr] = useState('')
@@ -21,16 +33,30 @@ export function AttemptView({ a, compact }: { a: Attempt; compact?: boolean }) {
   const stop = (e: Event) => e.stopPropagation()
   return (
     <div class="attempt" onClick={stop}>
-      <div class="attempt-head">
-        <span class={'verdict v-' + v}>{VERDICT_LABEL[v]}</span>
-        <span class="muted small">{a.fb ? (a.fb.src === 'claude-code' ? 'Claude chấm' : 'Claude (app) chấm') : `so sánh tự động · giống đáp án ${Math.round(a.score * 100)}%`}</span>
-      </div>
-      <div class="muted small">Câu của bạn:</div>
-      <DiffLine a={a} />
-      {!a.fb && <div class="muted small legend"><span class="d-extra">đỏ</span> = chữ khác đáp án · <span class="d-miss">xanh</span> = chữ đáp án có mà bạn thiếu. Câu khác đáp án vẫn có thể đúng, hỏi Claude để chắc chắn.</div>}
+      {book ? (
+        <>
+          <div class="attempt-head">
+            {a.fb ? <><span class={'verdict v-' + a.fb.verdict}>{VERDICT_LABEL[a.fb.verdict]}</span><span class="muted small">Claude chấm</span></>
+              : <span class="muted small">Chưa có nhận xét của Claude</span>}
+          </div>
+          <div class="muted small">Câu của bạn:</div>
+          <div class="diff">{a.input}</div>
+        </>
+      ) : (
+        <>
+          <div class="attempt-head">
+            <span class={'verdict v-' + v}>{VERDICT_LABEL[v]}</span>
+            <span class="muted small">{a.fb ? (a.fb.src === 'claude-code' ? 'Claude chấm' : 'Claude (app) chấm') : `so sánh tự động · giống đáp án ${Math.round(a.score * 100)}%`}</span>
+          </div>
+          <div class="muted small">Câu của bạn:</div>
+          <DiffLine a={a} />
+          {!a.fb && <div class="muted small legend"><span class="d-extra">đỏ</span> = chữ khác đáp án · <span class="d-miss">xanh</span> = chữ đáp án có mà bạn thiếu. Câu khác đáp án vẫn có thể đúng, hỏi Claude để chắc chắn.</div>}
+        </>
+      )}
 
       {a.fb && (
         <div class="fb">
+          {book && fix(a)}
           {a.fb.errors.map((e) => (
             <div class="fb-err">
               <span class="chip">{e.loai}</span>
@@ -38,13 +64,7 @@ export function AttemptView({ a, compact }: { a: Attempt; compact?: boolean }) {
               <div class="small">{e.vi_sao}</div>
             </div>
           ))}
-          {a.fb.sua_theo_ban && (
-            <div class="fb-fix">
-              <div class="muted small">Sửa theo cách nói của bạn:</div>
-              <div class="hz">{a.fb.sua_theo_ban}</div>
-              {a.fb.pinyin && <div class="py-inline">{a.fb.pinyin}</div>}
-            </div>
-          )}
+          {!book && fix(a)}
           {a.fb.ghi_chu && <div class="small">💡 {a.fb.ghi_chu}</div>}
         </div>
       )}
