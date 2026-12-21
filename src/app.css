@@ -301,3 +301,7 @@ details summary { cursor: pointer; color: var(--muted); font-size: 12px; }
 .ctx { margin-top: 8px; font-style: italic; }
 .backup-nag { width: 100%; text-align: left; margin-top: 12px; background: #fff4d6; color: #7a5200; border: 1px solid #f0d58a; border-radius: 14px; padding: 12px; font: inherit; font-size: 14px; line-height: 1.4; cursor: pointer; }
 @media (prefers-color-scheme: dark) { .backup-nag { background: #3a3018; color: #f0d58a; border-color: #5a4a20; } }
+
+.save-fail { background: #fff3cd; color: #5c4400; padding: calc(10px + env(safe-area-inset-top)) 14px 10px; font-size: 14px; }
+.save-fail .btn { margin-left: 6px; }
+.vi-by { font-size: 11px; color: var(--muted); }

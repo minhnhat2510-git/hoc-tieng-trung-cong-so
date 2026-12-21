@@ -25,7 +25,8 @@ export default defineConfig({
           { src: 'icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
         ],
       },
-      workbox: { globPatterns: ['**/*.{js,css,html,svg,png,json,mp3}'], maximumFileSizeToCacheInBytes: 3 * 1024 * 1024 },
+      // injectRegister: false nên plugin không tự bật hai mục này; thiếu chúng thì bản mới nằm chờ đến khi đóng hẳn app
+      workbox: { skipWaiting: true, clientsClaim: true, globPatterns: ['**/*.{js,css,html,svg,png,json,mp3}'], maximumFileSizeToCacheInBytes: 3 * 1024 * 1024 },
     }),
   ],
 })

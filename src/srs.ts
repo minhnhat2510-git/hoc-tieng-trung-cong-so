@@ -1,7 +1,7 @@
 import type { Card } from './types'
 import { collocCards, drillCards } from './attempts'
 import { cardsFor, lessons, sentenceCards, words } from './data'
-import { type CardState, type State, dayLog, today } from './store'
+import { type CardState, type State, dayLog, dayTotal, today } from './store'
 
 export type Grade = 1 | 2 | 3 | 4 // Quên / Khó / Được / Dễ
 
@@ -37,9 +37,14 @@ export function previewLabel(prev: CardState | undefined, g: Grade): string {
 }
 
 function allCards(st: State): Card[] {
-  // Câu luyện lỗi (từ nhận xét của Claude) đứng trước các câu dịch khác
-  return [...cardsFor(st.settings.includeExtra), ...collocCards(st.attempts), ...drillCards(st.drills), ...(st.settings.sentCards ? sentenceCards() : [])]
+  // Cụm cần nhớ và câu luyện lỗi xen kẽ nhau để không loại nào chiếm hết hạn mức
+  const cum = collocCards(st.attempts), drill = drillCards(st.drills), mix: Card[] = []
+  for (let i = 0; i < Math.max(cum.length, drill.length); i++) { if (drill[i]) mix.push(drill[i]); if (cum[i]) mix.push(cum[i]) }
+  return [...cardsFor(st.settings.includeExtra), ...mix, ...(st.settings.sentCards ? sentenceCards() : [])]
 }
+
+/** Thẻ sinh ra từ nhận xét của Claude: cụm cần nhớ (c-) và câu luyện lỗi (d-). Có hạn mức riêng mỗi ngày. */
+export function fromFeedback(c: Card) { return c.kind === 'sent' && /^[cd]-/.test(c.sent.id) }
 
 /** Bài đã học ít nhất một nửa số từ chính thì mở thẻ dịch câu của bài đó. */
 function unlockedLessons(st: State): Set<number> {
@@ -65,14 +70,17 @@ export function buildToday(st: State): { due: Card[]; fresh: Card[] } {
     .slice(0, Math.max(0, st.settings.revPerDay - log.rev))
   let newLeft = Math.max(0, st.settings.newPerDay - log.new)
   let sentLeft = Math.max(0, st.settings.sentPerDay - (log.newSent ?? 0))
+  let cumLeft = Math.max(0, st.settings.cumPerDay - (log.newCum ?? 0))
   const open = unlockedLessons(st)
   const fresh: Card[] = []
   for (const c of all) {
     if (st.cards[c.id]) continue
-    if (c.kind === 'sent') {
-      // Cụm cần nhớ và câu luyện lỗi không cần chờ mở khóa theo bài
-      const drill = c.sent.id.startsWith('d-') || c.sent.id.startsWith('c-')
-      if (sentLeft <= 0 || (!drill && !open.has(c.lesson))) continue
+    if (fromFeedback(c)) {
+      // Không cần chờ mở khóa theo bài
+      if (cumLeft <= 0) continue
+      cumLeft--
+    } else if (c.kind === 'sent') {
+      if (sentLeft <= 0 || !open.has(c.lesson)) continue
       sentLeft--
     } else {
       if (newLeft <= 0) continue
@@ -106,6 +114,6 @@ export function stats(st: State) {
 export function streak(st: State): number {
   let d = today(), n = 0
   if (!st.log[d]) d--
-  while (st.log[d] && st.log[d].new + st.log[d].rev + (st.log[d].newSent ?? 0) > 0) { n++; d-- }
+  while (st.log[d] && dayTotal(st.log[d]) > 0) { n++; d-- }
   return n
 }

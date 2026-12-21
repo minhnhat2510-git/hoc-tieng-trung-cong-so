@@ -584,702 +584,766 @@
       "id": "s-n539ac",
       "hanzi": "请把产品的型号、规格和数量填写完整。",
       "pinyin": "Qǐng bǎ chǎnpǐn de xínghào, guīgé hé shùliàng tiánxiě wánzhěng.",
-      "vi": "",
+      "vi": "Vui lòng điền đầy đủ mã, quy cách và số lượng sản phẩm.",
       "hl": [
         "规格"
       ],
       "word": "规格",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-ex3sl9",
       "hanzi": "请问您订购的这款服装具体产品规格和包装要求是什么？",
       "pinyin": "Qǐngwèn nín dìnggòu de zhè kuǎn fúzhuāng jùtǐ chǎnpǐn guīgé hé bāozhuāng yāoqiú shì shénme?",
-      "vi": "",
+      "vi": "Xin hỏi quy cách sản phẩm và yêu cầu đóng gói cụ thể của mẫu quần áo anh đặt là gì ạ?",
       "hl": [
         "产品规格"
       ],
       "word": "规格",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-83sgqr",
       "hanzi": "由于原材料发生变化，产品规格也需要做相应调整。",
       "pinyin": "Yóuyú yuáncáiliào fāshēng biànhuà, chǎnpǐn guīgé yě xūyào zuò xiāngyìng tiáozhěng.",
-      "vi": "",
+      "vi": "Do nguyên liệu có thay đổi, quy cách sản phẩm cũng cần được điều chỉnh tương ứng.",
       "hl": [
         "产品规格"
       ],
       "word": "规格",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-lvpsix",
       "hanzi": "请在报价单上注明产品型号。",
       "pinyin": "Qǐng zài bàojiàdān shang zhùmíng chǎnpǐn xínghào.",
-      "vi": "",
+      "vi": "Vui lòng ghi rõ mã sản phẩm trên báo giá.",
       "hl": [
         "产品型号"
       ],
       "word": "型号",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-x1yidm",
       "hanzi": "系统会根据你输入的产品型号，自动跳出对应的单价。",
       "pinyin": "Xìtǒng huì gēnjù nǐ shūrù de chǎnpǐn xínghào, zìdòng tiàochū duìyìng de dānjià.",
-      "vi": "",
+      "vi": "Hệ thống sẽ tự động hiện đơn giá tương ứng theo mã sản phẩm bạn nhập.",
       "hl": [
         "产品型号"
       ],
       "word": "型号",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-bwt51l",
       "hanzi": "不同型号的产品单价与生产周期会有所不同。",
       "pinyin": "Bùtóng xínghào de chǎnpǐn dānjià yǔ shēngchǎn zhōuqī huì yǒusuǒ bùtóng.",
-      "vi": "",
+      "vi": "Sản phẩm có mã khác nhau thì đơn giá và chu kỳ sản xuất cũng khác nhau.",
       "hl": [
         "不同型号"
       ],
       "word": "型号",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-16gq7ak",
       "hanzi": "我跟您确认一下数量，这次订购的总数是1000件，对吗？",
       "pinyin": "Wǒ gēn nín quèrèn yíxià shùliàng, zhè cì dìnggòu de zǒngshù shì yìqiān jiàn, duì ma?",
-      "vi": "",
+      "vi": "Tôi xác nhận số lượng với anh một chút, tổng số đặt lần này là 1.000 chiếc, đúng không ạ?",
       "hl": [
         "确认一下数量"
       ],
       "word": "数量",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-yx2jhv",
       "hanzi": "如果订购数量增加，我们可以给予适当的折扣。",
       "pinyin": "Rúguǒ dìnggòu shùliàng zēngjiā, wǒmen kěyǐ jǐyǔ shìdàng de zhékòu.",
-      "vi": "",
+      "vi": "Nếu tăng số lượng đặt hàng, chúng tôi có thể chiết khấu ở mức phù hợp.",
       "hl": [
         "订购数量"
       ],
       "word": "数量",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-yd0h0o",
       "hanzi": "请查收确认单，并仔细核对上面的货物数量。",
       "pinyin": "Qǐng cháshōu quèrèndān, bìng zǐxì héduì shàngmiàn de huòwù shùliàng.",
-      "vi": "",
+      "vi": "Xin hãy kiểm tra và nhận phiếu xác nhận, đồng thời đối chiếu kỹ số lượng hàng ghi trên đó.",
       "hl": [
         "货物数量"
       ],
       "word": "数量",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-1sd8hw",
       "hanzi": "这份报价单里的产品单价是120元人民币每件。",
       "pinyin": "Zhè fèn bàojiàdān lǐ de chǎnpǐn dānjià shì yìbǎi èrshí yuán rénmínbì měi jiàn.",
-      "vi": "",
+      "vi": "Đơn giá sản phẩm trong báo giá này là 120 nhân dân tệ mỗi chiếc.",
       "hl": [
         "产品单价"
       ],
       "word": "单价",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-1e94jgl",
       "hanzi": "我们已经和供应商协商过了，目前这个单价已经是最低价格了。",
       "pinyin": "Wǒmen yǐjīng hé gōngyìngshāng xiéshāng guo le, mùqián zhège dānjià yǐjīng shì zuì dī jiàgé le.",
-      "vi": "",
+      "vi": "Chúng tôi đã thương lượng với nhà cung cấp rồi, đơn giá hiện tại đã là mức thấp nhất.",
       "hl": [
         "单价"
       ],
       "word": "单价",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-zz0rf2",
       "hanzi": "由于原材料上涨，产品单价做了微小调整。",
       "pinyin": "Yóuyú yuáncáiliào shàngzhǎng, chǎnpǐn dānjià zuò le wēixiǎo tiáozhěng.",
-      "vi": "",
+      "vi": "Do nguyên liệu tăng giá, đơn giá sản phẩm có điều chỉnh nhỏ.",
       "hl": [
         "产品单价"
       ],
       "word": "单价",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-1r2k32f",
       "hanzi": "单价8美元乘以1000件，订单总价是8000美元。",
       "pinyin": "Dānjià bā měiyuán chéngyǐ yìqiān jiàn, dìngdān zǒngjià shì bāqiān měiyuán.",
-      "vi": "",
+      "vi": "Đơn giá 8 USD nhân với 1.000 chiếc, tổng giá trị đơn hàng là 8.000 USD.",
       "hl": [
         "订单总价"
       ],
       "word": "总价",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-1qjn8kq",
       "hanzi": "系统会自动根据单价和数量，实时计算出订单的总价。",
       "pinyin": "Xìtǒng huì zìdòng gēnjù dānjià hé shùliàng, shíshí jìsuàn chū dìngdān de zǒngjià.",
-      "vi": "",
+      "vi": "Hệ thống sẽ tự động tính ngay tổng giá trị đơn hàng dựa trên đơn giá và số lượng.",
       "hl": [
         "计算出",
         "总价"
       ],
       "word": "总价",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-kh75j7",
       "hanzi": "确认计算总价无误后，请在合同上盖章回传。",
       "pinyin": "Quèrèn jìsuàn zǒngjià wúwù hòu, qǐng zài hétong shang gàizhāng huíchuán.",
-      "vi": "",
+      "vi": "Sau khi xác nhận tổng giá tính không sai, vui lòng đóng dấu vào hợp đồng rồi gửi lại.",
       "hl": [
         "计算总价"
       ],
       "word": "总价",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-qwc2i2",
       "hanzi": "请问您的订单编号是多少？我帮您查询生产进度。",
       "pinyin": "Qǐngwèn nín de dìngdān biānhào shì duōshao? Wǒ bāng nín cháxún shēngchǎn jìndù.",
-      "vi": "",
+      "vi": "Xin hỏi mã đơn hàng của anh là bao nhiêu ạ? Tôi kiểm tra tiến độ sản xuất giúp anh.",
       "hl": [
         "订单编号"
       ],
       "word": "编号",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-z3zw8l",
       "hanzi": "这款货物的产品编号是B508，请仔细核对。",
       "pinyin": "Zhè kuǎn huòwù de chǎnpǐn biānhào shì B wǔ líng bā, qǐng zǐxì héduì.",
-      "vi": "",
+      "vi": "Mã sản phẩm của lô hàng này là B508, vui lòng đối chiếu kỹ.",
       "hl": [
         "产品编号"
       ],
       "word": "编号",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-7a5iz7",
       "hanzi": "每一个批次的产品都有唯一的跟踪编号。",
       "pinyin": "Měi yí gè pīcì de chǎnpǐn dōu yǒu wéiyī de gēnzōng biānhào.",
-      "vi": "",
+      "vi": "Sản phẩm của mỗi lô đều có một mã theo dõi riêng.",
       "hl": [
         "跟踪编号"
       ],
       "word": "编号",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-w9sics",
       "hanzi": "请问这款产品的标准交期是多久？",
       "pinyin": "Qǐngwèn zhè kuǎn chǎnpǐn de biāozhǔn jiāoqī shì duō jiǔ?",
-      "vi": "",
+      "vi": "Xin hỏi thời gian giao hàng tiêu chuẩn của sản phẩm này là bao lâu ạ?",
       "hl": [
         "标准交期"
       ],
       "word": "交期",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-p19y9l",
       "hanzi": "如果我们要加急订单，最短的交期能压缩到多少天？",
       "pinyin": "Rúguǒ wǒmen yào jiājí dìngdān, zuì duǎn de jiāoqī néng yāsuō dào duōshao tiān?",
-      "vi": "",
+      "vi": "Nếu chúng tôi cần đơn hàng gấp, thời gian giao hàng ngắn nhất có thể rút xuống còn bao nhiêu ngày?",
       "hl": [
         "最短的交期"
       ],
       "word": "交期",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-1fraf5e",
       "hanzi": "工厂正在加班赶工，全力保证交期不被延误。",
       "pinyin": "Gōngchǎng zhèngzài jiābān gǎngōng, quánlì bǎozhèng jiāoqī bú bèi yánwù.",
-      "vi": "",
+      "vi": "Nhà máy đang tăng ca để kịp tiến độ, dốc sức đảm bảo không trễ hạn giao hàng.",
       "hl": [
         "保证交期"
       ],
       "word": "交期",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-1cv8xe8",
       "hanzi": "请您核对完所有信息后，签字确认再提交给财务。",
       "pinyin": "Qǐng nín héduì wán suǒyǒu xìnxī hòu, qiānzì quèrèn zài tíjiāo gěi cáiwù.",
-      "vi": "",
+      "vi": "Sau khi đối chiếu xong toàn bộ thông tin, mời anh ký xác nhận rồi hãy nộp cho bộ phận tài chính.",
       "hl": [
         "签字确认"
       ],
       "word": "确认",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-y8v7xb",
       "hanzi": "麻烦和客户确认最终收货地址，避免之前搞错地址的问题再次发生。",
       "pinyin": "Máfan hé kèhù quèrèn zuìzhōng shōuhuò dìzhǐ, bìmiǎn zhīqián gǎocuò dìzhǐ de wèntí zàicì fāshēng.",
-      "vi": "",
+      "vi": "Phiền bạn xác nhận địa chỉ nhận hàng cuối cùng với khách, tránh lặp lại lỗi nhầm địa chỉ như lần trước.",
       "hl": [
         "确认"
       ],
       "word": "确认",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-ekusc3",
       "hanzi": "系统会弹出提示，让你最后确认一遍填写的订单信息。",
       "pinyin": "Xìtǒng huì tánchū tíshì, ràng nǐ zuìhòu quèrèn yí biàn tiánxiě de dìngdān xìnxī.",
-      "vi": "",
+      "vi": "Hệ thống sẽ hiện thông báo để bạn xác nhận lại lần cuối thông tin đơn hàng đã điền.",
       "hl": [
         "确认一遍",
         "订单信息"
       ],
       "word": "确认",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-jpsaan",
       "hanzi": "我刚才核对了合同细节，发现有一处条款写错了。",
       "pinyin": "Wǒ gāngcái héduì le hétong xìjié, fāxiàn yǒu yí chù tiáokuǎn xiěcuò le.",
-      "vi": "",
+      "vi": "Tôi vừa đối chiếu chi tiết hợp đồng, phát hiện có một điều khoản viết sai.",
       "hl": [
         "核对"
       ],
       "word": "核对",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-x1s86",
       "hanzi": "我们需要逐项核对数据，确保单价与总价一致。",
       "pinyin": "Wǒmen xūyào zhúxiàng héduì shùjù, quèbǎo dānjià yǔ zǒngjià yízhì.",
-      "vi": "",
+      "vi": "Chúng ta cần đối chiếu dữ liệu từng mục, đảm bảo đơn giá và tổng giá khớp nhau.",
       "hl": [
         "逐项核对数据"
       ],
       "word": "核对",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-ikz411",
       "hanzi": "你把这份对账明细和系统数据核对一遍，要确认信息准确。",
       "pinyin": "Nǐ bǎ zhè fèn duìzhàng míngxì hé xìtǒng shùjù héduì yí biàn, yào quèrèn xìnxī zhǔnquè.",
-      "vi": "",
+      "vi": "Bạn đối chiếu bảng kê công nợ này với dữ liệu hệ thống một lượt, phải xác nhận thông tin chính xác.",
       "hl": [
         "核对一遍"
       ],
       "word": "核对",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-195ws6t",
       "hanzi": "不好意思！是我们的助理不小心把单价搞错了。",
       "pinyin": "Bù hǎoyìsi! Shì wǒmen de zhùlǐ bù xiǎoxīn bǎ dānjià gǎocuò le.",
-      "vi": "",
+      "vi": "Xin lỗi! Trợ lý của chúng tôi sơ ý ghi nhầm đơn giá.",
       "hl": [
         "把单价搞错了"
       ],
       "word": "搞错",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-b5h50z",
       "hanzi": "财务发现发票上的税号搞错了，需要开一张新的。",
       "pinyin": "Cáiwù fāxiàn fāpiào shang de shuìhào gǎocuò le, xūyào kāi yì zhāng xīn de.",
-      "vi": "",
+      "vi": "Bộ phận tài chính phát hiện mã số thuế trên hóa đơn bị sai, cần xuất một hóa đơn mới.",
       "hl": [
         "搞错了"
       ],
       "word": "搞错",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-og7vpe",
       "hanzi": "单价搞错导致总金额出现了偏差，非常抱歉。",
       "pinyin": "Dānjià gǎocuò dǎozhì zǒng jīn'é chūxiàn le piānchā, fēicháng bàoqiàn.",
-      "vi": "",
+      "vi": "Nhầm đơn giá khiến tổng số tiền bị sai lệch, chúng tôi vô cùng xin lỗi.",
       "hl": [
         "单价搞错"
       ],
       "word": "搞错",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-120a981",
       "hanzi": "客户要求我们提供含税和未税两种报价。",
       "pinyin": "Kèhù yāoqiú wǒmen tígōng hánshuì hé wèishuì liǎng zhǒng bàojià.",
-      "vi": "",
+      "vi": "Khách hàng yêu cầu chúng tôi cung cấp hai loại báo giá: đã gồm thuế và chưa gồm thuế.",
       "hl": [
         "含税",
         "未税"
       ],
       "word": "含税",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-gtvczq",
       "hanzi": "我们会在发票上清晰列出含税总价和对应的税率。",
       "pinyin": "Wǒmen huì zài fāpiào shang qīngxī lièchū hánshuì zǒngjià hé duìyìng de shuìlǜ.",
-      "vi": "",
+      "vi": "Chúng tôi sẽ ghi rõ tổng giá đã gồm thuế và thuế suất tương ứng trên hóa đơn.",
       "hl": [
         "含税总价"
       ],
       "word": "含税",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-8vpgdf",
       "hanzi": "你把含税部分的明细单独整理成对账表格发给我。",
       "pinyin": "Nǐ bǎ hánshuì bùfen de míngxì dāndú zhěnglǐ chéng duìzhàng biǎogé fā gěi wǒ.",
-      "vi": "",
+      "vi": "Bạn tách riêng phần chi tiết đã gồm thuế thành bảng đối chiếu công nợ rồi gửi cho tôi.",
       "hl": [
         "含税部分"
       ],
       "word": "含税",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-7ynhm1",
       "hanzi": "这份未税报价单的总价是一万元人民币。",
       "pinyin": "Zhè fèn wèishuì bàojiàdān de zǒngjià shì yíwàn yuán rénmínbì.",
-      "vi": "",
+      "vi": "Tổng giá của báo giá chưa gồm thuế này là 10.000 nhân dân tệ.",
       "hl": [
         "未税报价单"
       ],
       "word": "未税",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-1lpoxal",
       "hanzi": "财务核对后发现，这份订单的未税金额填写有误。",
       "pinyin": "Cáiwù héduì hòu fāxiàn, zhè fèn dìngdān de wèishuì jīn'é tiánxiě yǒuwù.",
-      "vi": "",
+      "vi": "Sau khi đối chiếu, bộ phận tài chính phát hiện số tiền chưa gồm thuế của đơn hàng này bị điền sai.",
       "hl": [
         "未税金额"
       ],
       "word": "未税",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-119yczg",
       "hanzi": "合同里标注的价格全部为未税价格，不含增值税。",
       "pinyin": "Hétong lǐ biāozhù de jiàgé quánbù wéi wèishuì jiàgé, bù hán zēngzhíshuì.",
-      "vi": "",
+      "vi": "Tất cả giá ghi trong hợp đồng đều là giá chưa gồm thuế, không bao gồm thuế giá trị gia tăng.",
       "hl": [
         "未税价格"
       ],
       "word": "未税",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-hyqjqo",
       "hanzi": "这份报价单的有效期只有30天，请尽快确认。",
       "pinyin": "Zhè fèn bàojiàdān de yǒuxiàoqī zhǐyǒu sānshí tiān, qǐng jǐnkuài quèrèn.",
-      "vi": "",
+      "vi": "Báo giá này chỉ có hiệu lực 30 ngày, vui lòng xác nhận sớm.",
       "hl": [
         "报价单的有效期"
       ],
       "word": "报价单",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-1dtbd6r",
       "hanzi": "这份报价单里的型号写错了，我马上修正后重发给您。",
       "pinyin": "Zhè fèn bàojiàdān lǐ de xínghào xiěcuò le, wǒ mǎshàng xiūzhèng hòu chóngfā gěi nín.",
-      "vi": "",
+      "vi": "Mã sản phẩm trong báo giá này bị ghi sai, tôi sẽ sửa ngay rồi gửi lại cho anh.",
       "hl": [
         "报价单"
       ],
       "word": "报价单",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-frwzwf",
       "hanzi": "我们对比了三家供应商的报价单，选了性价比最高的。",
       "pinyin": "Wǒmen duìbǐ le sān jiā gōngyìngshāng de bàojiàdān, xuǎn le xìngjiàbǐ zuì gāo de.",
-      "vi": "",
+      "vi": "Chúng tôi đã so sánh báo giá của ba nhà cung cấp và chọn bên có giá hợp lý nhất so với chất lượng.",
       "hl": [
         "报价单"
       ],
       "word": "报价单",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-797xz6",
       "hanzi": "我没有收到您的邮件，麻烦您重发一下。",
       "pinyin": "Wǒ méiyǒu shōudào nín de yóujiàn, máfan nín chóngfā yíxià.",
-      "vi": "",
+      "vi": "Tôi chưa nhận được email của anh, phiền anh gửi lại giúp tôi.",
       "hl": [
         "重发一下"
       ],
       "word": "重发",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-tslgph",
       "hanzi": "修正错误的地方后，助理重发了一份采购确认书给我。",
       "pinyin": "Xiūzhèng cuòwù de dìfang hòu, zhùlǐ chóngfā le yí fèn cǎigòu quèrènshū gěi wǒ.",
-      "vi": "",
+      "vi": "Sau khi sửa chỗ sai, trợ lý đã gửi lại cho tôi một bản xác nhận mua hàng.",
       "hl": [
         "重发了一份"
       ],
       "word": "重发",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-17spqeo",
       "hanzi": "由于您之前发送的报价单中有几项产品价格填写错误，因此麻烦您修改后重发一份给我们。",
       "pinyin": "Yóuyú nín zhīqián fāsòng de bàojiàdān zhōng yǒu jǐ xiàng chǎnpǐn jiàgé tiánxiě cuòwù, yīncǐ máfan nín xiūgǎi hòu chóngfā yí fèn gěi wǒmen.",
-      "vi": "",
+      "vi": "Do báo giá anh gửi trước đó có vài mục giá sản phẩm bị điền sai, phiền anh sửa rồi gửi lại cho chúng tôi một bản.",
       "hl": [
         "重发一份"
       ],
       "word": "重发",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-1mocghz",
       "hanzi": "请在报价单上注明产品的尺寸和规格。",
       "pinyin": "Qǐng zài bàojiàdān shang zhùmíng chǎnpǐn de chǐcùn hé guīgé.",
-      "vi": "",
+      "vi": "Vui lòng ghi rõ kích thước và quy cách sản phẩm trên báo giá.",
       "hl": [
         "尺寸"
       ],
       "word": "尺寸",
-      "group": "Từ mở rộng"
+      "group": "Từ mở rộng",
+      "viBy": "claude"
     },
     {
       "id": "s-1phe1qz",
       "hanzi": "这批货一共三百箱，总价是三万美元。",
       "pinyin": "Zhè pī huò yígòng sānbǎi xiāng, zǒngjià shì sānwàn měiyuán.",
-      "vi": "",
+      "vi": "Lô hàng này có tổng cộng 300 thùng, tổng giá là 30.000 USD.",
       "hl": [
         "箱"
       ],
       "word": "箱",
-      "group": "Từ mở rộng"
+      "group": "Từ mở rộng",
+      "viBy": "claude"
     },
     {
       "id": "s-14ztq6r",
       "hanzi": "这批大米的数量是二十吨，交期是下个月。",
       "pinyin": "Zhè pī dàmǐ de shùliàng shì èrshí dūn, jiāoqī shì xià gè yuè.",
-      "vi": "",
+      "vi": "Số lượng của lô gạo này là 20 tấn, thời hạn giao hàng là tháng sau.",
       "hl": [
         "吨"
       ],
       "word": "吨",
-      "group": "Từ mở rộng"
+      "group": "Từ mở rộng",
+      "viBy": "claude"
     },
     {
       "id": "s-1mbra70",
       "hanzi": "经核对，报价单上的单价和总价都无误。",
       "pinyin": "Jīng héduì, bàojiàdān shang de dānjià hé zǒngjià dōu wúwù.",
-      "vi": "",
+      "vi": "Qua đối chiếu, đơn giá và tổng giá trên báo giá đều không có sai sót.",
       "hl": [
         "无误"
       ],
       "word": "无误",
-      "group": "Từ mở rộng"
+      "group": "Từ mở rộng",
+      "viBy": "claude"
     },
     {
       "id": "s-vjr910",
       "hanzi": "我核对发现，报价单的数量与订单不符。",
       "pinyin": "Wǒ héduì fāxiàn, bàojiàdān de shùliàng yǔ dìngdān bùfú.",
-      "vi": "",
+      "vi": "Tôi đối chiếu thì phát hiện số lượng trên báo giá không khớp với đơn hàng.",
       "hl": [
         "不符"
       ],
       "word": "不符",
-      "group": "Từ mở rộng"
+      "group": "Từ mở rộng",
+      "viBy": "claude"
     },
     {
       "id": "s-14mdh43",
       "hanzi": "报价单上要注明税率，避免客户搞错价格。",
       "pinyin": "Bàojiàdān shang yào zhùmíng shuìlǜ, bìmiǎn kèhù gǎocuò jiàgé.",
-      "vi": "",
+      "vi": "Trên báo giá phải ghi rõ thuế suất, tránh để khách hàng nhầm giá.",
       "hl": [
         "税率"
       ],
       "word": "税",
-      "group": "Từ mở rộng"
+      "group": "Từ mở rộng",
+      "viBy": "claude"
     },
     {
       "id": "s-gujvnm",
       "hanzi": "交期是10月20日，对吗？",
       "pinyin": "Jiāoqī shì shí yuè èrshí rì, duì ma?",
-      "vi": "",
+      "vi": "Thời hạn giao hàng là ngày 20 tháng 10, đúng không ạ?",
       "hl": [
         "对吗"
       ],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     },
     {
       "id": "s-17la0me",
       "hanzi": "产品单价是8美元，对吗？",
       "pinyin": "Chǎnpǐn dānjià shì bā měiyuán, duì ma?",
-      "vi": "",
+      "vi": "Đơn giá sản phẩm là 8 USD, đúng không ạ?",
       "hl": [
         "对吗"
       ],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     },
     {
       "id": "s-8ph9ku",
       "hanzi": "订单编号是B508，对吗？",
       "pinyin": "Dìngdān biānhào shì B wǔ líng bā, duì ma?",
-      "vi": "",
+      "vi": "Mã đơn hàng là B508, đúng không ạ?",
       "hl": [
         "对吗"
       ],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     },
     {
       "id": "s-ols2w",
       "hanzi": "李经理，我跟您核对一下：型号是S-88，对吗？",
       "pinyin": "Lǐ jīnglǐ, wǒ gēn nín héduì yíxià: xínghào shì S bā bā, duì ma?",
-      "vi": "",
+      "vi": "Giám đốc Lý, tôi đối chiếu với anh một chút: mã sản phẩm là S-88, đúng không ạ?",
       "hl": [
         "对吗"
       ],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     },
     {
       "id": "s-3rlr2",
       "hanzi": "对。",
       "pinyin": "Duì.",
-      "vi": "",
+      "vi": "Đúng.",
       "hl": [],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     },
     {
       "id": "s-16t6mwa",
       "hanzi": "数量是1000件，交期是10月10日，对吗？",
       "pinyin": "Shùliàng shì yìqiān jiàn, jiāoqī shì shí yuè shí rì, duì ma?",
-      "vi": "",
+      "vi": "Số lượng là 1.000 chiếc, thời hạn giao hàng là ngày 10 tháng 10, đúng không ạ?",
       "hl": [
         "对吗"
       ],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     },
     {
       "id": "s-3caudb",
       "hanzi": "没错。",
       "pinyin": "Méi cuò.",
-      "vi": "",
+      "vi": "Không sai.",
       "hl": [],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     },
     {
       "id": "s-1tdenfy",
-      "hanzi": "Câu ví dụ của từ 数量 cũng dùng mẫu này: 我跟您确认一下数量，这次订购的总数是1000件，对吗？",
+      "hanzi": "我跟您确认一下数量，这次订购的总数是1000件，对吗？",
       "pinyin": "Wǒ gēn nín quèrèn yíxià shùliàng, zhè cì dìnggòu de zǒngshù shì yìqiān jiàn, duì ma?",
-      "vi": "",
+      "vi": "Tôi xác nhận số lượng với anh một chút, tổng số đặt lần này là 1.000 chiếc, đúng không ạ?",
       "hl": [],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     },
     {
       "id": "s-3te5wn",
       "hanzi": "我再确认一下单价8美元，总价8000美元，对吧？",
       "pinyin": "Wǒ zài quèrèn yíxià dānjià bā měiyuán, zǒngjià bāqiān měiyuán, duì ba?",
-      "vi": "",
+      "vi": "Tôi xác nhận lại một chút: đơn giá 8 USD, tổng giá 8.000 USD, đúng chứ ạ?",
       "hl": [
         "我再确认一下",
         "对吧"
       ],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     },
     {
       "id": "s-11nfaex",
       "hanzi": "我再确认一下发货时间还是10月20日，没错吧？",
       "pinyin": "Wǒ zài quèrèn yíxià fāhuò shíjiān háishi shí yuè èrshí rì, méi cuò ba?",
-      "vi": "",
+      "vi": "Tôi xác nhận lại một chút, thời gian gửi hàng vẫn là ngày 20 tháng 10, không sai chứ ạ?",
       "hl": [
         "我再确认一下",
         "没错吧"
       ],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     },
     {
       "id": "s-1qidxni",
       "hanzi": "我再确认一下产品规格与包装箱的尺寸要求。",
       "pinyin": "Wǒ zài quèrèn yíxià chǎnpǐn guīgé yǔ bāozhuāngxiāng de chǐcùn yāoqiú.",
-      "vi": "",
+      "vi": "Tôi xác nhận lại một chút yêu cầu về quy cách sản phẩm và kích thước thùng đóng gói.",
       "hl": [
         "我再确认一下"
       ],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     },
     {
       "id": "s-185tn5n",
       "hanzi": "我再确认一下：降价5%以后，单价是每盒9.5美元，5000盒总价是47500美元，交货日期是11月20日，对吗？",
       "pinyin": "Wǒ zài quèrèn yíxià: jiàngjià bǎi fēn zhī wǔ yǐhòu, dānjià shì měi hé jiǔ diǎn wǔ měiyuán, wǔqiān hé zǒngjià shì sìwàn qīqiān wǔbǎi měiyuán, jiāohuò rìqī shì shíyī yuè èrshí rì, duì ma?",
-      "vi": "",
+      "vi": "Tôi xác nhận lại một chút: sau khi giảm giá 5%, đơn giá là 9,5 USD mỗi hộp, tổng giá 5.000 hộp là 47.500 USD, ngày giao hàng là 20 tháng 11, đúng không ạ?",
       "hl": [
         "我再确认一下"
       ],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     },
     {
       "id": "s-jtmox1",
       "hanzi": "对，没问题。",
       "pinyin": "Duì, méi wèntí.",
-      "vi": "",
+      "vi": "Đúng, không có vấn đề gì.",
       "hl": [],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     },
     {
       "id": "s-certrj",
       "hanzi": "报价单上的单价写着8.5美元，信息是不是有误？",
       "pinyin": "Bàojiàdān shang de dānjià xiězhe bā diǎn wǔ měiyuán, xìnxī shì bu shì yǒuwù?",
-      "vi": "",
+      "vi": "Đơn giá trên báo giá ghi là 8,5 USD, có phải thông tin bị sai không ạ?",
       "hl": [
         "信息是不是有误"
       ],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     },
     {
       "id": "s-fpujp2",
       "hanzi": "哎呀，不好意思！是我们的助理把单价搞错了。",
       "pinyin": "Āiyā, bù hǎoyìsi! Shì wǒmen de zhùlǐ bǎ dānjià gǎocuò le.",
-      "vi": "",
+      "vi": "Ôi, xin lỗi anh! Trợ lý của chúng tôi ghi nhầm đơn giá.",
       "hl": [
         "把单价搞错了"
       ],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     },
     {
       "id": "s-1ctf5xb",
       "hanzi": "对不起，我把含税价格和未税价格搞错了。",
       "pinyin": "Duìbuqǐ, wǒ bǎ hánshuì jiàgé hé wèishuì jiàgé gǎocuò le.",
-      "vi": "",
+      "vi": "Xin lỗi, tôi đã nhầm giữa giá đã gồm thuế và giá chưa gồm thuế.",
       "hl": [
         "把含税价格和未税价格搞错了"
       ],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     }
   ],
   "structures": [

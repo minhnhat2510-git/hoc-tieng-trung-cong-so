@@ -399,425 +399,464 @@
       "id": "s-ats14b",
       "hanzi": "请问我怎么才能联系对方采购部的负责人？",
       "pinyin": "Qǐngwèn wǒ zěnme cái néng liánxì duìfāng cǎigòubù de fùzérén?",
-      "vi": "",
+      "vi": "Xin hỏi làm thế nào tôi mới liên hệ được với người phụ trách phòng thu mua của đối tác?",
       "hl": [
         "怎么才能联系"
       ],
       "word": "联系",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-1cu65ts",
       "hanzi": "方便留下您的联系方式吗？方便我们后续跟进该项目。",
       "pinyin": "Fāngbiàn liúxià nín de liánxì fāngshì ma? Fāngbiàn wǒmen hòuxù gēnjìn gāi xiàngmù.",
-      "vi": "",
+      "vi": "Anh có tiện để lại thông tin liên hệ không ạ? Để chúng tôi tiện theo dõi tiếp dự án này.",
       "hl": [
         "联系方式",
         "后续跟进"
       ],
       "word": "联系",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-ocxbj5",
       "hanzi": "我们需要保持联系，以便随时沟通原材料的质量问题。",
       "pinyin": "Wǒmen xūyào bǎochí liánxì, yǐbiàn suíshí gōutōng yuáncáiliào de zhìliàng wèntí.",
-      "vi": "",
+      "vi": "Chúng ta cần giữ liên lạc để có thể trao đổi vấn đề chất lượng nguyên liệu bất cứ lúc nào.",
       "hl": [
         "保持联系",
         "以便"
       ],
       "word": "联系",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-gxfnrh",
       "hanzi": "我已经联系上了对方项目的负责人，沟通了交期细节。",
       "pinyin": "Wǒ yǐjīng liánxì shang le duìfāng xiàngmù de fùzérén, gōutōng le jiāoqī xìjié.",
-      "vi": "",
+      "vi": "Tôi đã liên hệ được với người phụ trách dự án bên kia và trao đổi chi tiết về thời hạn giao hàng.",
       "hl": [
         "联系上",
         "负责人"
       ],
       "word": "负责人",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-kyn1xx",
       "hanzi": "这份报价单需要部门负责人签字确认后才能发出。",
       "pinyin": "Zhè fèn bàojiàdān xūyào bùmén fùzérén qiānzì quèrèn hòu cái néng fāchū.",
-      "vi": "",
+      "vi": "Báo giá này phải được người phụ trách bộ phận ký xác nhận thì mới gửi đi được.",
       "hl": [
         "部门负责人"
       ],
       "word": "负责人",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-q3n8rn",
       "hanzi": "生产负责人反馈，这批订单可以按约定的交期完成生产。",
       "pinyin": "Shēngchǎn fùzérén fǎnkuì, zhè pī dìngdān kěyǐ àn yuēdìng de jiāoqī wánchéng shēngchǎn.",
-      "vi": "",
+      "vi": "Người phụ trách sản xuất phản hồi rằng lô đơn hàng này có thể hoàn thành sản xuất đúng thời hạn đã hẹn.",
       "hl": [
         "负责人"
       ],
       "word": "负责人",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-ccw2dk",
       "hanzi": "我们已经和客户的采购负责人完成了初步对接。",
       "pinyin": "Wǒmen yǐjīng hé kèhù de cǎigòu fùzérén wánchéng le chūbù duìjiē.",
-      "vi": "",
+      "vi": "Chúng tôi đã kết nối làm việc bước đầu với người phụ trách thu mua của khách hàng.",
       "hl": [
         "完成了初步对接"
       ],
       "word": "对接",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-2kz2k3",
       "hanzi": "双方对接人员需要确认好下周当面拜访的行程安排。",
       "pinyin": "Shuāngfāng duìjiē rényuán xūyào quèrèn hǎo xiàzhōu dāngmiàn bàifǎng de xíngchéng ānpái.",
-      "vi": "",
+      "vi": "Nhân viên đầu mối của hai bên cần xác nhận lịch trình gặp mặt trực tiếp vào tuần sau.",
       "hl": [
         "对接人员"
       ],
       "word": "对接",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-1vonepc",
       "hanzi": "生产负责人已经和工厂完成了对接，明确了最终交期。",
       "pinyin": "Shēngchǎn fùzérén yǐjīng hé gōngchǎng wánchéng le duìjiē, míngquè le zuìzhōng jiāoqī.",
-      "vi": "",
+      "vi": "Người phụ trách sản xuất đã làm việc xong với nhà máy và chốt rõ thời hạn giao hàng cuối cùng.",
       "hl": [
         "完成了对接"
       ],
       "word": "对接",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-1nkjec0",
       "hanzi": "为了更好地服务客户，我们需要充分了解他们的要求。",
       "pinyin": "Wèile gèng hǎo de fúwù kèhù, wǒmen xūyào chōngfèn liǎojiě tāmen de yāoqiú.",
-      "vi": "",
+      "vi": "Để phục vụ khách hàng tốt hơn, chúng ta cần hiểu đầy đủ yêu cầu của họ.",
       "hl": [
         "充分了解"
       ],
       "word": "了解",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-yctje9",
       "hanzi": "我需要先了解这批订单的具体型号和规格，才能做报价。",
       "pinyin": "Wǒ xūyào xiān liǎojiě zhè pī dìngdān de jùtǐ xínghào hé guīgé, cái néng zuò bàojià.",
-      "vi": "",
+      "vi": "Tôi cần nắm rõ mã và quy cách cụ thể của lô đơn hàng này trước thì mới báo giá được.",
       "hl": [
         "了解"
       ],
       "word": "了解",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-ebd01p",
       "hanzi": "正式签合同前，双方都要充分了解所有合作条款的细节。",
       "pinyin": "Zhèngshì qiān hétong qián, shuāngfāng dōu yào chōngfèn liǎojiě suǒyǒu hézuò tiáokuǎn de xìjié.",
-      "vi": "",
+      "vi": "Trước khi chính thức ký hợp đồng, hai bên đều phải hiểu đầy đủ chi tiết của mọi điều khoản hợp tác.",
       "hl": [
         "充分了解"
       ],
       "word": "了解",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-19fhwf1",
       "hanzi": "感谢您给我们提供这次宝贵的合作机会。",
       "pinyin": "Gǎnxiè nín gěi wǒmen tígōng zhè cì bǎoguì de hézuò jīhuì.",
-      "vi": "",
+      "vi": "Cảm ơn anh đã cho chúng tôi cơ hội hợp tác quý báu lần này.",
       "hl": [
         "合作机会"
       ],
       "word": "合作",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-124xi02",
       "hanzi": "希望我们未来的合作能够取得共赢。",
       "pinyin": "Xīwàng wǒmen wèilái de hézuò nénggòu qǔdé gòngyíng.",
-      "vi": "",
+      "vi": "Hy vọng sự hợp tác của chúng ta trong tương lai sẽ cùng có lợi.",
       "hl": [
         "合作",
         "共赢"
       ],
       "word": "合作",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-62cs19",
       "hanzi": "双方已经签订了合作协议，下一步将正式进入生产阶段。",
       "pinyin": "Shuāngfāng yǐjīng qiāndìng le hézuò xiéyì, xià yí bù jiāng zhèngshì jìnrù shēngchǎn jiēduàn.",
-      "vi": "",
+      "vi": "Hai bên đã ký thỏa thuận hợp tác, bước tiếp theo sẽ chính thức vào giai đoạn sản xuất.",
       "hl": [
         "合作协议"
       ],
       "word": "合作",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-1tf1a86",
       "hanzi": "我想跟采购部张经理洽谈业务，介绍越南干果。",
       "pinyin": "Wǒ xiǎng gēn cǎigòubù Zhāng jīnglǐ qiàtán yèwù, jièshào Yuènán gānguǒ.",
-      "vi": "",
+      "vi": "Tôi muốn trao đổi hợp tác kinh doanh với giám đốc Trương của phòng thu mua, giới thiệu trái cây sấy Việt Nam.",
       "hl": [
         "洽谈业务"
       ],
       "word": "洽谈",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-tbdsju",
       "hanzi": "我们计划下个月去上海，与当地企业洽谈合作项目。",
       "pinyin": "Wǒmen jìhuà xià ge yuè qù Shànghǎi, yǔ dāngdì qǐyè qiàtán hézuò xiàngmù.",
-      "vi": "",
+      "vi": "Chúng tôi dự định tháng sau đi Thượng Hải để đàm phán dự án hợp tác với doanh nghiệp ở đó.",
       "hl": [
         "洽谈合作项目"
       ],
       "word": "洽谈",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-1hguzm6",
       "hanzi": "为了扩大海外市场，公司正在积极寻找新的合作伙伴并与他们洽谈。",
       "pinyin": "Wèile kuòdà hǎiwài shìchǎng, gōngsī zhèngzài jījí xúnzhǎo xīn de hézuò huǒbàn bìng yǔ tāmen qiàtán.",
-      "vi": "",
+      "vi": "Để mở rộng thị trường nước ngoài, công ty đang tích cực tìm kiếm đối tác mới và đàm phán với họ.",
       "hl": [
         "洽谈"
       ],
       "word": "洽谈",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-1amuxr4",
       "hanzi": "请问贵公司哪位同事负责采购大米？",
       "pinyin": "Qǐngwèn guì gōngsī nǎ wèi tóngshì fùzé cǎigòu dàmǐ?",
-      "vi": "",
+      "vi": "Xin hỏi bên quý công ty, đồng nghiệp nào phụ trách thu mua gạo ạ?",
       "hl": [
         "负责采购"
       ],
       "word": "采购",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-1t97jzf",
       "hanzi": "采购部门正在和几家供应商洽谈价格。",
       "pinyin": "Cǎigòu bùmén zhèngzài hé jǐ jiā gōngyìngshāng qiàtán jiàgé.",
-      "vi": "",
+      "vi": "Bộ phận thu mua đang đàm phán giá với vài nhà cung cấp.",
       "hl": [
         "采购部门"
       ],
       "word": "采购",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-1egzyck",
       "hanzi": "在选择供应商时，采购部门不仅要考虑价格，还要考虑产品质量、交货能力。",
       "pinyin": "Zài xuǎnzé gōngyìngshāng shí, cǎigòu bùmén bùjǐn yào kǎolǜ jiàgé, hái yào kǎolǜ chǎnpǐn zhìliàng, jiāohuò nénglì.",
-      "vi": "",
+      "vi": "Khi chọn nhà cung cấp, bộ phận thu mua không chỉ phải xét giá cả mà còn phải xét chất lượng sản phẩm và năng lực giao hàng.",
       "hl": [
         "采购部门"
       ],
       "word": "采购",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-1rd1h59",
       "hanzi": "我是销售经理阿明，主要负责中国市场。",
       "pinyin": "Wǒ shì xiāoshòu jīnglǐ Āmíng, zhǔyào fùzé Zhōngguó shìchǎng.",
-      "vi": "",
+      "vi": "Tôi là A Minh, giám đốc kinh doanh, chủ yếu phụ trách thị trường Trung Quốc.",
       "hl": [
         "销售经理"
       ],
       "word": "销售",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-bfcqai",
       "hanzi": "销售团队会根据客户的需求推荐合适的产品。",
       "pinyin": "Xiāoshòu tuánduì huì gēnjù kèhù de xūqiú tuījiàn héshì de chǎnpǐn.",
-      "vi": "",
+      "vi": "Đội ngũ bán hàng sẽ giới thiệu sản phẩm phù hợp theo nhu cầu của khách hàng.",
       "hl": [
         "销售团队"
       ],
       "word": "销售",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-d3vdgm",
       "hanzi": "由于原材料价格上涨，公司的销售价格也做了相应调整。",
       "pinyin": "Yóuyú yuáncáiliào jiàgé shàngzhǎng, gōngsī de xiāoshòu jiàgé yě zuò le xiāngyìng tiáozhěng.",
-      "vi": "",
+      "vi": "Do giá nguyên liệu tăng, giá bán của công ty cũng được điều chỉnh tương ứng.",
       "hl": [
         "销售价格"
       ],
       "word": "销售",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-1ije72o",
       "hanzi": "您好！请问哪位负责原材料采购？",
       "pinyin": "Nín hǎo! Qǐngwèn nǎ wèi fùzé yuáncáiliào cǎigòu?",
-      "vi": "",
+      "vi": "Xin chào! Xin hỏi ai phụ trách thu mua nguyên liệu ạ?",
       "hl": [
         "请问哪位负责"
       ],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     },
     {
       "id": "s-115kvfq",
       "hanzi": "您好！请问哪位负责服装代工与样品对接？",
       "pinyin": "Nín hǎo! Qǐngwèn nǎ wèi fùzé fúzhuāng dàigōng yǔ yàngpǐn duìjiē?",
-      "vi": "",
+      "vi": "Xin chào! Xin hỏi ai phụ trách gia công quần áo và làm việc về hàng mẫu ạ?",
       "hl": [
         "请问哪位负责"
       ],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     },
     {
       "id": "s-1hks5l7",
       "hanzi": "您好！请问哪位负责账款对账与发票开具？",
       "pinyin": "Nín hǎo! Qǐngwèn nǎ wèi fùzé zhàngkuǎn duìzhàng yǔ fāpiào kāijù?",
-      "vi": "",
+      "vi": "Xin chào! Xin hỏi ai phụ trách đối chiếu công nợ và xuất hóa đơn ạ?",
       "hl": [
         "请问哪位负责"
       ],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     },
     {
       "id": "s-dcb7nf",
       "hanzi": "您好！我是越南芒果干公司的阿明。请问贵公司哪位负责采购？",
       "pinyin": "Nín hǎo! Wǒ shì Yuènán mángguǒgān gōngsī de Āmíng. Qǐngwèn guì gōngsī nǎ wèi fùzé cǎigòu?",
-      "vi": "",
+      "vi": "Xin chào! Tôi là A Minh ở công ty xoài sấy Việt Nam. Xin hỏi bên quý công ty ai phụ trách thu mua ạ?",
       "hl": [
         "请问贵公司哪位负责采购？"
       ],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     },
     {
       "id": "s-1552wvk",
       "hanzi": "采购部的黄经理负责。",
       "pinyin": "Cǎigòubù de Huáng jīnglǐ fùzé.",
-      "vi": "",
+      "vi": "Giám đốc Hoàng của phòng thu mua phụ trách.",
       "hl": [],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     },
     {
       "id": "s-1orvkg",
       "hanzi": "好的，请问黄经理的分机号是多少？",
       "pinyin": "Hǎo de, qǐngwèn Huáng jīnglǐ de fēnjīhào shì duōshao?",
-      "vi": "",
+      "vi": "Vâng, xin hỏi số máy lẻ của giám đốc Hoàng là bao nhiêu ạ?",
       "hl": [
         "分机号"
       ],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     },
     {
       "id": "s-1wq3mbg",
       "hanzi": "麻烦您帮我转接一下采购部张经理的分机。",
       "pinyin": "Máfan nín bāng wǒ zhuǎnjiē yíxià cǎigòubù Zhāng jīnglǐ de fēnjī.",
-      "vi": "",
+      "vi": "Phiền chị nối giúp tôi đến máy lẻ của giám đốc Trương phòng thu mua.",
       "hl": [
         "麻烦您帮我转接一下"
       ],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     },
     {
       "id": "s-1r7z7w4",
       "hanzi": "麻烦您帮我转告张经理一声，越南龙升公司的阿美找他。",
       "pinyin": "Máfan nín bāng wǒ zhuǎngào Zhāng jīnglǐ yì shēng, Yuènán Lóngshēng gōngsī de Āměi zhǎo tā.",
-      "vi": "",
+      "vi": "Phiền chị nhắn giúp giám đốc Trương một tiếng, A Mỹ ở công ty Long Thăng Việt Nam tìm anh ấy.",
       "hl": [
         "麻烦您帮我转告",
         "一声"
       ],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     },
     {
       "id": "s-uc6q2c",
       "hanzi": "麻烦您帮我查一下销售部李经理的分机号是多少？",
       "pinyin": "Máfan nín bāng wǒ chá yíxià xiāoshòubù Lǐ jīnglǐ de fēnjīhào shì duōshao?",
-      "vi": "",
+      "vi": "Phiền chị tra giúp tôi số máy lẻ của giám đốc Lý phòng kinh doanh là bao nhiêu ạ?",
       "hl": [
         "麻烦您帮我查一下"
       ],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     },
     {
       "id": "s-3h6yg4",
       "hanzi": "麻烦您帮我转接一下采购部林经理的分机，谢谢！",
       "pinyin": "Máfan nín bāng wǒ zhuǎnjiē yíxià cǎigòubù Lín jīnglǐ de fēnjī, xièxie!",
-      "vi": "",
+      "vi": "Phiền chị nối giúp tôi đến máy lẻ của giám đốc Lâm phòng thu mua, cảm ơn chị!",
       "hl": [
         "麻烦您帮我转接一下"
       ],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     },
     {
       "id": "s-jswgjl",
       "hanzi": "好的，请稍等。……不好意思，林经理在开会。",
       "pinyin": "Hǎo de, qǐng shāo děng. …… Bù hǎoyìsi, Lín jīnglǐ zài kāihuì.",
-      "vi": "",
+      "vi": "Vâng, xin chờ một chút. … Xin lỗi, giám đốc Lâm đang họp.",
       "hl": [],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     },
     {
       "id": "s-yghmpj",
       "hanzi": "那麻烦您帮我转告他一声，越南纺织公司的阿兰来过电话。",
       "pinyin": "Nà máfan nín bāng wǒ zhuǎngào tā yì shēng, Yuènán fǎngzhī gōngsī de Ālán lái guo diànhuà.",
-      "vi": "",
+      "vi": "Vậy phiền chị nhắn giúp anh ấy một tiếng, A Lan ở công ty dệt may Việt Nam đã gọi đến.",
       "hl": [
         "麻烦您帮我转告他一声"
       ],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     },
     {
       "id": "s-1395vud",
       "hanzi": "您好，请问哪位负责贵公司的采购业务？",
       "pinyin": "Nín hǎo, qǐngwèn nǎ wèi fùzé guì gōngsī de cǎigòu yèwù?",
-      "vi": "",
+      "vi": "Xin chào, xin hỏi ai phụ trách mảng thu mua của quý công ty ạ?",
       "hl": [],
       "word": null,
-      "group": "Thẻ thực hành (slide 练习卡（一）· 用本课句型完成小任务)"
+      "group": "Thẻ thực hành (slide 练习卡（一）· 用本课句型完成小任务)",
+      "viBy": "claude"
     },
     {
       "id": "s-sq90fj",
       "hanzi": "请问黄经理的分机号是多少？麻烦您帮我转接一下。",
       "pinyin": "Qǐngwèn Huáng jīnglǐ de fēnjīhào shì duōshao? Máfan nín bāng wǒ zhuǎnjiē yíxià.",
-      "vi": "",
+      "vi": "Xin hỏi số máy lẻ của giám đốc Hoàng là bao nhiêu ạ? Phiền chị nối máy giúp tôi.",
       "hl": [],
       "word": null,
-      "group": "Thẻ thực hành (slide 练习卡（一）· 用本课句型完成小任务)"
+      "group": "Thẻ thực hành (slide 练习卡（一）· 用本课句型完成小任务)",
+      "viBy": "claude"
     },
     {
       "id": "s-vgsrce",
       "hanzi": "免贵姓……，我是……公司的……。",
       "pinyin": "Miǎn guì xìng……, wǒ shì…… gōngsī de…….",
-      "vi": "",
+      "vi": "Tôi họ …, tôi là … ở công ty ….",
       "hl": [],
       "word": null,
-      "group": "Thẻ thực hành (slide 练习卡（一）· 用本课句型完成小任务)"
+      "group": "Thẻ thực hành (slide 练习卡（一）· 用本课句型完成小任务)",
+      "viBy": "claude"
     }
   ],
   "structures": [

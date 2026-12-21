@@ -128,12 +128,12 @@ function WordDetail({ w, onBack }: { w: Word; onBack: () => void }) {
   )
 }
 
-function SentenceItem({ x, hl }: { x: { id: string; hanzi: string; pinyin: string; vi: string; hl: string[] }; hl?: string[] }) {
+function SentenceItem({ x, hl }: { x: { id: string; hanzi: string; pinyin: string; vi: string; viBy?: string; hl: string[] }; hl?: string[] }) {
   return (
     <div class="sent">
       <div class="sent-hz" onClick={() => speak(x.hanzi)}><Hl text={x.hanzi} hl={hl ?? x.hl} /></div>
       <Py text={x.pinyin} />
-      {x.vi && <div class="vi-sm">{x.vi}</div>}
+      {x.vi && <div class="vi-sm">{x.vi}{x.viBy && <span class="vi-by"> · Claude dịch</span>}</div>}
       <div class="sent-actions"><Speak text={x.hanzi} small /><FlagButton id={x.id} label={x.hanzi} /></div>
     </div>
   )

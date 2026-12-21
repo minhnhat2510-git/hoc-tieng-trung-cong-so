@@ -1,7 +1,7 @@
 import { useMemo } from 'preact/hooks'
 import type { Card } from '../types'
 import { buildToday, stats, streak } from '../srs'
-import { dayLog, useStore } from '../store'
+import { dayLog, dayTotal, useStore } from '../store'
 import { Header } from '../ui'
 import { sessions, sessionLabel } from '../data'
 
@@ -37,7 +37,7 @@ export function Today({ start, openSession, goSettings }: { start: (cards: Card[
           <div class="today-nums">
             <div><b class="n-due">{due.length}</b><span>cần ôn</span></div>
             <div><b class="n-new">{fresh.length}</b><span>thẻ mới</span></div>
-            <div><b>{log.new + log.rev + (log.newSent ?? 0)}</b><span>đã làm hôm nay</span></div>
+            <div><b>{dayTotal(log)}</b><span>đã làm hôm nay</span></div>
           </div>
           {total > 0 ? (
             <button class="btn primary wide big" onClick={() => start(mixed())}>Bắt đầu ôn ({total})</button>

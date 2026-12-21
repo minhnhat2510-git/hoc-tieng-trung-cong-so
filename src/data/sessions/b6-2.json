@@ -583,23 +583,25 @@
       "id": "s-17stj3y",
       "hanzi": "你们大锅的产品目录能发给我看看吗？",
       "pinyin": "Nǐmen dàguō de chǎnpǐn mùlù néng fā gěi wǒ kànkan ma?",
-      "vi": "",
+      "vi": "Bạn gửi cho tôi xem catalogue sản phẩm nồi lớn của bên bạn được không?",
       "hl": [
         "发给我"
       ],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     },
     {
       "id": "s-1g92uao",
       "hanzi": "没问题，我五分钟以内把产品目录发到您的邮箱，发完在微信上提醒您查收。",
       "pinyin": "Méi wèntí, wǒ wǔ fēnzhōng yǐnèi bǎ chǎnpǐn mùlù fā dào nín de yóuxiāng, fāwán zài Wēixìn shang tíxǐng nín cháshōu.",
-      "vi": "",
+      "vi": "Không vấn đề gì, trong vòng năm phút tôi sẽ gửi catalogue sản phẩm vào email của anh, gửi xong sẽ nhắc anh kiểm tra qua WeChat.",
       "hl": [
         "把产品目录发到您的邮箱"
       ],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     },
     {
       "id": "s-eh330z",
@@ -685,101 +687,110 @@
       "id": "s-1dwqjhg",
       "hanzi": "请问您收到邮件了吗？",
       "pinyin": "Qǐngwèn nín shōudào yóujiàn le ma?",
-      "vi": "",
+      "vi": "Xin hỏi anh đã nhận được email chưa ạ?",
       "hl": [
         "收到"
       ],
       "word": null,
-      "group": "Bài tập nhỏ 小练习 (xiǎo liànxí)"
+      "group": "Bài tập nhỏ 小练习 (xiǎo liànxí)",
+      "viBy": "claude"
     },
     {
       "id": "s-1b36uty",
       "hanzi": "报价单在附件里。",
       "pinyin": "Bàojiàdān zài fùjiàn li.",
-      "vi": "",
+      "vi": "Báo giá ở trong file đính kèm.",
       "hl": [
         "附件"
       ],
       "word": null,
-      "group": "Bài tập nhỏ 小练习 (xiǎo liànxí)"
+      "group": "Bài tập nhỏ 小练习 (xiǎo liànxí)",
+      "viBy": "claude"
     },
     {
       "id": "s-1yqdwxm",
       "hanzi": "请发送资料，同时抄送给黄经理。",
       "pinyin": "Qǐng fāsòng zīliào, tóngshí chāosòng gěi Huáng jīnglǐ.",
-      "vi": "",
+      "vi": "Vui lòng gửi tài liệu, đồng thời CC cho giám đốc Hoàng.",
       "hl": [
         "发送",
         "抄送"
       ],
       "word": null,
-      "group": "Bài tập nhỏ 小练习 (xiǎo liànxí)"
+      "group": "Bài tập nhỏ 小练习 (xiǎo liànxí)",
+      "viBy": "claude"
     },
     {
       "id": "s-1jyaaki",
       "hanzi": "报价单已经发了，请查收。",
       "pinyin": "Bàojiàdān yǐjīng fā le, qǐng cháshōu.",
-      "vi": "",
+      "vi": "Báo giá đã gửi rồi, mời anh kiểm tra.",
       "hl": [
         "查收"
       ],
       "word": null,
-      "group": "Bài tập nhỏ 小练习 (xiǎo liànxí)"
+      "group": "Bài tập nhỏ 小练习 (xiǎo liànxí)",
+      "viBy": "claude"
     },
     {
       "id": "s-1c4s3rh",
       "hanzi": "请提醒我明天发邮件。",
       "pinyin": "Qǐng tíxǐng wǒ míngtiān fā yóujiàn.",
-      "vi": "",
+      "vi": "Xin nhắc tôi ngày mai gửi email.",
       "hl": [
         "提醒"
       ],
       "word": null,
-      "group": "Bài tập nhỏ 小练习 (xiǎo liànxí)"
+      "group": "Bài tập nhỏ 小练习 (xiǎo liànxí)",
+      "viBy": "claude"
     },
     {
       "id": "s-7ed4ju",
       "hanzi": "我们会和客户保持联系。",
       "pinyin": "Wǒmen huì hé kèhù bǎochí liánxì.",
-      "vi": "",
+      "vi": "Chúng tôi sẽ giữ liên lạc với khách hàng.",
       "hl": [
         "保持"
       ],
       "word": null,
-      "group": "Bài tập nhỏ 小练习 (xiǎo liànxí)"
+      "group": "Bài tập nhỏ 小练习 (xiǎo liànxí)",
+      "viBy": "claude"
     },
     {
       "id": "s-4b48zy",
       "hanzi": "名片右下角印有公司官微的微信二维码。",
       "pinyin": "Míngpiàn yòuxiàjiǎo yìnyǒu gōngsī guānwēi de Wēixìn èrwéimǎ.",
-      "vi": "",
+      "vi": "Góc dưới bên phải danh thiếp có in mã QR WeChat chính thức của công ty.",
       "hl": [
         "二维码"
       ],
       "word": null,
-      "group": "Trò chơi điền từ 游戏 · 抢答 (yóuxì · qiǎngdá)"
+      "group": "Trò chơi điền từ 游戏 · 抢答 (yóuxì · qiǎngdá)",
+      "viBy": "claude"
     },
     {
       "id": "s-aejwni",
       "hanzi": "我会把修改后的报价单发到您的邮箱。",
       "pinyin": "Wǒ huì bǎ xiūgǎi hòu de bàojiàdān fā dào nín de yóuxiāng.",
-      "vi": "",
+      "vi": "Tôi sẽ gửi báo giá đã sửa vào email của anh.",
       "hl": [
         "邮箱"
       ],
       "word": null,
-      "group": "Trò chơi điền từ 游戏 · 抢答 (yóuxì · qiǎngdá)"
+      "group": "Trò chơi điền từ 游戏 · 抢答 (yóuxì · qiǎngdá)",
+      "viBy": "claude"
     },
     {
       "id": "s-gvkufx",
       "hanzi": "初次见面时，双方互相交换名片是基本的商务礼仪。",
       "pinyin": "Chūcì jiànmiàn shí, shuāngfāng hùxiāng jiāohuàn míngpiàn shì jīběn de shāngwù lǐyí.",
-      "vi": "",
+      "vi": "Khi gặp nhau lần đầu, hai bên trao đổi danh thiếp là phép lịch sự cơ bản trong kinh doanh.",
       "hl": [
         "名片"
       ],
       "word": null,
-      "group": "Trò chơi điền từ 游戏 · 抢答 (yóuxì · qiǎngdá)"
+      "group": "Trò chơi điền từ 游戏 · 抢答 (yóuxì · qiǎngdá)",
+      "viBy": "claude"
     }
   ],
   "structures": [

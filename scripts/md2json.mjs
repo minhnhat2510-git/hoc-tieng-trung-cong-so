@@ -3,6 +3,7 @@
 // Mặc định không ghi đè file JSON đã có (vì có thể đã sửa tay). Dùng --force để tạo lại.
 import fs from 'node:fs'
 import path from 'node:path'
+import { applyVi } from './apply-vi.mjs'
 
 const args = process.argv.slice(2)
 const force = args.includes('--force')
@@ -325,3 +326,4 @@ for (const s of parsed) {
   fs.writeFileSync(out, JSON.stringify(s, null, 2) + '\n')
   console.log(`${s.id} ${s.date}  từ:${s.vocab.length} mở rộng:${s.extra.length} câu:${s.sentences.length} cấu trúc:${s.structures.length} mẫu:${s.patterns.length} ghi chú:${s.notes.length} so sánh:${s.comparisons.length} hội thoại:${s.dialogues.map((d) => d.lines.length).join('/')}`)
 }
+applyVi() // bổ sung nghĩa cho câu mà bản tóm tắt không ghi nghĩa

@@ -739,13 +739,14 @@
       "id": "s-adr52x",
       "hanzi": "我们是一家成立于……、主营……的公司。",
       "pinyin": "Wǒmen shì yì jiā chénglì yú …, zhǔyíng … de gōngsī.",
-      "vi": "",
+      "vi": "Chúng tôi là một công ty thành lập năm …, chuyên kinh doanh ….",
       "hl": [
         "成立于",
         "主营"
       ],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     },
     {
       "id": "s-3fr9xa",

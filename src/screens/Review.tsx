@@ -1,8 +1,9 @@
-import { useEffect, useState } from 'preact/hooks'
+import { useEffect, useLayoutEffect, useState } from 'preact/hooks'
 import type { Card, Word } from '../types'
 import { examplesFor, sessionById, sessionLabel, wordByKey } from '../data'
-import { type Grade, previewLabel, schedule } from '../srs'
+import { fromFeedback, type Grade, previewLabel, schedule } from '../srs'
 import { setState, today, useStore } from '../store'
+import { clearReview, type SavedReview, saveReview } from '../session'
 import { speak } from '../tts'
 import { FlagButton, Header, Hl, Speak } from '../ui'
 import { type Attempt, askClaude, mineFor, recordAttempt, suggestGrade } from '../attempts'
@@ -13,20 +14,27 @@ interface Props {
   /** true: ghi vào lịch SRS. false: học tự do. */
   srs: boolean
   title: string
+  /** Buổi ôn đang dở được mở lại */
+  resume?: SavedReview
   onDone: () => void
 }
 
-export function Review({ cards, srs, title, onDone }: Props) {
+export function Review({ cards, srs, title, resume, onDone }: Props) {
   const st = useStore()
   const [queue, setQueue] = useState<Card[]>(cards)
-  const [shown, setShown] = useState(false)
-  const [hint, setHint] = useState(false)
-  const [done, setDone] = useState(0)
-  const [again, setAgain] = useState(0)
-  const [input, setInput] = useState('')
-  const [attemptId, setAttemptId] = useState<string | null>(null)
+  const [shown, setShown] = useState(resume?.shown ?? false)
+  const [hint, setHint] = useState(resume?.hint ?? false)
+  const [done, setDone] = useState(resume?.done ?? 0)
+  const [again, setAgain] = useState(resume?.again ?? 0)
+  const [input, setInput] = useState(resume?.input ?? '')
+  const [attemptId, setAttemptId] = useState<string | null>(resume?.attemptId ?? null)
   const [copyNote, setCopyNote] = useState('')
   const card = queue[0]
+
+  useLayoutEffect(() => {
+    if (queue.length) saveReview({ title, srs, queue, shown, hint, done, again, input, attemptId })
+    else clearReview()
+  }, [queue, shown, hint, done, again, input, attemptId])
 
   useEffect(() => {
     if (card && st.settings.autoSpeak && card.kind === 'rec') speak(card.word.hanzi)
@@ -82,7 +90,7 @@ export function Review({ cards, srs, title, onDone }: Props) {
         const day = today()
         const old = s.cards[card.id]
         const log = (s.log[day] ??= { new: 0, rev: 0 })
-        if (!old) { if (card.kind === 'sent') log.newSent = (log.newSent ?? 0) + 1; else log.new++ }
+        if (!old) { if (fromFeedback(card)) log.newCum = (log.newCum ?? 0) + 1; else if (card.kind === 'sent') log.newSent = (log.newSent ?? 0) + 1; else log.new++ }
         else if (old.last < day || old.reps > 0) log.rev++
         s.cards[card.id] = schedule(old, g, day)
       })
@@ -238,6 +246,7 @@ function SentenceCard({ card, shown, hint, onHint, input, setInput, attempt, cop
             </>
           )}
           {attempt && <AttemptView a={attempt} note0={copyNote} />}
+          {x.viBy && <div class="vi-by">Câu tiếng Việt do Claude dịch bổ sung</div>}
           <div class="card-foot"><FlagButton id={x.id} label={`${x.hanzi} – ${x.vi}`} /></div>
         </div>
       )}

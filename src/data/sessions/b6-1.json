@@ -308,24 +308,26 @@
       "id": "s-16k6mmr",
       "hanzi": "请您留下联系方式。",
       "pinyin": "Qǐng nín liúxià liánxì fāngshì.",
-      "vi": "",
+      "vi": "Mời anh để lại thông tin liên hệ.",
       "hl": [
         "留下联系方式"
       ],
       "word": "联系方式",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-j70so9",
       "hanzi": "这是我的联系方式，有任何问题都可以联系我。",
       "pinyin": "Zhè shì wǒ de liánxì fāngshì, yǒu rènhé wèntí dōu kěyǐ liánxì wǒ.",
-      "vi": "",
+      "vi": "Đây là thông tin liên hệ của tôi, có bất cứ vấn đề gì anh đều có thể liên hệ với tôi.",
       "hl": [
         "联系方式",
         "有任何问题都可以联系我"
       ],
       "word": "联系方式",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-1tlum4t",
@@ -342,35 +344,38 @@
       "id": "s-1igr37f",
       "hanzi": "我们可以加个微信，方便以后联系。",
       "pinyin": "Wǒmen kěyǐ jiā ge Wēixìn, fāngbiàn yǐhòu liánxì.",
-      "vi": "",
+      "vi": "Chúng ta có thể kết bạn WeChat để sau này tiện liên hệ.",
       "hl": [
         "加个微信"
       ],
       "word": "微信",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-1noqjft",
       "hanzi": "您可以通过微信跟我联系，有问题随时可以问我。",
       "pinyin": "Nín kěyǐ tōngguò Wēixìn gēn wǒ liánxì, yǒu wèntí suíshí kěyǐ wèn wǒ.",
-      "vi": "",
+      "vi": "Anh có thể liên hệ với tôi qua WeChat, có vấn đề gì cứ hỏi tôi bất cứ lúc nào.",
       "hl": [
         "通过微信",
         "随时"
       ],
       "word": "微信",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-7id1zy",
       "hanzi": "如果您方便的话，我们可以加个微信，方便以后联系。",
       "pinyin": "Rúguǒ nín fāngbiàn dehuà, wǒmen kěyǐ jiā ge Wēixìn, fāngbiàn yǐhòu liánxì.",
-      "vi": "",
+      "vi": "Nếu anh tiện thì chúng ta có thể kết bạn WeChat, để sau này tiện liên hệ.",
       "hl": [
         "如果您方便的话"
       ],
       "word": "微信",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-1ic76vl",
@@ -388,23 +393,25 @@
       "id": "s-1won7a2",
       "hanzi": "问：您的邮箱是什么？",
       "pinyin": "Wèn: nín de yóuxiāng shì shénme?",
-      "vi": "",
+      "vi": "Hỏi: Email của anh là gì ạ?",
       "hl": [
         "邮箱"
       ],
       "word": "邮箱",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-1uzhxv4",
-      "hanzi": "我们一般使用企业邮箱联系客户，请您把报价单寄到这个邮箱zhang\\_trade165@company.com，谢谢。",
+      "hanzi": "我们一般使用企业邮箱联系客户，请您把报价单寄到这个邮箱zhang_trade165@company.com，谢谢。",
       "pinyin": "Wǒmen yìbān shǐyòng qǐyè yóuxiāng liánxì kèhù, qǐng nín bǎ bàojiàdān jì dào zhège yóuxiāng zhang xiàhuàxiàn trade yāo liù wǔ àitè company diǎn com, xièxie.",
-      "vi": "",
+      "vi": "Chúng tôi thường dùng email doanh nghiệp để liên hệ với khách hàng, mời anh gửi báo giá đến email zhang_trade165@company.com, cảm ơn.",
       "hl": [
         "企业邮箱"
       ],
       "word": "邮箱",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-gvkufx",
@@ -422,72 +429,78 @@
       "id": "s-1maxqpf",
       "hanzi": "您扫一下我名片上的二维码就可以添加好友了。",
       "pinyin": "Nín sǎo yíxià wǒ míngpiàn shang de èrwéimǎ jiù kěyǐ tiānjiā hǎoyǒu le.",
-      "vi": "",
+      "vi": "Anh quét mã QR trên danh thiếp của tôi là có thể kết bạn.",
       "hl": [
         "扫一下",
         "添加好友"
       ],
       "word": "名片",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-11354a9",
       "hanzi": "你可以随时修改电子名片上的职位或电话，非常方便。",
       "pinyin": "Nǐ kěyǐ suíshí xiūgǎi diànzǐ míngpiàn shang de zhíwèi huò diànhuà, fēicháng fāngbiàn.",
-      "vi": "",
+      "vi": "Bạn có thể sửa chức vụ hoặc số điện thoại trên danh thiếp điện tử bất cứ lúc nào, rất tiện.",
       "hl": [
         "修改",
         "职位"
       ],
       "word": "名片",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-rftv69",
       "hanzi": "我可以添加一下您的微信吗？以后报价和产品信息我会发给您。",
       "pinyin": "Wǒ kěyǐ tiānjiā yíxià nín de Wēixìn ma? Yǐhòu bàojià hé chǎnpǐn xìnxī wǒ huì fā gěi nín.",
-      "vi": "",
+      "vi": "Tôi có thể kết bạn WeChat với anh không ạ? Sau này tôi sẽ gửi báo giá và thông tin sản phẩm cho anh.",
       "hl": [
         "添加一下您的微信"
       ],
       "word": "添加",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-cfrv6d",
       "hanzi": "为了方便后续合作，我们添加好友好吗？有新的消息我们会及时通知您。",
       "pinyin": "Wèile fāngbiàn hòuxù hézuò, wǒmen tiānjiā hǎoyǒu hǎo ma? Yǒu xīn de xiāoxi wǒmen huì jíshí tōngzhī nín.",
-      "vi": "",
+      "vi": "Để tiện hợp tác sau này, chúng ta kết bạn nhé? Có tin mới chúng tôi sẽ báo kịp thời cho anh.",
       "hl": [
         "为了方便后续合作",
         "及时通知您"
       ],
       "word": "添加",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-zn708q",
       "hanzi": "如果您觉得这个产品符合您的需求，方便的话您添加一下我的微信，我们可以进一步谈谈合作。",
       "pinyin": "Rúguǒ nín juéde zhège chǎnpǐn fúhé nín de xūqiú, fāngbiàn dehuà nín tiānjiā yíxià wǒ de Wēixìn, wǒmen kěyǐ jìn yí bù tántan hézuò.",
-      "vi": "",
+      "vi": "Nếu anh thấy sản phẩm này phù hợp với nhu cầu của mình, khi tiện anh thêm WeChat của tôi nhé, chúng ta có thể trao đổi thêm về hợp tác.",
       "hl": [
         "符合您的需求",
         "进一步谈谈合作"
       ],
       "word": "添加",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-13t3svx",
       "hanzi": "请您扫描二维码添加我的工作微信。",
       "pinyin": "Qǐng nín sǎomiáo èrwéimǎ tiānjiā wǒ de gōngzuò Wēixìn.",
-      "vi": "",
+      "vi": "Mời anh quét mã QR để thêm WeChat công việc của tôi.",
       "hl": [
         "扫描二维码",
         "工作微信"
       ],
       "word": "二维码",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-4b48zy",
@@ -516,84 +529,91 @@
       "id": "s-supl03",
       "hanzi": "为了方便后续沟通，方便加一下您的微信吗？",
       "pinyin": "Wèile fāngbiàn hòuxù gōutōng, fāngbiàn jiā yíxià nín de Wēixìn ma?",
-      "vi": "",
+      "vi": "Để tiện trao đổi sau này, tôi thêm WeChat của anh có tiện không ạ?",
       "hl": [
         "方便加一下您的微信吗？"
       ],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     },
     {
       "id": "s-1w9p8zb",
       "hanzi": "如果您对我们的产品感兴趣，方便留下您的联系方式吗？我们会尽快给您发送详细资料。",
       "pinyin": "Rúguǒ nín duì wǒmen de chǎnpǐn gǎn xìngqù, fāngbiàn liúxià nín de liánxì fāngshì ma? Wǒmen huì jǐnkuài gěi nín fāsòng xiángxì zīliào.",
-      "vi": "",
+      "vi": "Nếu anh quan tâm đến sản phẩm của chúng tôi, anh có tiện để lại thông tin liên hệ không ạ? Chúng tôi sẽ gửi tài liệu chi tiết cho anh sớm nhất có thể.",
       "hl": [
         "方便留下您的联系方式吗？"
       ],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     },
     {
       "id": "s-zb4s59",
       "hanzi": "如果您有合作的意向，方便留一下您的联系方式吗？我们之后可以进一步讨论合作细节。",
       "pinyin": "Rúguǒ nín yǒu hézuò de yìxiàng, fāngbiàn liú yíxià nín de liánxì fāngshì ma? Wǒmen zhīhòu kěyǐ jìn yí bù tǎolùn hézuò xìjié.",
-      "vi": "",
+      "vi": "Nếu anh có ý định hợp tác, anh có tiện để lại thông tin liên hệ không ạ? Sau này chúng ta có thể bàn thêm về chi tiết hợp tác.",
       "hl": [
         "方便留一下您的联系方式吗？"
       ],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     },
     {
       "id": "s-1ak624j",
       "hanzi": "为了方便发报价单，方便加一下您的微信吗？",
       "pinyin": "Wèile fāngbiàn fā bàojiàdān, fāngbiàn jiā yíxià nín de Wēixìn ma?",
-      "vi": "",
+      "vi": "Để tiện gửi báo giá, tôi thêm WeChat của anh có tiện không ạ?",
       "hl": [
         "方便加一下您的微信吗？"
       ],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     },
     {
       "id": "s-2qkv6e",
       "hanzi": "可以，我的微信号是LGX2026。",
       "pinyin": "Kěyǐ, wǒ de Wēixìnhào shì L-G-X èr líng èr liù.",
-      "vi": "",
+      "vi": "Được, ID WeChat của tôi là LGX2026.",
       "hl": [],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     },
     {
       "id": "s-dkg13c",
       "hanzi": "好的，L-G-X-2026，对吗？我马上加您。",
       "pinyin": "Hǎo de, L-G-X èr líng èr liù, duì ma? Wǒ mǎshàng jiā nín.",
-      "vi": "",
+      "vi": "Vâng, L-G-X-2026, đúng không ạ? Tôi thêm anh ngay.",
       "hl": [
         "对吗？"
       ],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     },
     {
       "id": "s-1u3tvtp",
-      "hanzi": "zhang\\_trade@163.com → 读作：zhang 下划线 trade 艾特 163 点 com。",
+      "hanzi": "zhang_trade@163.com → 读作：zhang 下划线 trade 艾特 163 点 com。",
       "pinyin": "Dúzuò: zhang xiàhuàxiàn trade àitè yāo liù sān diǎn com.",
-      "vi": "",
+      "vi": "Cách đọc email zhang_trade@163.com bằng tiếng Trung.",
       "hl": [
         "下划线",
         "艾特",
         "点"
       ],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     },
     {
       "id": "s-1cc4bqo",
-      "hanzi": "linh-export\\_2026@gmail.com → 读作：linh 杠 export 下划线 2026 艾特 gmail 点 com。",
+      "hanzi": "linh-export_2026@gmail.com → 读作：linh 杠 export 下划线 2026 艾特 gmail 点 com。",
       "pinyin": "Dúzuò: linh gàng export xiàhuàxiàn èr líng èr liù àitè gmail diǎn com.",
-      "vi": "",
+      "vi": "Cách đọc email linh-export_2026@gmail.com bằng tiếng Trung.",
       "hl": [
         "杠",
         "下划线",
@@ -601,26 +621,28 @@
         "点"
       ],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     },
     {
       "id": "s-ja8mxb",
       "hanzi": "abc.sales@company.cn → 读作：abc 点 sales 艾特 company 点 cn。",
       "pinyin": "Dúzuò: abc diǎn sales àitè company diǎn cn.",
-      "vi": "",
+      "vi": "Cách đọc email abc.sales@company.cn bằng tiếng Trung.",
       "hl": [
         "点",
         "艾特",
         "点"
       ],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     },
     {
       "id": "s-u0ozo1",
       "hanzi": "我的邮箱是 caigou 点 dept 下划线 2026 艾特 shunfeng 点 cn。",
       "pinyin": "Wǒ de yóuxiāng shì caigou diǎn dept xiàhuàxiàn èr líng èr liù àitè shunfeng diǎn cn.",
-      "vi": "",
+      "vi": "Email của tôi là caigou chấm dept gạch dưới 2026 a còng shunfeng chấm cn.",
       "hl": [
         "点",
         "下划线",
@@ -628,46 +650,51 @@
         "点"
       ],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     },
     {
       "id": "s-4aczcp",
-      "hanzi": "我再读一遍：caigou.dept\\_2026@shunfeng.cn，对吗？",
+      "hanzi": "我再读一遍：caigou.dept_2026@shunfeng.cn，对吗？",
       "pinyin": "Wǒ zài dú yí biàn: caigou diǎn dept xiàhuàxiàn èr líng èr liù àitè shunfeng diǎn cn, duì ma?",
-      "vi": "",
+      "vi": "Tôi đọc lại một lần nữa: caigou.dept_2026@shunfeng.cn, đúng không ạ?",
       "hl": [
         "我再读一遍",
         "对吗？"
       ],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     },
     {
       "id": "s-1kkb7uy",
       "hanzi": "对，没错。",
       "pinyin": "Duì, méi cuò.",
-      "vi": "",
+      "vi": "Đúng, không sai.",
       "hl": [],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     },
     {
       "id": "s-18sc5yc",
-      "hanzi": "邮箱：zhang\\_trade@163.com",
+      "hanzi": "邮箱：zhang_trade@163.com",
       "pinyin": "Yóuxiāng: zhang xiàhuàxiàn trade àitè yāo liù sān diǎn com",
-      "vi": "",
+      "vi": "Email: zhang_trade@163.com",
       "hl": [],
       "word": null,
-      "group": "Khởi động (slide 热身 · 10秒挑战：用中文读邮箱)"
+      "group": "Khởi động (slide 热身 · 10秒挑战：用中文读邮箱)",
+      "viBy": "claude"
     },
     {
       "id": "s-e9nltd",
       "hanzi": "任务：开麦用中文读出这个邮箱，10秒内完成，不能停顿，也不能用英语读\"at\"\"dot\"。",
       "pinyin": "Rènwu: kāimài yòng Zhōngwén dúchū zhège yóuxiāng, shí miǎo nèi wánchéng, bù néng tíngdùn, yě bù néng yòng Yīngyǔ dú \"at\" \"dot\".",
-      "vi": "",
+      "vi": "Nhiệm vụ: bật mic đọc email này bằng tiếng Trung, xong trong 10 giây, không được ngắt quãng, cũng không được đọc \"at\", \"dot\" bằng tiếng Anh.",
       "hl": [],
       "word": null,
-      "group": "Khởi động (slide 热身 · 10秒挑战：用中文读邮箱)"
+      "group": "Khởi động (slide 热身 · 10秒挑战：用中文读邮箱)",
+      "viBy": "claude"
     },
     {
       "id": "s-1l97qhr",
@@ -684,45 +711,49 @@
       "id": "s-1ct93ep",
       "hanzi": "请告诉我您的邮箱地址。",
       "pinyin": "Qǐng gàosu wǒ nín de yóuxiāng dìzhǐ.",
-      "vi": "",
+      "vi": "Xin cho tôi biết địa chỉ email của anh.",
       "hl": [
         "邮箱"
       ],
       "word": null,
-      "group": "Bài tập nhỏ 小练习 (xiǎo liànxí): điền từ"
+      "group": "Bài tập nhỏ 小练习 (xiǎo liànxí): điền từ",
+      "viBy": "claude"
     },
     {
       "id": "s-m337pq",
       "hanzi": "这是我的名片。",
       "pinyin": "Zhè shì wǒ de míngpiàn.",
-      "vi": "",
+      "vi": "Đây là danh thiếp của tôi.",
       "hl": [
         "名片"
       ],
       "word": null,
-      "group": "Bài tập nhỏ 小练习 (xiǎo liànxí): điền từ"
+      "group": "Bài tập nhỏ 小练习 (xiǎo liànxí): điền từ",
+      "viBy": "claude"
     },
     {
       "id": "s-16xluge",
       "hanzi": "我可以添加您的微信吗？",
       "pinyin": "Wǒ kěyǐ tiānjiā nín de Wēixìn ma?",
-      "vi": "",
+      "vi": "Tôi có thể thêm WeChat của anh không ạ?",
       "hl": [
         "添加"
       ],
       "word": null,
-      "group": "Bài tập nhỏ 小练习 (xiǎo liànxí): điền từ"
+      "group": "Bài tập nhỏ 小练习 (xiǎo liànxí): điền từ",
+      "viBy": "claude"
     },
     {
       "id": "s-16qil4m",
       "hanzi": "请您扫描这个二维码。",
       "pinyin": "Qǐng nín sǎomiáo zhège èrwéimǎ.",
-      "vi": "",
+      "vi": "Mời anh quét mã QR này.",
       "hl": [
         "二维码"
       ],
       "word": null,
-      "group": "Bài tập nhỏ 小练习 (xiǎo liànxí): điền từ"
+      "group": "Bài tập nhỏ 小练习 (xiǎo liànxí): điền từ",
+      "viBy": "claude"
     },
     {
       "id": "s-1yhrsz",

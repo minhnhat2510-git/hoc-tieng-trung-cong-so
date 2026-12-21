@@ -518,371 +518,404 @@
       "id": "s-1568841",
       "hanzi": "请不要挂电话，我现在帮您转接相关负责人。",
       "pinyin": "Qǐng búyào guà diànhuà, wǒ xiànzài bāng nín zhuǎnjiē xiāngguān fùzérén.",
-      "vi": "",
+      "vi": "Xin đừng cúp máy, tôi nối máy đến người phụ trách liên quan cho anh ngay bây giờ.",
       "hl": [
         "转接相关负责人"
       ],
       "word": "转接",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-ljbwyg",
       "hanzi": "请稍等，我马上为您转接分机808。",
       "pinyin": "Qǐng shāo děng, wǒ mǎshàng wèi nín zhuǎnjiē fēnjī bā líng bā.",
-      "vi": "",
+      "vi": "Xin chờ một chút, tôi nối ngay đến máy lẻ 808 cho anh.",
       "hl": [
         "转接分机"
       ],
       "word": "转接",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-1pzu35u",
       "hanzi": "如果您不确定应该联系哪个部门，可以先联系前台，由他们帮您转接。",
       "pinyin": "Rúguǒ nín bú quèdìng yīnggāi liánxì nǎge bùmén, kěyǐ xiān liánxì qiántái, yóu tāmen bāng nín zhuǎnjiē.",
-      "vi": "",
+      "vi": "Nếu anh không chắc nên liên hệ bộ phận nào, anh có thể liên hệ lễ tân trước để họ nối máy giúp.",
       "hl": [
         "由他们帮您转接"
       ],
       "word": "转接",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-ih6yet",
       "hanzi": "如果张经理现在不方便，请他方便时回电。",
       "pinyin": "Rúguǒ Zhāng jīnglǐ xiànzài bù fāngbiàn, qǐng tā fāngbiàn shí huídiàn.",
-      "vi": "",
+      "vi": "Nếu bây giờ giám đốc Trương không tiện, xin nhờ anh ấy gọi lại khi tiện.",
       "hl": [
         "不方便",
         "方便时回电"
       ],
       "word": "方便",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-1povqdv",
       "hanzi": "请问您现在方便接听电话吗？就耽误您一分钟。",
       "pinyin": "Qǐngwèn nín xiànzài fāngbiàn jiētīng diànhuà ma? Jiù dānwu nín yì fēnzhōng.",
-      "vi": "",
+      "vi": "Xin hỏi bây giờ anh có tiện nghe điện thoại không ạ? Chỉ mất của anh một phút thôi.",
       "hl": [
         "方便接听电话",
         "耽误"
       ],
       "word": "方便",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-wa1atw",
       "hanzi": "为了方便双方及时了解订单进度，我们会定期更新相关信息。",
       "pinyin": "Wèile fāngbiàn shuāngfāng jíshí liǎojiě dìngdān jìndù, wǒmen huì dìngqī gēngxīn xiāngguān xìnxī.",
-      "vi": "",
+      "vi": "Để hai bên tiện nắm tiến độ đơn hàng kịp thời, chúng tôi sẽ định kỳ cập nhật thông tin liên quan.",
       "hl": [
         "为了方便双方",
         "定期更新"
       ],
       "word": "方便",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-6eys29",
       "hanzi": "如果供应商能够降低单价，我们可以考虑增加采购数量。",
       "pinyin": "Rúguǒ gōngyìngshāng nénggòu jiàngdī dānjià, wǒmen kěyǐ kǎolǜ zēngjiā cǎigòu shùliàng.",
-      "vi": "",
+      "vi": "Nếu nhà cung cấp có thể giảm đơn giá, chúng tôi có thể xem xét tăng số lượng mua.",
       "hl": [
         "供应商"
       ],
       "word": "供应商",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-11quhj3",
       "hanzi": "公司会根据产品质量、价格和交期选择合格供应商。",
       "pinyin": "Gōngsī huì gēnjù chǎnpǐn zhìliàng, jiàgé hé jiāoqī xuǎnzé hégé gōngyìngshāng.",
-      "vi": "",
+      "vi": "Công ty sẽ chọn nhà cung cấp đạt yêu cầu dựa trên chất lượng sản phẩm, giá cả và thời hạn giao hàng.",
       "hl": [
         "合格供应商"
       ],
       "word": "供应商",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-1hmi57p",
       "hanzi": "在正式签订合同之前，我们需要进一步了解供应商的生产能力。",
       "pinyin": "Zài zhèngshì qiāndìng hétong zhīqián, wǒmen xūyào jìn yí bù liǎojiě gōngyìngshāng de shēngchǎn nénglì.",
-      "vi": "",
+      "vi": "Trước khi chính thức ký hợp đồng, chúng tôi cần tìm hiểu thêm về năng lực sản xuất của nhà cung cấp.",
       "hl": [
         "进一步了解供应商的生产能力"
       ],
       "word": "供应商",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-1k0u15i",
       "hanzi": "你去前台登记一下访客信息，就可以进去找项目负责人对接。",
       "pinyin": "Nǐ qù qiántái dēngjì yíxià fǎngkè xìnxī, jiù kěyǐ jìnqù zhǎo xiàngmù fùzérén duìjiē.",
-      "vi": "",
+      "vi": "Bạn ra lễ tân đăng ký thông tin khách đến thăm là có thể vào gặp người phụ trách dự án để làm việc.",
       "hl": [
         "去前台登记",
         "访客信息"
       ],
       "word": "前台",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-1gkt7vu",
       "hanzi": "如果您不知道会议室在哪里，可以问一下前台。",
       "pinyin": "Rúguǒ nín bù zhīdào huìyìshì zài nǎlǐ, kěyǐ wèn yíxià qiántái.",
-      "vi": "",
+      "vi": "Nếu anh không biết phòng họp ở đâu, anh có thể hỏi lễ tân.",
       "hl": [
         "问一下前台"
       ],
       "word": "前台",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-kuz43a",
       "hanzi": "前台需要及时通知相关负责人，以免客户到了公司以后没人接待。",
       "pinyin": "Qiántái xūyào jíshí tōngzhī xiāngguān fùzérén, yǐmiǎn kèhù dào le gōngsī yǐhòu méi rén jiēdài.",
-      "vi": "",
+      "vi": "Lễ tân cần báo kịp thời cho người phụ trách liên quan, kẻo khách đến công ty rồi mà không có ai tiếp.",
       "hl": [
         "前台",
         "以免",
         "接待"
       ],
       "word": "前台",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-1ks3h5u",
       "hanzi": "请问采购部张经理的分机号码是多少？",
       "pinyin": "Qǐngwèn cǎigòubù Zhāng jīnglǐ de fēnjī hàomǎ shì duōshao?",
-      "vi": "",
+      "vi": "Xin hỏi số máy lẻ của giám đốc Trương phòng thu mua là bao nhiêu ạ?",
       "hl": [
         "分机号码"
       ],
       "word": "分机",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-1d7gfpd",
       "hanzi": "请稍等，我现在帮您转接销售经理的分机。",
       "pinyin": "Qǐng shāo děng, wǒ xiànzài bāng nín zhuǎnjiē xiāoshòu jīnglǐ de fēnjī.",
-      "vi": "",
+      "vi": "Xin chờ một chút, bây giờ tôi nối đến máy lẻ của giám đốc kinh doanh cho anh.",
       "hl": [
         "转接",
         "分机"
       ],
       "word": "分机",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-d4r7hn",
       "hanzi": "由于销售经理正在开会，前台暂时无法把电话转接到他的分机。",
       "pinyin": "Yóuyú xiāoshòu jīnglǐ zhèngzài kāihuì, qiántái zànshí wúfǎ bǎ diànhuà zhuǎnjiē dào tā de fēnjī.",
-      "vi": "",
+      "vi": "Vì giám đốc kinh doanh đang họp nên lễ tân tạm thời không thể nối điện thoại đến máy lẻ của anh ấy.",
       "hl": [
         "暂时无法",
         "转接到他的分机"
       ],
       "word": "分机",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-giv9il",
       "hanzi": "不好意思，张经理的分机占线，他可能在通话中。",
       "pinyin": "Bù hǎoyìsi, Zhāng jīnglǐ de fēnjī zhànxiàn, tā kěnéng zài tōnghuà zhōng.",
-      "vi": "",
+      "vi": "Xin lỗi, máy lẻ của giám đốc Trương đang bận, có thể anh ấy đang gọi điện.",
       "hl": [
         "分机占线",
         "在通话中"
       ],
       "word": "占线",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-ce2cax",
       "hanzi": "如果电话占线，您可以选择留言或稍后再拨。",
       "pinyin": "Rúguǒ diànhuà zhànxiàn, nín kěyǐ xuǎnzé liúyán huò shāohòu zài bō.",
-      "vi": "",
+      "vi": "Nếu máy bận, anh có thể để lại lời nhắn hoặc gọi lại sau.",
       "hl": [
         "电话占线",
         "留言",
         "稍后再拨"
       ],
       "word": "占线",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-1pjn38s",
       "hanzi": "连续拨了五次财务的分机都占线，我只能把总价核对的事延后。",
       "pinyin": "Liánxù bō le wǔ cì cáiwù de fēnjī dōu zhànxiàn, wǒ zhǐ néng bǎ zǒngjià héduì de shì yánhòu.",
-      "vi": "",
+      "vi": "Gọi liền năm lần đến máy lẻ của phòng tài chính đều bận, tôi đành phải hoãn việc đối chiếu tổng giá lại.",
       "hl": [
         "占线"
       ],
       "word": "占线",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-184lh6z",
       "hanzi": "麻烦转告张经理，请他方便时给我回电。",
       "pinyin": "Máfan zhuǎngào Zhāng jīnglǐ, qǐng tā fāngbiàn shí gěi wǒ huídiàn.",
-      "vi": "",
+      "vi": "Phiền chị nhắn giám đốc Trương, nhờ anh ấy gọi lại cho tôi khi tiện.",
       "hl": [
         "方便时给我回电"
       ],
       "word": "回电",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-1xhojq1",
       "hanzi": "我刚才没接到你的电话，现在立刻给你回电沟通对接的事。",
       "pinyin": "Wǒ gāngcái méi jiēdào nǐ de diànhuà, xiànzài lìkè gěi nǐ huídiàn gōutōng duìjiē de shì.",
-      "vi": "",
+      "vi": "Lúc nãy tôi không nhận được cuộc gọi của bạn, giờ tôi gọi lại ngay để trao đổi việc phối hợp.",
       "hl": [
         "给你回电"
       ],
       "word": "回电",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-n0n3xx",
       "hanzi": "我打了三次仓库的电话都没接通，还在等他们的回电确认交期。",
       "pinyin": "Wǒ dǎ le sān cì cāngkù de diànhuà dōu méi jiētōng, hái zài děng tāmen de huídiàn quèrèn jiāoqī.",
-      "vi": "",
+      "vi": "Tôi gọi đến kho ba lần đều không được, vẫn đang chờ họ gọi lại để xác nhận thời hạn giao hàng.",
       "hl": [
         "还在等他们的回电"
       ],
       "word": "回电",
-      "group": "Câu ví dụ"
+      "group": "Câu ví dụ",
+      "viBy": "claude"
     },
     {
       "id": "s-cpfxvj",
       "hanzi": "吴经理回公司后，请她方便时给我回个电话，谢谢您！",
       "pinyin": "Wú jīnglǐ huí gōngsī hòu, qǐng tā fāngbiàn shí gěi wǒ huí ge diànhuà, xièxie nín!",
-      "vi": "",
+      "vi": "Sau khi giám đốc Ngô về công ty, nhờ chị ấy gọi lại cho tôi khi tiện, cảm ơn chị!",
       "hl": [
         "请她方便时给我回个电话"
       ],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     },
     {
       "id": "s-1c6m1ij",
       "hanzi": "等陈经理开完会，请他方便时给我回个电话，我的电话是138561100936。",
       "pinyin": "Děng Chén jīnglǐ kāiwán huì, qǐng tā fāngbiàn shí gěi wǒ huí ge diànhuà, wǒ de diànhuà shì yāo sān bā wǔ liù yāo yāo líng líng jiǔ sān liù.",
-      "vi": "",
+      "vi": "Đợi giám đốc Trần họp xong, nhờ anh ấy gọi lại cho tôi khi tiện, số điện thoại của tôi là 138561100936.",
       "hl": [
         "请他方便时给我回个电话"
       ],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     },
     {
       "id": "s-zqowil",
       "hanzi": "张经理分机占线的话，请他方便时给我回个电话。",
       "pinyin": "Zhāng jīnglǐ fēnjī zhànxiàn dehuà, qǐng tā fāngbiàn shí gěi wǒ huí ge diànhuà.",
-      "vi": "",
+      "vi": "Nếu máy lẻ của giám đốc Trương bận, xin nhờ anh ấy gọi lại cho tôi khi tiện.",
       "hl": [
         "请他方便时给我回个电话"
       ],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     },
     {
       "id": "s-144q3mt",
       "hanzi": "不好意思，吴经理正在开会。",
       "pinyin": "Bù hǎoyìsi, Wú jīnglǐ zhèngzài kāihuì.",
-      "vi": "",
+      "vi": "Xin lỗi, giám đốc Ngô đang họp.",
       "hl": [],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     },
     {
       "id": "s-hy8swj",
       "hanzi": "没关系。我是新亚不锈钢公司的阿明，电话是0912345678。请她方便时给我回个电话，谢谢！",
       "pinyin": "Méi guānxi. Wǒ shì Xīnyà búxiùgāng gōngsī de Āmíng, diànhuà shì líng jiǔ yāo èr sān sì wǔ liù qī bā. Qǐng tā fāngbiàn shí gěi wǒ huí ge diànhuà, xièxie!",
-      "vi": "",
+      "vi": "Không sao ạ. Tôi là A Minh ở công ty thép không gỉ Tân Á, số điện thoại là 0912345678. Nhờ chị ấy gọi lại cho tôi khi tiện, cảm ơn!",
       "hl": [
         "请她方便时给我回个电话"
       ],
       "word": null,
-      "group": "Cấu trúc"
+      "group": "Cấu trúc",
+      "viBy": "claude"
     },
     {
       "id": "s-sc3koj",
-      "hanzi": "双方 对接 人员需要确认好下周当面拜访的行程安排。",
+      "hanzi": "双方对接人员需要确认好下周当面拜访的行程安排。",
       "pinyin": "Shuāngfāng duìjiē rényuán xūyào quèrèn hǎo xiàzhōu dāngmiàn bàifǎng de xíngchéng ānpái.",
-      "vi": "",
+      "vi": "Nhân viên đầu mối của hai bên cần xác nhận lịch trình gặp mặt trực tiếp vào tuần sau.",
       "hl": [
         "对接"
       ],
       "word": null,
-      "group": "Trò chơi 游戏 · 抢答: 选词填空 (xuǎn cí tiánkòng, chọn từ điền vào chỗ trống)"
+      "group": "Trò chơi 游戏 · 抢答: 选词填空 (xuǎn cí tiánkòng, chọn từ điền vào chỗ trống)",
+      "viBy": "claude"
     },
     {
       "id": "s-lve6s1",
-      "hanzi": "我需要先 了解 这批订单的具体型号和规格，才能做报价。",
+      "hanzi": "我需要先了解这批订单的具体型号和规格，才能做报价。",
       "pinyin": "Wǒ xūyào xiān liǎojiě zhè pī dìngdān de jùtǐ xínghào hé guīgé, cái néng zuò bàojià.",
-      "vi": "",
+      "vi": "Tôi cần nắm rõ mã và quy cách cụ thể của lô đơn hàng này trước thì mới báo giá được.",
       "hl": [
         "了解"
       ],
       "word": null,
-      "group": "Trò chơi 游戏 · 抢答: 选词填空 (xuǎn cí tiánkòng, chọn từ điền vào chỗ trống)"
+      "group": "Trò chơi 游戏 · 抢答: 选词填空 (xuǎn cí tiánkòng, chọn từ điền vào chỗ trống)",
+      "viBy": "claude"
     },
     {
       "id": "s-1x2hzbd",
-      "hanzi": "如果电话 占线，您可以选择留言或稍后再拨。",
+      "hanzi": "如果电话占线，您可以选择留言或稍后再拨。",
       "pinyin": "Rúguǒ diànhuà zhànxiàn, nín kěyǐ xuǎnzé liúyán huò shāohòu zài bō.",
-      "vi": "",
+      "vi": "Nếu máy bận, anh có thể để lại lời nhắn hoặc gọi lại sau.",
       "hl": [
         "占线"
       ],
       "word": null,
-      "group": "Trò chơi 游戏 · 抢答: 选词填空 (xuǎn cí tiánkòng, chọn từ điền vào chỗ trống)"
+      "group": "Trò chơi 游戏 · 抢答: 选词填空 (xuǎn cí tiánkòng, chọn từ điền vào chỗ trống)",
+      "viBy": "claude"
     },
     {
       "id": "s-2n6ypt",
-      "hanzi": "请稍等，我现在帮您转接销售经理的 分机。",
+      "hanzi": "请稍等，我现在帮您转接销售经理的分机。",
       "pinyin": "Qǐng shāo děng, wǒ xiànzài bāng nín zhuǎnjiē xiāoshòu jīnglǐ de fēnjī.",
-      "vi": "",
+      "vi": "Xin chờ một chút, bây giờ tôi nối đến máy lẻ của giám đốc kinh doanh cho anh.",
       "hl": [
         "分机"
       ],
       "word": null,
-      "group": "Trò chơi 游戏 · 抢答: 选词填空 (xuǎn cí tiánkòng, chọn từ điền vào chỗ trống)"
+      "group": "Trò chơi 游戏 · 抢答: 选词填空 (xuǎn cí tiánkòng, chọn từ điền vào chỗ trống)",
+      "viBy": "claude"
     },
     {
       "id": "s-onhtdl",
-      "hanzi": "我刚才没接到你的电话，现在立刻给你 回电 沟通对接的事。",
+      "hanzi": "我刚才没接到你的电话，现在立刻给你回电沟通对接的事。",
       "pinyin": "Wǒ gāngcái méi jiēdào nǐ de diànhuà, xiànzài lìkè gěi nǐ huídiàn gōutōng duìjiē de shì.",
-      "vi": "",
+      "vi": "Lúc nãy tôi không nhận được cuộc gọi của bạn, giờ tôi gọi lại ngay để trao đổi việc phối hợp.",
       "hl": [
         "回电"
       ],
       "word": null,
-      "group": "Trò chơi 游戏 · 抢答: 选词填空 (xuǎn cí tiánkòng, chọn từ điền vào chỗ trống)"
+      "group": "Trò chơi 游戏 · 抢答: 选词填空 (xuǎn cí tiánkòng, chọn từ điền vào chỗ trống)",
+      "viBy": "claude"
     },
     {
       "id": "s-1sisiqd",
-      "hanzi": "这份报价单需要部门 负责人 签字确认后才能发出。",
+      "hanzi": "这份报价单需要部门负责人签字确认后才能发出。",
       "pinyin": "Zhè fèn bàojiàdān xūyào bùmén fùzérén qiānzì quèrèn hòu cái néng fāchū.",
-      "vi": "",
+      "vi": "Báo giá này phải được người phụ trách bộ phận ký xác nhận thì mới gửi đi được.",
       "hl": [
         "负责人"
       ],
       "word": null,
-      "group": "Trò chơi 游戏 · 抢答: 选词填空 (xuǎn cí tiánkòng, chọn từ điền vào chỗ trống)"
+      "group": "Trò chơi 游戏 · 抢答: 选词填空 (xuǎn cí tiánkòng, chọn từ điền vào chỗ trống)",
+      "viBy": "claude"
     },
     {
       "id": "s-2t3b8r",
       "hanzi": "麻烦您帮我转告张经理，请他方便时给我回个电话。",
       "pinyin": "Máfan nín bāng wǒ zhuǎngào Zhāng jīnglǐ, qǐng tā fāngbiàn shí gěi wǒ huí ge diànhuà.",
-      "vi": "",
+      "vi": "Phiền chị nhắn giúp giám đốc Trương, nhờ anh ấy gọi lại cho tôi khi tiện.",
       "hl": [],
       "word": null,
-      "group": "Thẻ thực hành (slide 练习卡（二）· 用本课句型完成小任务)"
+      "group": "Thẻ thực hành (slide 练习卡（二）· 用本课句型完成小任务)",
+      "viBy": "claude"
     },
     {
       "id": "s-xh18bh",
@@ -897,55 +930,61 @@
       "id": "s-1rr5vay",
       "hanzi": "我的电话号码是……。麻烦您跟我核对一下我刚读的电话号码。",
       "pinyin": "Wǒ de diànhuà hàomǎ shì…… Máfan nín gēn wǒ héduì yíxià wǒ gāng dú de diànhuà hàomǎ.",
-      "vi": "",
+      "vi": "Số điện thoại của tôi là …. Phiền chị đối chiếu với tôi số điện thoại tôi vừa đọc.",
       "hl": [],
       "word": null,
-      "group": "Thẻ thực hành (slide 练习卡（二）· 用本课句型完成小任务)"
+      "group": "Thẻ thực hành (slide 练习卡（二）· 用本课句型完成小任务)",
+      "viBy": "claude"
     },
     {
       "id": "s-18u61hl",
       "hanzi": "感谢您给我回电话！我是……公司的……，想跟您……",
       "pinyin": "Gǎnxiè nín gěi wǒ huí diànhuà! Wǒ shì…… gōngsī de……, xiǎng gēn nín……",
-      "vi": "",
+      "vi": "Cảm ơn anh đã gọi lại cho tôi! Tôi là … ở công ty …, muốn cùng anh …",
       "hl": [],
       "word": null,
-      "group": "Thẻ thực hành (slide 练习卡（二）· 用本课句型完成小任务)"
+      "group": "Thẻ thực hành (slide 练习卡（二）· 用本课句型完成小任务)",
+      "viBy": "claude"
     },
     {
       "id": "s-7npitc",
-      "hanzi": "您好！我是越南\\_\\_\\_\\_\\_\\_公司的\\_\\_\\_\\_\\_\\_。",
-      "pinyin": "Nín hǎo! Wǒ shì Yuènán \\_\\_\\_\\_\\_\\_ gōngsī de \\_\\_\\_\\_\\_\\_.",
-      "vi": "",
+      "hanzi": "您好！我是越南______公司的______。",
+      "pinyin": "Nín hǎo! Wǒ shì Yuènán ______ gōngsī de ______.",
+      "vi": "Xin chào! Tôi là ______ ở công ty ______ Việt Nam.",
       "hl": [],
       "word": null,
-      "group": "Mẫu nói cá nhân (slide 我的介绍 · 第五课 · 填上你自己的信息，开口说一遍)"
+      "group": "Mẫu nói cá nhân (slide 我的介绍 · 第五课 · 填上你自己的信息，开口说一遍)",
+      "viBy": "claude"
     },
     {
       "id": "s-1n1fmpl",
-      "hanzi": "请问贵公司哪位负责\\_\\_\\_\\_\\_\\_？",
-      "pinyin": "Qǐngwèn guì gōngsī nǎ wèi fùzé \\_\\_\\_\\_\\_\\_?",
-      "vi": "",
+      "hanzi": "请问贵公司哪位负责______？",
+      "pinyin": "Qǐngwèn guì gōngsī nǎ wèi fùzé ______?",
+      "vi": "Xin hỏi bên quý công ty ai phụ trách ______ ạ?",
       "hl": [],
       "word": null,
-      "group": "Mẫu nói cá nhân (slide 我的介绍 · 第五课 · 填上你自己的信息，开口说一遍)"
+      "group": "Mẫu nói cá nhân (slide 我的介绍 · 第五课 · 填上你自己的信息，开口说一遍)",
+      "viBy": "claude"
     },
     {
       "id": "s-h8uogn",
-      "hanzi": "麻烦您帮我转接一下\\_\\_\\_\\_\\_\\_的分机。",
-      "pinyin": "Máfan nín bāng wǒ zhuǎnjiē yíxià \\_\\_\\_\\_\\_\\_ de fēnjī.",
-      "vi": "",
+      "hanzi": "麻烦您帮我转接一下______的分机。",
+      "pinyin": "Máfan nín bāng wǒ zhuǎnjiē yíxià ______ de fēnjī.",
+      "vi": "Phiền chị nối giúp tôi đến máy lẻ của ______.",
       "hl": [],
       "word": null,
-      "group": "Mẫu nói cá nhân (slide 我的介绍 · 第五课 · 填上你自己的信息，开口说一遍)"
+      "group": "Mẫu nói cá nhân (slide 我的介绍 · 第五课 · 填上你自己的信息，开口说一遍)",
+      "viBy": "claude"
     },
     {
       "id": "s-1h0b7od",
-      "hanzi": "如果他不在，请他方便时给我回个电话，我的电话是\\_\\_\\_\\_\\_\\_。",
-      "pinyin": "Rúguǒ tā bú zài, qǐng tā fāngbiàn shí gěi wǒ huí ge diànhuà, wǒ de diànhuà shì \\_\\_\\_\\_\\_\\_.",
-      "vi": "",
+      "hanzi": "如果他不在，请他方便时给我回个电话，我的电话是______。",
+      "pinyin": "Rúguǒ tā bú zài, qǐng tā fāngbiàn shí gěi wǒ huí ge diànhuà, wǒ de diànhuà shì ______.",
+      "vi": "Nếu anh ấy không có ở đó, xin nhờ anh ấy gọi lại cho tôi khi tiện, số điện thoại của tôi là ______.",
       "hl": [],
       "word": null,
-      "group": "Mẫu nói cá nhân (slide 我的介绍 · 第五课 · 填上你自己的信息，开口说一遍)"
+      "group": "Mẫu nói cá nhân (slide 我的介绍 · 第五课 · 填上你自己的信息，开口说一遍)",
+      "viBy": "claude"
     }
   ],
   "structures": [

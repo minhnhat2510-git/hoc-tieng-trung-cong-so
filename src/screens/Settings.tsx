@@ -42,6 +42,9 @@ export function Settings() {
             <input type="number" min={0} max={50} value={s.sentPerDay} onChange={(e) => set('sentPerDay', Math.max(0, Number((e.target as HTMLInputElement).value) || 0))} />
           </label>
         )}
+        <label>Cụm và câu luyện lỗi mới mỗi ngày (từ nhận xét của Claude)
+          <input type="number" min={0} max={50} value={s.cumPerDay} onChange={(e) => set('cumPerDay', Math.max(0, Number((e.target as HTMLInputElement).value) || 0))} />
+        </label>
         <label class="check"><input type="checkbox" checked={s.includeExtra} onChange={(e) => set('includeExtra', (e.target as HTMLInputElement).checked)} /> Học cả từ mở rộng (sau từ chính của mỗi bài)</label>
 
         <h3>Hiển thị và âm thanh</h3>

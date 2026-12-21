@@ -71,12 +71,15 @@ export function sessionLabel(s: Session) {
 const SKIP_GROUP = /Đối chiếu|Tổng kết|Nghe & đáp|Thẻ biến số|Bài tập|Mẫu nói|thẻ thực hành/i
 export const translatable: { sent: Sentence; lesson: number; session: string }[] = []
 {
-  const seenT = new Set<string>()
+  const seenT = new Set<string>(), seenH = new Set<string>()
   for (const s of sessions) for (const x of s.sentences) {
     if (seenT.has(x.id) || !x.vi || !x.pinyin || x.hanzi.includes('…') || SKIP_GROUP.test(x.group)) continue
+    // Câu đọc email, câu còn chỗ trống, và câu lặp lại câu đã có
+    if ((x.viBy && /[@_→]|任务/.test(x.hanzi)) || seenH.has(x.hanzi)) continue
     const n = x.hanzi.replace(/[^\u3400-\u9fff]/g, '').length
     if (n < 5 || n > 36) continue
     seenT.add(x.id)
+    seenH.add(x.hanzi)
     translatable.push({ sent: x, lesson: s.lesson, session: s.id })
   }
 }
