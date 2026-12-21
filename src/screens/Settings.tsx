@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'preact/hooks'
-import { exportJSON, importJSON, setState, useStore } from '../store'
+import { exportJSON, importJSON, mergeJSON, setState, useStore } from '../store'
 import { speak, ttsSupported, zhVoices } from '../tts'
 import { Header, shareOrDownload } from '../ui'
 
@@ -78,6 +78,7 @@ export function Settings() {
         ) : <p class="warn small">Trình duyệt này không hỗ trợ đọc.</p>}
 
         <h3>Hỏi Claude</h3>
+        <label class="check"><input type="checkbox" checked={s.autoCopy} onChange={(e) => set('autoCopy', (e.target as HTMLInputElement).checked)} /> Bấm Kiểm tra thì tự chép luôn yêu cầu gửi Claude</label>
         <label>Tên chat chấm bài (để mọi câu chấm trong cùng một chat)
           <input type="text" placeholder="vd: Chấm câu dịch tiếng Trung" value={s.claudeChat}
             onChange={(e) => set('claudeChat', (e.target as HTMLInputElement).value.trim())} />
@@ -92,7 +93,21 @@ export function Settings() {
         <h3>Sao lưu tiến độ</h3>
         <p class="muted small">Tiến độ chỉ lưu trên máy này. Xóa app khỏi màn hình chính là mất. Nên sao lưu mỗi tuần (lưu vào Tệp hoặc gửi cho chính mình).</p>
         <div class="row-btns">
-          <button class="btn primary" onClick={() => shareOrDownload(`tq-ontap-${stamp}.json`, exportJSON())}>⬆️ Sao lưu</button>
+          <button class="btn primary" onClick={() => { set('lastBackup', Date.now()); shareOrDownload(`tq-ontap-${stamp}.json`, exportJSON()) }}>⬆️ Sao lưu</button>
+          <label class="btn file-btn">🔀 Gộp tiến độ
+            <input type="file" accept="application/json,.json" onChange={async (e) => {
+              const el = e.target as HTMLInputElement
+              const f = el.files?.[0]
+              if (!f) return
+              try { alert(mergeJSON(await f.text())) } catch (err) { alert('Lỗi: ' + (err as Error).message) }
+              el.value = ''
+            }} />
+          </label>
+        </div>
+        <p class="muted small">Học trên nhiều máy (iPhone, máy tính): sao lưu ở máy vừa học, gửi file sang máy kia rồi bấm <b>Gộp tiến độ</b>. Gộp không xóa gì: mỗi thẻ giữ lần ôn gần nhất, bài làm và Sổ lỗi của hai máy được hợp lại.</p>
+        <details class="small">
+          <summary class="muted">Khôi phục (thay toàn bộ)</summary>
+          <p class="muted small">Chỉ dùng khi máy này trống hoặc muốn bỏ hết dữ liệu hiện có.</p>
           <label class="btn file-btn">⬇️ Khôi phục
             <input type="file" accept="application/json,.json" onChange={async (e) => {
               const f = (e.target as HTMLInputElement).files?.[0]
@@ -104,7 +119,8 @@ export function Settings() {
               (e.target as HTMLInputElement).value = ''
             }} />
           </label>
-        </div>
+        </details>
+        {s.lastBackup > 0 && <p class="muted small">Sao lưu lần cuối: {new Date(s.lastBackup).toLocaleDateString('vi-VN')}</p>}
 
         <h3>Mục đã báo sai ({flags.length})</h3>
         {flags.length === 0 ? <p class="muted small">Chưa có. Bấm "⚐ Báo sai" trên thẻ hoặc câu để đánh dấu.</p> : (

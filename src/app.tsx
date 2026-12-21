@@ -24,7 +24,7 @@ export function App() {
   }
 
   let body
-  if (tab === 'today') body = <Today start={(cards) => setOverlay({ type: 'review', cards, srs: true, title: 'Ôn hôm nay' })} openSession={(id) => { setSessionId(id); setTab('lessons') }} />
+  if (tab === 'today') body = <Today start={(cards) => setOverlay({ type: 'review', cards, srs: true, title: 'Ôn hôm nay' })} openSession={(id) => { setSessionId(id); setTab('lessons') }} goSettings={() => setTab('settings')} />
   else if (tab === 'lessons') body = sessionId
     ? <SessionView id={sessionId} onBack={() => setSessionId(null)} cram={(cards, title) => setOverlay({ type: 'review', cards, srs: false, title })} />
     : <LessonList open={setSessionId} />

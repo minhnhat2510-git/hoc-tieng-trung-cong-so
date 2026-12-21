@@ -2,7 +2,7 @@ import { useEffect, useState } from 'preact/hooks'
 import type { Attempt, Drill, Report } from './attempts'
 
 export interface CardState { due: number; ivl: number; ease: number; reps: number; lapses: number; last: number }
-export interface Settings { newPerDay: number; revPerDay: number; includeExtra: boolean; sentCards: boolean; sentPerDay: number; showPinyin: boolean; rate: number; autoSpeak: boolean; voiceURI: string; voiceURI2: string; useAudio: boolean; claudeChat: string; claudeIntroFor: string }
+export interface Settings { newPerDay: number; revPerDay: number; includeExtra: boolean; sentCards: boolean; sentPerDay: number; showPinyin: boolean; rate: number; autoSpeak: boolean; voiceURI: string; voiceURI2: string; useAudio: boolean; claudeChat: string; claudeIntroFor: string; lastBackup: number; autoCopy: boolean }
 export interface Flag { label: string; at: number; note: string }
 export interface DayLog { new: number; rev: number; newSent?: number }
 export interface State {
@@ -17,7 +17,7 @@ export interface State {
 }
 
 const KEY = 'tq-ontap.v1'
-export const defaultSettings: Settings = { newPerDay: 15, revPerDay: 100, includeExtra: true, sentCards: true, sentPerDay: 5, showPinyin: true, rate: 0.85, autoSpeak: false, voiceURI: '', voiceURI2: '', useAudio: true, claudeChat: '', claudeIntroFor: '' }
+export const defaultSettings: Settings = { newPerDay: 15, revPerDay: 100, includeExtra: true, sentCards: true, sentPerDay: 5, showPinyin: true, rate: 0.85, autoSpeak: false, voiceURI: '', voiceURI2: '', useAudio: true, claudeChat: '', claudeIntroFor: '', lastBackup: 0, autoCopy: true }
 
 function load(): State {
   try {
@@ -68,6 +68,40 @@ export function importJSON(text: string) {
   const s = JSON.parse(text)
   if (!s || typeof s !== 'object' || !s.cards) throw new Error('File không đúng định dạng sao lưu của app.')
   setState(() => fromObj(s))
+}
+
+/** Gộp file sao lưu (từ máy khác) vào dữ liệu đang có, không xóa gì.
+ *  Thẻ: giữ bản ôn gần hơn. Nhật ký ngày: lấy số lớn hơn. Bài làm, câu luyện, báo sai: hợp lại. Cài đặt: giữ của máy này. */
+export function mergeJSON(text: string): string {
+  const o = JSON.parse(text)
+  if (!o || typeof o !== 'object' || !o.cards) throw new Error('File không đúng định dạng sao lưu của app.')
+  const inc = fromObj(o)
+  let nCards = 0, nAtt = 0
+  setState((s) => {
+    for (const [id, c] of Object.entries(inc.cards)) {
+      const mine = s.cards[id]
+      if (!mine || c.last > mine.last || (c.last === mine.last && c.reps > mine.reps)) { s.cards[id] = c; nCards++ }
+    }
+    for (const [d, l] of Object.entries(inc.log)) {
+      const m = (s.log[d as unknown as number] ??= { new: 0, rev: 0 })
+      m.new = Math.max(m.new, l.new); m.rev = Math.max(m.rev, l.rev)
+      if (l.newSent || m.newSent) m.newSent = Math.max(m.newSent ?? 0, l.newSent ?? 0)
+    }
+    for (const [k, f] of Object.entries(inc.flags)) if (!s.flags[k]) s.flags[k] = f
+    const byId = new Map(s.attempts.map((a) => [a.id, a]))
+    for (const a of inc.attempts) {
+      const m = byId.get(a.id)
+      if (!m) { s.attempts.push(a); nAtt++ }
+      else if (a.fb && (!m.fb || a.fb.at > m.fb.at)) m.fb = a.fb
+    }
+    s.attempts.sort((x, y) => x.at - y.at)
+    const dh = new Set(s.drills.map((x) => x.hanzi))
+    for (const d of inc.drills) if (!dh.has(d.hanzi)) { s.drills.push(d); dh.add(d.hanzi) }
+    const rk = new Set(s.reports.map((r) => r.at + r.text))
+    for (const r of inc.reports) if (!rk.has(r.at + r.text)) s.reports.push(r)
+    s.reports.sort((x, y) => x.at - y.at)
+  })
+  return `Đã gộp: ${nCards} thẻ được cập nhật, ${nAtt} bài làm mới.`
 }
 
 /** Xin trình duyệt giữ dữ liệu lâu dài (giảm rủi ro iOS tự xóa). */

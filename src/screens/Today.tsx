@@ -5,7 +5,7 @@ import { dayLog, useStore } from '../store'
 import { Header } from '../ui'
 import { sessions, sessionLabel } from '../data'
 
-export function Today({ start, openSession }: { start: (cards: Card[]) => void; openSession: (id: string) => void }) {
+export function Today({ start, openSession, goSettings }: { start: (cards: Card[]) => void; openSession: (id: string) => void; goSettings?: () => void }) {
   const st = useStore()
   const { due, fresh } = useMemo(() => buildToday(st), [st])
   const s = stats(st)
@@ -25,6 +25,10 @@ export function Today({ start, openSession }: { start: (cards: Card[]) => void; 
   }
 
   const total = due.length + fresh.length
+  // Nhắc sao lưu khi đã có tiến độ mà 7 ngày chưa sao lưu
+  const hasData = Object.keys(st.cards).length > 0 || st.attempts.length > 0
+  const backupDays = st.settings.lastBackup ? Math.floor((Date.now() - st.settings.lastBackup) / 86400000) : null
+  const needBackup = hasData && (backupDays === null || backupDays >= 7)
   return (
     <div class="screen">
       <Header title="Ôn hôm nay" />
@@ -41,6 +45,12 @@ export function Today({ start, openSession }: { start: (cards: Card[]) => void; 
             <div class="all-done">✅ Hôm nay ôn xong rồi. Muốn học thêm thì vào tab <b>Bài học</b> hoặc <b>Luyện tập</b>.</div>
           )}
         </div>
+
+        {needBackup && (
+          <button class="backup-nag" onClick={goSettings}>
+            💾 {backupDays === null ? 'Bạn chưa sao lưu tiến độ lần nào.' : `Đã ${backupDays} ngày chưa sao lưu.`} Tiến độ và Sổ lỗi chỉ nằm trên máy này — bấm để sao lưu.
+          </button>
+        )}
 
         <div class="stat-row">
           <div class="stat"><b>{str}</b><span>ngày liên tiếp 🔥</span></div>

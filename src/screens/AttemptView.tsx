@@ -25,11 +25,12 @@ function fix(a: Attempt) {
 
 /** Kết quả một lần làm: so sánh tự động, nhận xét (nếu có), Hỏi Claude, dán nhận xét.
  *  book: dùng trong Sổ lỗi — bỏ so sánh tự động với đáp án gốc, lấy câu sửa theo cách nói của người học làm trọng tâm. */
-export function AttemptView({ a, compact, book }: { a: Attempt; compact?: boolean; book?: boolean }) {
+export function AttemptView({ a, compact, book, note0 }: { a: Attempt; compact?: boolean; book?: boolean; note0?: string }) {
   const [paste, setPaste] = useState(false)
   const [text, setText] = useState('')
   const [err, setErr] = useState('')
   const [note, setNote] = useState('')
+  const shownNote = note || note0 || ''
   const v = a.fb?.verdict ?? a.auto
   const stop = (e: Event) => e.stopPropagation()
   return (
@@ -89,7 +90,7 @@ export function AttemptView({ a, compact, book }: { a: Attempt; compact?: boolea
           }}>📋 Dán nhận xét</button>
         </div>
       )}
-      {!compact && note && <div class="small ok-note">{note}</div>}
+      {!compact && shownNote && <div class="small ok-note">{shownNote}</div>}
       {!compact && paste && (
         <div class="paste-box">
           <p class="muted small">Chép toàn bộ câu trả lời của Claude (hoặc chỉ khối JSON cuối) rồi dán vào đây.</p>

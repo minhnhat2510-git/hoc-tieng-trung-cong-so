@@ -1,6 +1,6 @@
 export interface Colloc { hanzi: string; pinyin: string; star?: boolean }
 export interface VocabEntry { hanzi: string; pinyin: string; vi: string; colloc: Colloc[]; ex?: string }
-export interface Sentence { id: string; hanzi: string; pinyin: string; vi: string; hl: string[]; word: string | null; group: string }
+export interface Sentence { id: string; hanzi: string; pinyin: string; vi: string; hl: string[]; word: string | null; group: string; /** Câu ngữ cảnh (thẻ cụm cần nhớ) */ ctx?: string }
 export interface Table { head: string[]; rows: string[][] }
 export interface Structure { id: string; pattern: string; pinyin: string; meaning: string; notes: string[]; examples: string[]; tables: Table[] }
 export interface Pattern { pattern: string; pinyin: string; vi: string }

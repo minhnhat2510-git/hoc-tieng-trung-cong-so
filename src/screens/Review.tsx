@@ -5,7 +5,7 @@ import { type Grade, previewLabel, schedule } from '../srs'
 import { setState, today, useStore } from '../store'
 import { speak } from '../tts'
 import { FlagButton, Header, Hl, Speak } from '../ui'
-import { type Attempt, mineFor, recordAttempt, suggestGrade } from '../attempts'
+import { type Attempt, askClaude, mineFor, recordAttempt, suggestGrade } from '../attempts'
 import { AttemptView } from './AttemptView'
 
 interface Props {
@@ -25,6 +25,7 @@ export function Review({ cards, srs, title, onDone }: Props) {
   const [again, setAgain] = useState(0)
   const [input, setInput] = useState('')
   const [attemptId, setAttemptId] = useState<string | null>(null)
+  const [copyNote, setCopyNote] = useState('')
   const card = queue[0]
 
   useEffect(() => {
@@ -65,7 +66,12 @@ export function Review({ cards, srs, title, onDone }: Props) {
     setShown(true)
     if (card.kind === 'sent') {
       const mine = mineFor(st.attempts, card.sent.id)
-      if (input.trim()) setAttemptId(recordAttempt(card.sent, input).id)
+      if (input.trim()) {
+        const att = recordAttempt(card.sent, input)
+        setAttemptId(att.id)
+        // Chép sẵn yêu cầu gửi Claude ngay trong lúc bấm (iPhone chỉ cho chép khi người dùng bấm)
+        if (st.settings.autoCopy) askClaude(att).then(setCopyNote)
+      }
       speak(mine?.hanzi ?? card.sent.hanzi)
     }
   }
@@ -91,11 +97,12 @@ export function Review({ cards, srs, title, onDone }: Props) {
     setHint(false)
     setInput('')
     setAttemptId(null)
+    setCopyNote('')
   }
 
   const sessId = card.kind === 'sent' ? card.session : card.word.sessions[0]
   const sess = sessionById.get(sessId)
-  const tag = card.kind === 'rec' ? 'Chữ Hán → nghĩa' : card.kind === 'prod' ? 'Tiếng Việt → chữ Hán' : 'Dịch câu Việt → Trung'
+  const tag = card.kind === 'rec' ? 'Chữ Hán → nghĩa' : card.kind === 'prod' ? 'Tiếng Việt → chữ Hán' : card.kind === 'sent' && card.sent.group === 'Cụm cần nhớ' ? 'Cụm cần nhớ · Việt → Trung' : 'Dịch câu Việt → Trung'
 
   return (
     <div class="screen review">
@@ -110,7 +117,7 @@ export function Review({ cards, srs, title, onDone }: Props) {
         </div>
 
         {card.kind === 'sent' ? (
-          <SentenceCard card={card} shown={shown} hint={hint} onHint={() => setHint(true)} input={input} setInput={setInput} attempt={attempt} />
+          <SentenceCard card={card} shown={shown} hint={hint} onHint={() => setHint(true)} input={input} setInput={setInput} attempt={attempt} copyNote={copyNote} />
         ) : (
           <WordCard word={card.word} kind={card.kind} shown={shown} />
         )}
@@ -180,7 +187,7 @@ function WordCard({ word: w, kind, shown }: { word: Word; kind: 'rec' | 'prod'; 
   )
 }
 
-function SentenceCard({ card, shown, hint, onHint, input, setInput, attempt }: { card: Extract<Card, { kind: 'sent' }>; shown: boolean; hint: boolean; onHint: () => void; input: string; setInput: (v: string) => void; attempt?: Attempt }) {
+function SentenceCard({ card, shown, hint, onHint, input, setInput, attempt, copyNote }: { card: Extract<Card, { kind: 'sent' }>; shown: boolean; hint: boolean; onHint: () => void; input: string; setInput: (v: string) => void; attempt?: Attempt; copyNote?: string }) {
   const x = card.sent
   const st = useStore()
   const mine = mineFor(st.attempts, x.id)
@@ -190,7 +197,10 @@ function SentenceCard({ card, shown, hint, onHint, input, setInput, attempt }: {
     .filter(Boolean) as Word[]
   return (
     <>
-      <div class="front"><div class="vi-big sent-vi">{x.vi}</div></div>
+      <div class="front">
+        <div class="vi-big sent-vi">{x.vi}</div>
+        {x.ctx && <div class="muted small ctx">trong câu: {x.ctx}</div>}
+      </div>
       {!shown && keys.length > 0 && (
         hint
           ? <div class="hint-box">{keys.map((w) => <span class="chip">{w.hanzi} <small>{w.pinyin}</small></span>)}</div>
@@ -227,7 +237,7 @@ function SentenceCard({ card, shown, hint, onHint, input, setInput, attempt }: {
               <div class="py-inline sent-py">{x.pinyin}</div>
             </>
           )}
-          {attempt && <AttemptView a={attempt} />}
+          {attempt && <AttemptView a={attempt} note0={copyNote} />}
           <div class="card-foot"><FlagButton id={x.id} label={`${x.hanzi} – ${x.vi}`} /></div>
         </div>
       )}

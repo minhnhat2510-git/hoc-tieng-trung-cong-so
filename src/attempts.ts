@@ -224,6 +224,14 @@ export function importReview(text: string): string {
   return `Đã nhập nhận xét cho ${n} câu và ${d} câu luyện lỗi mới.`
 }
 
+/** Thẻ ôn cho cụm cần nhớ: mặt trước là nghĩa tiếng Việt (kèm câu gốc), đáp án là cụm tiếng Trung. */
+export function collocCards(attempts: Attempt[]): Card[] {
+  return allCollocs(attempts).filter((c) => c.vi).map((c) => ({
+    id: 'sent:c-' + c.hanzi, kind: 'sent' as const, lesson: 0, session: '',
+    sent: { id: 'c-' + c.hanzi, hanzi: c.hanzi, pinyin: c.pinyin, vi: c.vi, hl: [], word: null, group: 'Cụm cần nhớ', ctx: c.vi_cau },
+  }))
+}
+
 export function drillCards(drills: Drill[]): Card[] {
   return drills.map((x) => ({
     id: 'sent:' + x.id, kind: 'sent' as const, lesson: x.lesson, session: '',
