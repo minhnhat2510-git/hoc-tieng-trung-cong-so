@@ -5,7 +5,7 @@ import { type Grade, previewLabel, schedule } from '../srs'
 import { setState, today, useStore } from '../store'
 import { speak } from '../tts'
 import { FlagButton, Header, Hl, Speak } from '../ui'
-import { type Attempt, recordAttempt, suggestGrade } from '../attempts'
+import { type Attempt, mineFor, recordAttempt, suggestGrade } from '../attempts'
 import { AttemptView } from './AttemptView'
 
 interface Props {
@@ -64,8 +64,9 @@ export function Review({ cards, srs, title, onDone }: Props) {
   function reveal() {
     setShown(true)
     if (card.kind === 'sent') {
+      const mine = mineFor(st.attempts, card.sent.id)
       if (input.trim()) setAttemptId(recordAttempt(card.sent, input).id)
-      speak(card.sent.hanzi)
+      speak(mine?.hanzi ?? card.sent.hanzi)
     }
   }
 
@@ -181,6 +182,8 @@ function WordCard({ word: w, kind, shown }: { word: Word; kind: 'rec' | 'prod'; 
 
 function SentenceCard({ card, shown, hint, onHint, input, setInput, attempt }: { card: Extract<Card, { kind: 'sent' }>; shown: boolean; hint: boolean; onHint: () => void; input: string; setInput: (v: string) => void; attempt?: Attempt }) {
   const x = card.sent
+  const st = useStore()
+  const mine = mineFor(st.attempts, x.id)
   // Gợi ý: các từ đã học có trong câu
   const keys = [...new Set([x.word, ...x.hl].filter(Boolean) as string[])]
     .map((k) => wordByKey.get(k) ?? null)
@@ -202,9 +205,28 @@ function SentenceCard({ card, shown, hint, onHint, input, setInput, attempt }: {
       {shown && (
         <div class="answer">
           <hr />
-          <div class="sent-answer" onClick={(e) => { e.stopPropagation(); speak(x.hanzi) }}><Hl text={x.hanzi} hl={x.hl} /></div>
-          <Speak text={x.hanzi} />
-          <div class="py-inline sent-py">{x.pinyin}</div>
+          {mine ? (
+            <>
+              <div class="mine-tag">Đáp án của bạn · Claude {mine.verdict === 'dung' ? 'chấm đúng' : 'sửa'} {new Date(mine.at).toLocaleDateString('vi-VN')}</div>
+              <div class="sent-answer" onClick={(e) => { e.stopPropagation(); speak(mine.hanzi) }}>{mine.hanzi}</div>
+              <Speak text={mine.hanzi} />
+              {mine.pinyin && <div class="py-inline sent-py">{mine.pinyin}</div>}
+              {mine.cum.length > 0 && (
+                <div class="hint-box">{mine.cum.map((c) => <span class="chip" onClick={(e) => { e.stopPropagation(); speak(c.hanzi) }}>{c.hanzi} <small>{c.pinyin}</small></span>)}</div>
+              )}
+              <div class="orig">
+                <div class="muted small">Đáp án gốc (giáo trình):</div>
+                <div class="hz" onClick={(e) => { e.stopPropagation(); speak(x.hanzi) }}><Hl text={x.hanzi} hl={x.hl} /></div>
+                <div class="py-inline small">{x.pinyin}</div>
+              </div>
+            </>
+          ) : (
+            <>
+              <div class="sent-answer" onClick={(e) => { e.stopPropagation(); speak(x.hanzi) }}><Hl text={x.hanzi} hl={x.hl} /></div>
+              <Speak text={x.hanzi} />
+              <div class="py-inline sent-py">{x.pinyin}</div>
+            </>
+          )}
           {attempt && <AttemptView a={attempt} />}
           <div class="card-foot"><FlagButton id={x.id} label={`${x.hanzi} – ${x.vi}`} /></div>
         </div>

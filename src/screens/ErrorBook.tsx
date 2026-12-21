@@ -1,7 +1,8 @@
 import { useMemo, useState } from 'preact/hooks'
 import type { Card } from '../types'
 import { translatable } from '../data'
-import { type Attempt, drillCards, exportAttempts, importReview } from '../attempts'
+import { type Attempt, allCollocs, drillCards, exportAttempts, importReview } from '../attempts'
+import { speak } from '../tts'
 import { useStore } from '../store'
 import { Header, shareOrDownload } from '../ui'
 import { AttemptView } from './AttemptView'
@@ -13,6 +14,8 @@ export function ErrorBook({ onExit, cram }: { onExit: () => void; cram: (cards: 
   const [filter, setFilter] = useState<Filter>('wrong')
   const [type, setType] = useState<string | null>(null)
   const [msg, setMsg] = useState('')
+  const [allCum, setAllCum] = useState(false)
+  const cums = useMemo(() => allCollocs(st.attempts), [st.attempts])
 
   // Sổ lỗi chỉ tính theo nhận xét của Claude, không theo độ giống chữ với đáp án gốc
   const verdict = (a: Attempt) => a.fb?.verdict
@@ -65,6 +68,21 @@ export function ErrorBook({ onExit, cram }: { onExit: () => void; cram: (cards: 
         )}
 
         <button class="btn primary wide" onClick={retry}>🔁 Luyện lại câu sai và câu luyện lỗi</button>
+
+        {cums.length > 0 && (
+          <>
+            <h3>Cụm cần nhớ ({cums.length})</h3>
+            <div class="cum-list">
+              {(allCum ? cums : cums.slice(0, 12)).map((c) => (
+                <div class="cum-item" onClick={() => speak(c.hanzi)}>
+                  <span class="hz">{c.hanzi}</span> <span class="py-inline">{c.pinyin}</span>
+                  <div class="small">{c.vi} <span class="muted">· {c.vi_cau}</span></div>
+                </div>
+              ))}
+            </div>
+            {cums.length > 12 && <button class="btn sm" onClick={() => setAllCum(!allCum)}>{allCum ? 'Thu gọn' : `Xem tất cả ${cums.length} cụm`}</button>}
+          </>
+        )}
 
         <h3>Gửi Claude chấm theo đợt</h3>
         <p class="muted small">Xuất {pending} câu chưa được Claude Code chấm → gửi file về máy tính (email cho chính mình hoặc lưu vào thư mục D:\TQ\Bai_lam) → bảo Claude Code "chấm bài" → mở file nhận xét nhận được bằng nút Nhập.</p>

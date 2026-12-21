@@ -4,12 +4,15 @@ import { getState, setState, today } from './store'
 
 export type Verdict = 'dung' | 'gan' | 'sai'
 export interface ErrItem { loai: string; sai: string; sua: string; vi_sao: string }
+/** Cụm từ hay đi cùng nhau (collocation) cần nhớ */
+export interface Colloc { hanzi: string; pinyin: string; vi: string }
 export interface Feedback {
   verdict: Verdict
   errors: ErrItem[]
   sua_theo_ban?: string
   pinyin?: string
   ghi_chu?: string
+  cum?: Colloc[]
   at: number
   /** claude-app: dán từ ứng dụng Claude; claude-code: nhập từ file nhận xét */
   src: 'claude-app' | 'claude-code'
@@ -21,6 +24,8 @@ export interface Attempt {
   answer: string
   answerPy: string
   input: string
+  /** Đáp án của bạn (từ nhận xét lần trước) dùng để so sánh lần này, nếu có */
+  mine?: string
   at: number
   auto: Verdict
   score: number
@@ -65,11 +70,37 @@ export function autoVerdict(score: number): Verdict {
 /** Mức chấm gợi ý: 1 Quên, 2 Khó, 3 Được */
 export function suggestGrade(v: Verdict): 1 | 2 | 3 { return v === 'dung' ? 3 : v === 'gan' ? 2 : 1 }
 
+// ---------- Đáp án của bạn ----------
+export interface Mine { hanzi: string; pinyin: string; at: number; verdict: Verdict; cum: Colloc[] }
+
+/** Lần nhận xét gần nhất của Claude cho câu này: chấm đúng thì câu bạn viết là đáp án, ngược lại là câu Claude sửa theo cách nói của bạn. */
+export function mineFor(attempts: Attempt[], sentId: string): Mine | null {
+  for (let i = attempts.length - 1; i >= 0; i--) {
+    const a = attempts[i]
+    if (a.sentId !== sentId || !a.fb) continue
+    const hanzi = a.fb.sua_theo_ban || (a.fb.verdict === 'dung' ? a.input : '')
+    if (!hanzi) continue
+    return { hanzi, pinyin: a.fb.pinyin ?? '', at: a.fb.at, verdict: a.fb.verdict, cum: a.fb.cum ?? [] }
+  }
+  return null
+}
+
+/** Mọi cụm cần nhớ từ các nhận xét, mới nhất trước, không trùng. */
+export function allCollocs(attempts: Attempt[]): (Colloc & { vi_cau: string })[] {
+  const seen = new Set<string>(), out: (Colloc & { vi_cau: string })[] = []
+  for (let i = attempts.length - 1; i >= 0; i--) for (const c of attempts[i].fb?.cum ?? []) {
+    if (seen.has(c.hanzi)) continue
+    seen.add(c.hanzi); out.push({ ...c, vi_cau: attempts[i].vi })
+  }
+  return out
+}
+
 export function recordAttempt(sent: { id: string; vi: string; hanzi: string; pinyin: string }, input: string): Attempt {
-  const { score } = diffChars(input, sent.hanzi)
+  const mine = mineFor(getState().attempts, sent.id)
+  const { score } = diffChars(input, mine?.hanzi ?? sent.hanzi)
   const at: Attempt = {
     id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6),
-    sentId: sent.id, vi: sent.vi, answer: sent.hanzi, answerPy: sent.pinyin,
+    sentId: sent.id, vi: sent.vi, answer: sent.hanzi, answerPy: sent.pinyin, mine: mine?.hanzi,
     input: input.trim(), at: Date.now(), auto: autoVerdict(score), score: Math.round(score * 100) / 100,
   }
   setState((s) => {
@@ -80,23 +111,24 @@ export function recordAttempt(sent: { id: string; vi: string; hanzi: string; pin
 }
 
 // ---------- Hỏi Claude (dùng một chat cố định trong ứng dụng Claude) ----------
-const INTRO = `Mình đang học tiếng Trung công sở (trình độ sơ–trung cấp). Trong chat này mình sẽ gửi lần lượt từng câu dịch Việt → Trung để bạn chấm. Mỗi câu gồm: id, câu tiếng Việt, đáp án tham khảo, câu mình viết.
+const INTRO = `Mình đang học tiếng Trung công sở (trình độ sơ–trung cấp). Mục tiêu chính: biết dùng từ đúng như người Trung Quốc thật sự nói trong công việc — tính ứng dụng, và các cụm từ hay đi cùng nhau (collocation, kiểu như khi học tiếng Anh). Trong chat này mình sẽ gửi lần lượt từng câu dịch Việt → Trung để bạn chấm. Mỗi câu gồm: id, câu tiếng Việt, đáp án tham khảo (từ giáo trình), có thể có câu đã được sửa lần trước, và câu mình viết.
 
 Với mỗi câu:
-1. Câu của mình đúng, gần đúng hay sai? Đáp án chỉ để tham khảo: câu khác đáp án nhưng vẫn đúng và tự nhiên thì coi là đúng, đừng sửa cho giống đáp án.
-2. Liệt kê từng lỗi: chỗ sai, nên sửa thành gì, và vì sao (ngữ pháp, dùng từ, trật tự từ, thiếu/thừa từ, văn phong, chữ viết). Mọi chữ Hán đều kèm pinyin.
+1. Câu của mình đúng, gần đúng hay sai? Đáp án chỉ để tham khảo: câu khác đáp án nhưng đúng và tự nhiên thì là đúng, đừng sửa cho giống đáp án. Câu đúng ngữ pháp nhưng người Trung không nói vậy (dịch từng chữ, kết hợp từ gượng, sai văn phong công sở) thì là gần đúng.
+2. Liệt kê từng lỗi: chỗ sai, nên sửa thành gì, và vì sao. Chú trọng cách dùng từ thực tế: động từ nào đi với danh từ nào, từ nào hợp văn phong công sở, người bản xứ hay nói thế nào. Mọi chữ Hán đều kèm pinyin.
 3. Viết lại câu của mình cho đúng và tự nhiên, giữ tối đa cách dùng từ và cấu trúc của mình (sửa ít nhất có thể).
-4. Nếu có, nêu 1 mẹo ngắn để lần sau không sai. Nếu mình lặp lại lỗi đã mắc ở câu trước trong chat này thì nhắc mình.
+4. Nêu 2–4 cụm từ hay đi cùng nhau đáng nhớ trong câu này (ví dụ 负责业务, 建立信誉, 提高知名度), mỗi cụm có pinyin và nghĩa.
+5. Nếu có, nêu 1 mẹo ngắn để lần sau không sai. Nếu có câu đã sửa lần trước, cho biết lần này mình đã sửa được lỗi cũ chưa. Nếu mình lặp lại lỗi đã mắc ở câu trước trong chat này thì nhắc mình.
 
 Trả lời bằng tiếng Việt, ngắn gọn. Cuối mỗi câu trả lời thêm một khối mã JSON đúng mẫu dưới đây, "tq" là id của câu, để mình dán vào app:
 \`\`\`json
-{"tq":"<id>","verdict":"dung|gan|sai","errors":[{"loai":"ngữ pháp|dùng từ|trật tự từ|thiếu từ|thừa từ|văn phong|chữ viết","sai":"…","sua":"…","vi_sao":"…"}],"sua_theo_ban":"câu đã sửa theo cách nói của mình","pinyin":"pinyin của câu đã sửa","ghi_chu":"mẹo ngắn"}
+{"tq":"<id>","verdict":"dung|gan|sai","errors":[{"loai":"ngữ pháp|dùng từ|kết hợp từ|trật tự từ|thiếu từ|thừa từ|văn phong|chữ viết","sai":"…","sua":"…","vi_sao":"…"}],"sua_theo_ban":"câu đã sửa theo cách nói của mình","pinyin":"pinyin của câu đã sửa","cum":[{"hanzi":"…","pinyin":"…","vi":"…"}],"ghi_chu":"mẹo ngắn"}
 \`\`\``
 
 function itemText(a: Attempt) {
   return `Câu cần chấm (id: ${a.id})
 Câu tiếng Việt: ${a.vi}
-Đáp án tham khảo: ${a.answer} (${a.answerPy})
+Đáp án tham khảo: ${a.answer} (${a.answerPy})${a.mine ? `\nCâu đã được sửa lần trước: ${a.mine}` : ''}
 Câu mình viết: ${a.input}`
 }
 
@@ -142,6 +174,7 @@ function cleanFb(o: any, src: Feedback['src']): Feedback {
     sua_theo_ban: o?.sua_theo_ban ? String(o.sua_theo_ban) : undefined,
     pinyin: o?.pinyin ? String(o.pinyin) : undefined,
     ghi_chu: o?.ghi_chu ? String(o.ghi_chu) : undefined,
+    cum: Array.isArray(o?.cum) ? o.cum.filter((c: any) => c?.hanzi).map((c: any) => ({ hanzi: String(c.hanzi), pinyin: String(c.pinyin ?? ''), vi: String(c.vi ?? '') })) : undefined,
     at: Date.now(), src,
   }
 }
@@ -168,8 +201,8 @@ export function exportAttempts(attempts: Attempt[]): string {
   const pending = attempts.filter((a) => a.fb?.src !== 'claude-code')
   return JSON.stringify({
     app: 'tq-ontap', kind: 'bai-lam', exportedAt: new Date().toISOString(),
-    attempts: pending.map(({ id, sentId, vi, answer, answerPy, input, at, auto, score, fb }) =>
-      ({ id, sentId, vi, answer, answerPy, input, at: new Date(at).toISOString(), auto, score, fb })),
+    attempts: pending.map(({ id, sentId, vi, answer, answerPy, input, mine, at, auto, score, fb }) =>
+      ({ id, sentId, vi, answer, answerPy, mine, input, at: new Date(at).toISOString(), auto, score, fb })),
   }, null, 1)
 }
 

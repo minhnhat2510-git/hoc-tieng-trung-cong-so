@@ -1,9 +1,10 @@
 import { useState } from 'preact/hooks'
+import { speak } from '../tts'
 import { type Attempt, VERDICT_LABEL, askClaude, diffChars, savePasted } from '../attempts'
 
 /** Câu người học viết, tô màu chỗ sai/thiếu so với đáp án. */
 export function DiffLine({ a }: { a: Attempt }) {
-  const { ops } = diffChars(a.input, a.answer)
+  const { ops } = diffChars(a.input, a.mine ?? a.answer)
   return (
     <div class="diff">
       {ops.map((o) => <span class={'d-' + o.t}>{o.s}</span>)}
@@ -46,7 +47,7 @@ export function AttemptView({ a, compact, book }: { a: Attempt; compact?: boolea
         <>
           <div class="attempt-head">
             <span class={'verdict v-' + v}>{VERDICT_LABEL[v]}</span>
-            <span class="muted small">{a.fb ? (a.fb.src === 'claude-code' ? 'Claude chấm' : 'Claude (app) chấm') : `so sánh tự động · giống đáp án ${Math.round(a.score * 100)}%`}</span>
+            <span class="muted small">{a.fb ? (a.fb.src === 'claude-code' ? 'Claude chấm' : 'Claude (app) chấm') : `so sánh tự động · giống ${a.mine ? 'đáp án của bạn' : 'đáp án'} ${Math.round(a.score * 100)}%`}</span>
           </div>
           <div class="muted small">Câu của bạn:</div>
           <DiffLine a={a} />
@@ -65,6 +66,12 @@ export function AttemptView({ a, compact, book }: { a: Attempt; compact?: boolea
             </div>
           ))}
           {!book && fix(a)}
+          {a.fb.cum && a.fb.cum.length > 0 && (
+            <div class="cum">
+              <div class="muted small">Cụm cần nhớ:</div>
+              {a.fb.cum.map((c) => <div class="cum-item" onClick={() => speak(c.hanzi)}><span class="hz">{c.hanzi}</span> <span class="py-inline">{c.pinyin}</span> <span class="small">{c.vi}</span></div>)}
+            </div>
+          )}
           {a.fb.ghi_chu && <div class="small">💡 {a.fb.ghi_chu}</div>}
         </div>
       )}
