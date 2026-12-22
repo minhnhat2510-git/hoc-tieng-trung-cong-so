@@ -308,3 +308,6 @@ details summary { cursor: pointer; color: var(--muted); font-size: 12px; }
 .pick { margin-bottom: 14px; }
 .pick .chips { margin-top: 6px; }
 .pick .chip { padding: 7px 12px; font-size: 14px; }
+.rv-nav { display: flex; align-items: center; justify-content: space-between; padding: 8px 16px 0; }
+.rv-nav button:disabled { opacity: .4; }
+.rv-note { margin: 8px 16px 0; }

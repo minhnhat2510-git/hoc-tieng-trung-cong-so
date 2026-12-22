@@ -3,7 +3,7 @@ import type { Card, Word } from '../types'
 import { examplesFor, sessionById, sessionLabel, wordByKey } from '../data'
 import { fromFeedback, type Grade, previewLabel, schedule } from '../srs'
 import { setState, today, useStore } from '../store'
-import { clearReview, type SavedReview, saveReview } from '../session'
+import { clearReview, type Graded, type SavedReview, saveReview } from '../session'
 import { speak } from '../tts'
 import { FlagButton, Header, Hl, Speak } from '../ui'
 import { type Attempt, askClaude, mineFor, recordAttempt, suggestGrade } from '../attempts'
@@ -22,22 +22,31 @@ interface Props {
 export function Review({ cards, srs, title, resume, onDone }: Props) {
   const st = useStore()
   const [queue, setQueue] = useState<Card[]>(cards)
-  const [shown, setShown] = useState(resume?.shown ?? false)
+  const [liveShown, setShown] = useState(resume?.shown ?? false)
   const [hint, setHint] = useState(resume?.hint ?? false)
   const [done, setDone] = useState(resume?.done ?? 0)
   const [again, setAgain] = useState(resume?.again ?? 0)
-  const [input, setInput] = useState(resume?.input ?? '')
-  const [attemptId, setAttemptId] = useState<string | null>(resume?.attemptId ?? null)
+  const [liveInput, setInput] = useState(resume?.input ?? '')
+  const [liveAttempt, setAttemptId] = useState<string | null>(resume?.attemptId ?? null)
   const [copyNote, setCopyNote] = useState('')
-  const card = queue[0]
+  // Các câu đã chấm trong buổi này. pos: đang lùi về xem câu nào (null = câu hiện tại)
+  const [hist, setHist] = useState<Graded[]>(resume?.hist ?? [])
+  const [pos, setPos] = useState<number | null>(resume?.pos ?? null)
+  const view = pos === null ? undefined : hist[pos]
+  const card = view?.card ?? queue[0]
+  const shown = view ? true : liveShown
+  const input = view ? view.input : liveInput
+  const attemptId = view ? view.attemptId : liveAttempt
+  // Thẻ bấm "Quên" rồi gặp lại và đã chấm lần nữa: chỉ sửa được ở lần chấm sau cùng
+  const locked = pos !== null && hist.slice(pos + 1).some((h) => h.card.id === card.id)
 
   useLayoutEffect(() => {
-    if (queue.length) saveReview({ title, srs, queue, shown, hint, done, again, input, attemptId })
+    if (queue.length) saveReview({ title, srs, queue, shown: liveShown, hint, done, again, input: liveInput, attemptId: liveAttempt, hist, pos })
     else clearReview()
-  }, [queue, shown, hint, done, again, input, attemptId])
+  }, [queue, liveShown, hint, done, again, liveInput, liveAttempt, hist, pos])
 
   useEffect(() => {
-    if (card && st.settings.autoSpeak && card.kind === 'rec') speak(card.word.hanzi)
+    if (card && !view && st.settings.autoSpeak && card.kind === 'rec') speak(card.word.hanzi)
   }, [card?.id])
 
   useEffect(() => {
@@ -45,11 +54,19 @@ export function Review({ cards, srs, title, resume, onDone }: Props) {
     const onKey = (e: KeyboardEvent) => {
       if ((e.target as HTMLElement)?.closest?.('textarea, input')) return
       if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); if (!shown) reveal() }
-      if (shown && '1234'.includes(e.key)) answer(Number(e.key) as Grade)
+      if (shown && '1234'.includes(e.key)) pick(Number(e.key) as Grade)
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
   })
+
+  function goTo(p: number | null) {
+    setPos(p)
+    setCopyNote('')
+    window.scrollTo(0, 0)
+  }
+  const goBack = () => { const p = (pos ?? hist.length) - 1; if (p >= 0) goTo(p) }
+  const goNext = () => { if (pos !== null) goTo(pos + 1 < hist.length ? pos + 1 : null) }
 
   if (!card) {
     return (
@@ -60,12 +77,13 @@ export function Review({ cards, srs, title, resume, onDone }: Props) {
           <h2>Xong rồi!</h2>
           <p>Đã ôn {done} thẻ{again ? `, bấm "Quên" ${again} lần` : ''}.</p>
           <button class="btn primary" onClick={onDone}>Về trang chính</button>
+          {hist.length > 0 && <p><button class="btn" onClick={goBack}>‹ Xem lại câu trước</button></p>}
         </div>
       </div>
     )
   }
 
-  const prev = st.cards[card.id]
+  const prev = view ? view.before ?? undefined : st.cards[card.id]
 
   const attempt: Attempt | undefined = attemptId ? st.attempts.find((x) => x.id === attemptId) : undefined
   const suggested = attempt ? suggestGrade(attempt.fb?.verdict ?? attempt.auto) : null
@@ -84,7 +102,36 @@ export function Review({ cards, srs, title, resume, onDone }: Props) {
     }
   }
 
+  function resetLive() {
+    setShown(false)
+    setHint(false)
+    setInput('')
+    setAttemptId(null)
+    setCopyNote('')
+  }
+
+  function pick(g: Grade) { if (!view) answer(g); else if (!locked) regrade(view, pos!, g) }
+
+  /** Sửa mức chấm của câu đã làm: tính lại lịch từ trước lần chấm đó. Nhật ký ngày không đổi vì câu này đã được đếm. */
+  function regrade(v: Graded, at: number, g: Grade) {
+    if (g !== v.grade) {
+      if (srs) setState((s) => { s.cards[v.card.id] = schedule(v.before ?? undefined, g, today()) })
+      if (v.grade === 1 && g !== 1) {
+        // Không còn "Quên" thì bỏ lượt gặp lại đang chờ
+        setAgain((n) => n - 1); setDone((n) => n + 1)
+        if (queue[0]?.id === v.card.id) resetLive()
+        setQueue(queue.filter((c) => c.id !== v.card.id))
+      } else if (v.grade !== 1 && g === 1) {
+        setAgain((n) => n + 1); setDone((n) => n - 1)
+        setQueue([...queue.slice(0, 3), v.card, ...queue.slice(3)])
+      }
+      setHist(hist.map((h, i) => (i === at ? { ...h, grade: g } : h)))
+    }
+    goNext()
+  }
+
   function answer(g: Grade) {
+    setHist([...hist, { card, grade: g, input, attemptId, before: st.cards[card.id] ?? null }].slice(-50))
     if (srs) {
       setState((s) => {
         const day = today()
@@ -101,11 +148,7 @@ export function Review({ cards, srs, title, resume, onDone }: Props) {
       rest.splice(Math.min(rest.length, 3), 0, card)
     } else setDone((n) => n + 1)
     setQueue(rest)
-    setShown(false)
-    setHint(false)
-    setInput('')
-    setAttemptId(null)
-    setCopyNote('')
+    resetLive()
   }
 
   const sessId = card.kind === 'sent' ? card.session : card.word.sessions[0]
@@ -115,6 +158,14 @@ export function Review({ cards, srs, title, resume, onDone }: Props) {
   return (
     <div class="screen review">
       <Header title={title} onBack={onDone} right={<span class="count">{queue.length}</span>} />
+      {hist.length > 0 && (
+        <div class="rv-nav">
+          <button class="btn sm" disabled={pos === 0} onClick={goBack}>‹ Câu trước</button>
+          {view && <span class="muted small">Đang xem lại</span>}
+          {view && <button class="btn sm" onClick={goNext}>Câu sau ›</button>}
+        </div>
+      )}
+      {view && <p class="muted small center rv-note">{locked ? 'Câu này bạn đã gặp lại và chấm lần nữa ở sau. Muốn sửa thì sửa ở lần chấm sau.' : 'Khung đậm là mức bạn đã chấm. Chọn mức khác để sửa, hoặc bấm "Câu sau" để giữ nguyên.'}</p>}
       <div class="card" onClick={() => !shown && card.kind !== 'sent' && reveal()}>
         <div class="card-tag">
           {tag}
@@ -125,7 +176,7 @@ export function Review({ cards, srs, title, resume, onDone }: Props) {
         </div>
 
         {card.kind === 'sent' ? (
-          <SentenceCard card={card} shown={shown} hint={hint} onHint={() => setHint(true)} input={input} setInput={setInput} attempt={attempt} copyNote={copyNote} />
+          <SentenceCard key={(view ? 'h' + pos : 'live') + card.id} card={card} shown={shown} hint={hint} onHint={() => setHint(true)} input={input} setInput={setInput} attempt={attempt} copyNote={copyNote} />
         ) : (
           <WordCard word={card.word} kind={card.kind} shown={shown} />
         )}
@@ -136,17 +187,19 @@ export function Review({ cards, srs, title, resume, onDone }: Props) {
       <div class="answer-bar">
         {!shown ? (
           <button class="btn primary wide" onClick={reveal}>{card.kind === 'sent' && input.trim() ? 'Kiểm tra' : 'Hiện đáp án'}</button>
+        ) : locked ? (
+          <button class="btn primary wide" onClick={goNext}>Câu sau ›</button>
         ) : srs ? (
           ([1, 2, 3, 4] as Grade[]).map((g) => (
-            <button class={'grade g' + g + (suggested === g ? ' suggest' : '')} onClick={() => answer(g)}>
+            <button class={'grade g' + g + ((view ? view.grade : suggested) === g ? ' suggest' : '')} onClick={() => pick(g)}>
               <span>{['Quên', 'Khó', 'Được', 'Dễ'][g - 1]}</span>
               <small>{previewLabel(prev, g)}</small>
             </button>
           ))
         ) : (
           <>
-            <button class="grade g1" onClick={() => answer(1)}><span>Chưa nhớ</span><small>xem lại</small></button>
-            <button class="grade g3" onClick={() => answer(3)}><span>Nhớ rồi</span><small>tiếp</small></button>
+            <button class={'grade g1' + (view?.grade === 1 ? ' suggest' : '')} onClick={() => pick(1)}><span>Chưa nhớ</span><small>xem lại</small></button>
+            <button class={'grade g3' + (view && view.grade !== 1 ? ' suggest' : '')} onClick={() => pick(3)}><span>Nhớ rồi</span><small>tiếp</small></button>
           </>
         )}
       </div>

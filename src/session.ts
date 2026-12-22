@@ -1,9 +1,11 @@
 // Buổi ôn đang dở: lưu lại để không mất khi chuyển sang app Claude rồi quay lại (iOS có thể đóng app chạy nền).
 import type { Card } from './types'
-import { today } from './store'
+import { type CardState, today } from './store'
 
 const KEY = 'tq-ontap.session'
-export interface SavedReview { title: string; srs: boolean; queue: Card[]; shown: boolean; hint: boolean; done: number; again: number; input: string; attemptId: string | null }
+/** Một câu đã chấm trong buổi ôn, để lùi lại xem hoặc sửa mức chấm. before: lịch của thẻ trước khi chấm. */
+export interface Graded { card: Card; grade: 1 | 2 | 3 | 4; input: string; attemptId: string | null; before: CardState | null }
+export interface SavedReview { title: string; srs: boolean; queue: Card[]; shown: boolean; hint: boolean; done: number; again: number; input: string; attemptId: string | null; hist?: Graded[]; /** vị trí đang xem lại trong hist, null = câu hiện tại */ pos?: number | null }
 
 export function saveReview(r: SavedReview) {
   try { localStorage.setItem(KEY, JSON.stringify({ ...r, day: today() })) } catch { /* không lưu được thì thôi, tiến độ vẫn lưu riêng */ }
