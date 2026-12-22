@@ -1,13 +1,17 @@
 import { useMemo } from 'preact/hooks'
 import type { Card } from '../types'
-import { buildToday, stats, streak } from '../srs'
-import { dayLog, dayTotal, useStore } from '../store'
+import { buildToday, pickedLessons, stats, streak } from '../srs'
+import { dayLog, dayTotal, setState, useStore } from '../store'
 import { Header } from '../ui'
-import { sessions, sessionLabel } from '../data'
+import { lessonName, lessons, sessions, sessionLabel } from '../data'
 
 export function Today({ start, openSession, goSettings }: { start: (cards: Card[]) => void; openSession: (id: string) => void; goSettings?: () => void }) {
   const st = useStore()
-  const { due, fresh } = useMemo(() => buildToday(st), [st])
+  const { due, fresh, otherDue } = useMemo(() => buildToday(st), [st])
+  // Hết hạn mức thẻ mới mà vẫn còn thẻ chưa học: cho học thêm
+  const more = useMemo(() => (fresh.length ? [] : buildToday(st, true).fresh), [st, fresh])
+  const pick = pickedLessons(st)
+  const setPick = (v: number[]) => setState((x) => { x.settings.todayLessons = [...v].sort((a, b) => a - b) })
   const s = stats(st)
   const log = dayLog(st)
   const str = streak(st)
@@ -39,11 +43,22 @@ export function Today({ start, openSession, goSettings }: { start: (cards: Card[
             <div><b class="n-new">{fresh.length}</b><span>thẻ mới</span></div>
             <div><b>{dayTotal(log)}</b><span>đã làm hôm nay</span></div>
           </div>
+          <div class="pick">
+            <div class="muted small">Ôn bài nào? (chọn được nhiều bài)</div>
+            <div class="chips">
+              <button class={'chip' + (pick.length ? '' : ' on')} onClick={() => setPick([])}>Theo thứ tự</button>
+              {lessons.map((l) => (
+                <button class={'chip' + (pick.includes(l) ? ' on' : '')} onClick={() => setPick(pick.includes(l) ? pick.filter((x) => x !== l) : [...pick, l])}>{lessonName(l)}</button>
+              ))}
+            </div>
+          </div>
           {total > 0 ? (
             <button class="btn primary wide big" onClick={() => start(mixed())}>Bắt đầu ôn ({total})</button>
           ) : (
-            <div class="all-done">✅ Hôm nay ôn xong rồi. Muốn học thêm thì vào tab <b>Bài học</b> hoặc <b>Luyện tập</b>.</div>
+            <div class="all-done">✅ {pick.length ? 'Đã ôn xong phần của bài đang chọn.' : 'Hôm nay ôn xong rồi.'} Muốn học thêm thì vào tab <b>Bài học</b> hoặc <b>Luyện tập</b>.</div>
           )}
+          {more.length > 0 && <button class="btn wide" style={{ marginTop: '8px' }} onClick={() => start(more)}>➕ Học thêm {more.length} thẻ mới</button>}
+          {otherDue.length > 0 && <button class="btn wide" style={{ marginTop: '8px' }} onClick={() => start(otherDue)}>Ôn {otherDue.length} thẻ đến hạn của bài khác</button>}
         </div>
 
         {needBackup && (

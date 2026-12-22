@@ -3,7 +3,7 @@ import type { Attempt, Drill, Report } from './attempts'
 import { loadRaw, saveRaw } from './persist'
 
 export interface CardState { due: number; ivl: number; ease: number; reps: number; lapses: number; last: number }
-export interface Settings { newPerDay: number; revPerDay: number; includeExtra: boolean; sentCards: boolean; sentPerDay: number; cumPerDay: number; showPinyin: boolean; rate: number; autoSpeak: boolean; voiceURI: string; voiceURI2: string; useAudio: boolean; claudeChat: string; claudeIntroFor: string; lastBackup: number; autoCopy: boolean }
+export interface Settings { newPerDay: number; revPerDay: number; includeExtra: boolean; sentCards: boolean; sentPerDay: number; cumPerDay: number; /** Bài chọn ở "Ôn hôm nay"; rỗng = lần lượt từ Bài 1 */ todayLessons: number[]; showPinyin: boolean; rate: number; autoSpeak: boolean; voiceURI: string; voiceURI2: string; useAudio: boolean; claudeChat: string; claudeIntroFor: string; lastBackup: number; autoCopy: boolean }
 export interface Flag { label: string; at: number; note: string }
 export interface DayLog { new: number; rev: number; newSent?: number; /** cụm cần nhớ và câu luyện lỗi */ newCum?: number }
 export interface State {
@@ -17,7 +17,7 @@ export interface State {
   reports: Report[]
 }
 
-export const defaultSettings: Settings = { newPerDay: 15, revPerDay: 100, includeExtra: true, sentCards: true, sentPerDay: 5, cumPerDay: 5, showPinyin: true, rate: 0.85, autoSpeak: false, voiceURI: '', voiceURI2: '', useAudio: true, claudeChat: '', claudeIntroFor: '', lastBackup: 0, autoCopy: true }
+export const defaultSettings: Settings = { newPerDay: 15, revPerDay: 100, includeExtra: true, sentCards: true, sentPerDay: 5, cumPerDay: 5, todayLessons: [], showPinyin: true, rate: 0.85, autoSpeak: false, voiceURI: '', voiceURI2: '', useAudio: true, claudeChat: '', claudeIntroFor: '', lastBackup: 0, autoCopy: true }
 
 function fromObj(s: Partial<State>): State {
   return { version: 1, cards: s.cards ?? {}, log: s.log ?? {}, flags: s.flags ?? {}, settings: { ...defaultSettings, ...s.settings }, attempts: s.attempts ?? [], drills: s.drills ?? [], reports: s.reports ?? [] }

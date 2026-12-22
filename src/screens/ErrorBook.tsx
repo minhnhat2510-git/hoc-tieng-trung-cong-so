@@ -70,7 +70,7 @@ export function ErrorBook({ onExit, cram }: { onExit: () => void; cram: (cards: 
         )}
 
         <button class="btn primary wide" onClick={retry}>🔁 Luyện lại câu sai và câu luyện lỗi</button>
-        {news.length > 0 && <button class="btn wide" style={{ marginTop: 8 }} onClick={() => cram([...news].reverse(), 'Luyện cụm trong câu mới')}>🌱 Luyện cụm trong câu mới ({news.length})</button>}
+        {news.length > 0 && <button class="btn wide" style={{ marginTop: '8px' }} onClick={() => cram([...news].reverse(), 'Luyện cụm trong câu mới')}>🌱 Luyện cụm trong câu mới ({news.length})</button>}
 
         {cums.length > 0 && (
           <>

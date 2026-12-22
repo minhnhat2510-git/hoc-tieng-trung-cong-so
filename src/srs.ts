@@ -1,6 +1,6 @@
 import type { Card } from './types'
 import { cauMoiCards, collocCards, drillCards } from './attempts'
-import { cardsFor, lessons, sentenceCards, words } from './data'
+import { cardsFor, lessons, sentenceCards, sessionById, words } from './data'
 import { type CardState, type State, dayLog, dayTotal, today } from './store'
 
 export type Grade = 1 | 2 | 3 | 4 // Quên / Khó / Được / Dễ
@@ -61,44 +61,59 @@ function unlockedLessons(st: State): Set<number> {
   return open
 }
 
-/** Thẻ đến hạn và thẻ mới cho hôm nay. */
-export function buildToday(st: State): { due: Card[]; fresh: Card[] } {
+/** Bài đang chọn ở "Ôn hôm nay" (bỏ số bài không còn tồn tại). */
+export function pickedLessons(st: State): number[] { return st.settings.todayLessons.filter((l) => lessons.includes(l)) }
+
+/** Bài được chọn mà thẻ thuộc về. Một từ có thể xuất hiện ở nhiều bài. */
+function lessonIn(c: Card, pick: number[]): number | undefined {
+  if (c.kind === 'sent') return pick.find((l) => l === c.lesson)
+  return pick.find((l) => l === c.word.lesson) ?? pick.find((l) => c.word.sessions.some((id) => sessionById.get(id)?.lesson === l))
+}
+
+/** Xếp xen kẽ: mỗi bài được chọn góp lần lượt một thẻ. Từ của chính bài đó đứng trước từ cũ gặp lại trong bài. */
+function roundRobin(cards: Card[], pick: number[]): Card[] {
+  const old = (c: Card, l: number) => Number(c.kind !== 'sent' && c.word.lesson !== l)
+  const by = pick.map((l) => cards.filter((c) => lessonIn(c, pick) === l).sort((a, b) => old(a, l) - old(b, l))), out: Card[] = []
+  for (let i = 0; i < Math.max(0, ...by.map((b) => b.length)); i++) for (const b of by) if (b[i]) out.push(b[i])
+  return out
+}
+
+/** Thẻ đến hạn và thẻ mới cho hôm nay.
+ *  Có chọn bài: chỉ lấy thẻ của các bài đó (cộng thẻ từ nhận xét của Claude); thẻ đến hạn của bài khác trả về ở otherDue.
+ *  extra: học thêm sau khi đã đủ hạn mức thẻ mới trong ngày. */
+export function buildToday(st: State, extra = false): { due: Card[]; fresh: Card[]; otherDue: Card[] } {
   const day = today()
   const log = dayLog(st, day)
   const all = allCards(st)
-  const due = all
+  const pick = pickedLessons(st)
+  const wanted = (c: Card) => !pick.length || fromFeedback(c) || lessonIn(c, pick) !== undefined
+  const revLeft = Math.max(0, st.settings.revPerDay - log.rev)
+  const allDue = all
     .filter((c) => st.cards[c.id] && st.cards[c.id].due <= day)
     .sort((a, b) => st.cards[a.id].due - st.cards[b.id].due)
-    .slice(0, Math.max(0, st.settings.revPerDay - log.rev))
-  let newLeft = Math.max(0, st.settings.newPerDay - log.new)
-  let sentLeft = Math.max(0, st.settings.sentPerDay - (log.newSent ?? 0))
-  let cumLeft = Math.max(0, st.settings.cumPerDay - (log.newCum ?? 0))
+  const due = allDue.filter(wanted).slice(0, revLeft)
+  const otherDue = allDue.filter((c) => !wanted(c)).slice(0, revLeft - due.length)
+
   const open = unlockedLessons(st)
-  const fresh: Card[] = []
-  for (const c of all) {
-    if (st.cards[c.id]) continue
-    if (fromFeedback(c)) {
-      // Không cần chờ mở khóa theo bài
-      if (cumLeft <= 0) continue
-      cumLeft--
-    } else if (c.kind === 'sent') {
-      if (sentLeft <= 0 || !open.has(c.lesson)) continue
-      sentLeft--
-    } else {
-      if (newLeft <= 0) continue
-      if (c.kind === 'prod') {
-        // Thẻ Việt → Hán chỉ mở khi thẻ nhận diện đã học từ hôm trước
-        const r = st.cards['rec:' + c.word.key]
-        if (!r || r.reps < 1 || r.last >= day) continue
-      }
-      newLeft--
-    }
-    fresh.push(c)
-  }
-  // Ưu tiên thẻ Việt → Hán đã mở (từ đã quen) trước thẻ từ mới hoàn toàn, thẻ câu để cuối
-  const rank = (c: Card) => (c.kind === 'prod' ? 0 : c.kind === 'rec' ? 1 : 2)
-  fresh.sort((a, b) => rank(a) - rank(b))
-  return { due, fresh }
+  const ready = all.filter((c) => {
+    if (st.cards[c.id] || !wanted(c)) return false
+    if (fromFeedback(c) || c.kind === 'rec') return true
+    // Bài tự chọn thì mở câu dịch ngay, không cần học đủ một nửa số từ trước
+    if (c.kind === 'sent') return pick.length > 0 || open.has(c.lesson)
+    // Thẻ Việt → Hán chỉ mở khi thẻ nhận diện đã học từ hôm trước
+    const r = st.cards['rec:' + c.word.key]
+    return !!r && r.reps >= 1 && r.last < day
+  })
+  const order = (cards: Card[]) => (pick.length ? roundRobin(cards, pick) : cards)
+  const left = (perDay: number, used = 0) => Math.max(0, extra ? perDay : perDay - used)
+  const newWords = order(ready.filter((c) => c.kind !== 'sent')).slice(0, left(st.settings.newPerDay, log.new))
+  const fresh = [
+    // Ưu tiên thẻ Việt → Hán đã mở (từ đã quen) trước thẻ từ mới hoàn toàn, thẻ câu để cuối
+    ...newWords.filter((c) => c.kind === 'prod'), ...newWords.filter((c) => c.kind === 'rec'),
+    ...ready.filter(fromFeedback).slice(0, left(st.settings.cumPerDay, log.newCum)),
+    ...order(ready.filter((c) => c.kind === 'sent' && !fromFeedback(c))).slice(0, left(st.settings.sentPerDay, log.newSent)),
+  ]
+  return { due, fresh, otherDue }
 }
 
 export function stats(st: State) {

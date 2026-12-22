@@ -305,3 +305,6 @@ details summary { cursor: pointer; color: var(--muted); font-size: 12px; }
 .save-fail { background: #fff3cd; color: #5c4400; padding: calc(10px + env(safe-area-inset-top)) 14px 10px; font-size: 14px; }
 .save-fail .btn { margin-left: 6px; }
 .vi-by { font-size: 11px; color: var(--muted); }
+.pick { margin-bottom: 14px; }
+.pick .chips { margin-top: 6px; }
+.pick .chip { padding: 7px 12px; font-size: 14px; }
