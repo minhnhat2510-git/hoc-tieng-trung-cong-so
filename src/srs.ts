@@ -1,5 +1,5 @@
 import type { Card } from './types'
-import { collocCards, drillCards } from './attempts'
+import { cauMoiCards, collocCards, drillCards } from './attempts'
 import { cardsFor, lessons, sentenceCards, words } from './data'
 import { type CardState, type State, dayLog, dayTotal, today } from './store'
 
@@ -37,14 +37,16 @@ export function previewLabel(prev: CardState | undefined, g: Grade): string {
 }
 
 function allCards(st: State): Card[] {
-  // Cụm cần nhớ và câu luyện lỗi xen kẽ nhau để không loại nào chiếm hết hạn mức
-  const cum = collocCards(st.attempts), drill = drillCards(st.drills), mix: Card[] = []
-  for (let i = 0; i < Math.max(cum.length, drill.length); i++) { if (drill[i]) mix.push(drill[i]); if (cum[i]) mix.push(cum[i]) }
+  // Câu luyện lỗi, câu mới, cụm cần nhớ xen kẽ nhau (chỉ tính thẻ chưa học) để không loại nào chiếm hết hạn mức
+  const kinds = [drillCards(st.drills), cauMoiCards(st.attempts, st.cards), collocCards(st.attempts)]
+  const mix = kinds.flatMap((k) => k.filter((c) => st.cards[c.id]))
+  const wait = kinds.map((k) => k.filter((c) => !st.cards[c.id]))
+  for (let i = 0; i < Math.max(...wait.map((k) => k.length)); i++) for (const k of wait) if (k[i]) mix.push(k[i])
   return [...cardsFor(st.settings.includeExtra), ...mix, ...(st.settings.sentCards ? sentenceCards() : [])]
 }
 
-/** Thẻ sinh ra từ nhận xét của Claude: cụm cần nhớ (c-) và câu luyện lỗi (d-). Có hạn mức riêng mỗi ngày. */
-export function fromFeedback(c: Card) { return c.kind === 'sent' && /^[cd]-/.test(c.sent.id) }
+/** Thẻ sinh ra từ nhận xét của Claude: cụm cần nhớ (c-), câu mới luyện cụm (n-) và câu luyện lỗi (d-). Có hạn mức riêng mỗi ngày. */
+export function fromFeedback(c: Card) { return c.kind === 'sent' && /^[cdn]-/.test(c.sent.id) }
 
 /** Bài đã học ít nhất một nửa số từ chính thì mở thẻ dịch câu của bài đó. */
 function unlockedLessons(st: State): Set<number> {

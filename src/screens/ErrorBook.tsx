@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'preact/hooks'
 import type { Card } from '../types'
 import { translatable } from '../data'
-import { type Attempt, allCollocs, drillCards, exportAttempts, importReview } from '../attempts'
+import { type Attempt, allCollocs, cauMoiCards, collocCards, drillCards, exportAttempts, importReview } from '../attempts'
 import { speak } from '../tts'
 import { useStore } from '../store'
 import { Header, shareOrDownload } from '../ui'
@@ -15,6 +15,7 @@ export function ErrorBook({ onExit, cram }: { onExit: () => void; cram: (cards: 
   const [type, setType] = useState<string | null>(null)
   const [msg, setMsg] = useState('')
   const [allCum, setAllCum] = useState(false)
+  const news = useMemo(() => cauMoiCards(st.attempts, st.cards, false), [st.attempts, st.cards])
   const cums = useMemo(() => allCollocs(st.attempts), [st.attempts])
 
   // Sổ lỗi chỉ tính theo nhận xét của Claude, không theo độ giống chữ với đáp án gốc
@@ -41,6 +42,7 @@ export function ErrorBook({ onExit, cram }: { onExit: () => void; cram: (cards: 
     const ids = new Set([...last.values()].filter((a) => a.fb && verdict(a) !== 'dung').map((a) => a.sentId))
     const cards: Card[] = [
       ...translatable.filter((t) => ids.has(t.sent.id)).map((t) => ({ id: 'sent:' + t.sent.id, kind: 'sent' as const, ...t })),
+      ...[...collocCards(st.attempts), ...news].filter((c) => c.kind === 'sent' && ids.has(c.sent.id)),
       ...drillCards(st.drills).filter((c) => c.kind === 'sent' && (ids.has(c.sent.id) || !st.cards[c.id])),
     ]
     if (!cards.length) { setMsg('Chưa có câu nào cần luyện lại.'); return }
@@ -68,6 +70,7 @@ export function ErrorBook({ onExit, cram }: { onExit: () => void; cram: (cards: 
         )}
 
         <button class="btn primary wide" onClick={retry}>🔁 Luyện lại câu sai và câu luyện lỗi</button>
+        {news.length > 0 && <button class="btn wide" style={{ marginTop: 8 }} onClick={() => cram([...news].reverse(), 'Luyện cụm trong câu mới')}>🌱 Luyện cụm trong câu mới ({news.length})</button>}
 
         {cums.length > 0 && (
           <>

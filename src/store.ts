@@ -46,8 +46,9 @@ export function useStore(): State {
 }
 
 /** Số ngày (theo giờ máy) kể từ 1970, ngày mới bắt đầu lúc 4 giờ sáng. */
-export function today(): number {
-  const d = new Date(Date.now() - 4 * 3600 * 1000)
+export function today(): number { return dayOf(Date.now()) }
+export function dayOf(ts: number): number {
+  const d = new Date(ts - 4 * 3600 * 1000)
   return Math.floor((d.getTime() - d.getTimezoneOffset() * 60000) / 86400000)
 }
 /** Số thẻ đã làm trong ngày. */

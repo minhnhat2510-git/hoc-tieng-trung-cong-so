@@ -1,6 +1,7 @@
 import { useState } from 'preact/hooks'
+import { today } from '../store'
 import { speak } from '../tts'
-import { type Attempt, VERDICT_LABEL, askClaude, diffChars, savePasted } from '../attempts'
+import { type Attempt, VERDICT_LABEL, askClaude, cauMoiDay, diffChars, savePasted } from '../attempts'
 
 /** Câu người học viết, tô màu chỗ sai/thiếu so với đáp án. */
 export function DiffLine({ a }: { a: Attempt }) {
@@ -73,6 +74,7 @@ export function AttemptView({ a, compact, book, note0 }: { a: Attempt; compact?:
               {a.fb.cum.map((c) => <div class="cum-item" onClick={() => speak(c.hanzi)}><span class="hz">{c.hanzi}</span> <span class="py-inline">{c.pinyin}</span> <span class="small">{c.vi}</span></div>)}
             </div>
           )}
+          {a.fb.cau_moi && !a.sentId.startsWith('n-') && <div class="small">🌱 Đã có câu mới để luyện cụm{cauMoiDay(a.fb) > today() ? `, vào "Ôn hôm nay" sau ${cauMoiDay(a.fb) - today()} ngày nữa` : ''}.</div>}
           {a.fb.ghi_chu && <div class="small">💡 {a.fb.ghi_chu}</div>}
         </div>
       )}

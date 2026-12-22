@@ -110,7 +110,7 @@ export function Review({ cards, srs, title, resume, onDone }: Props) {
 
   const sessId = card.kind === 'sent' ? card.session : card.word.sessions[0]
   const sess = sessionById.get(sessId)
-  const tag = card.kind === 'rec' ? 'Chữ Hán → nghĩa' : card.kind === 'prod' ? 'Tiếng Việt → chữ Hán' : card.kind === 'sent' && card.sent.group === 'Cụm cần nhớ' ? 'Cụm cần nhớ · Việt → Trung' : 'Dịch câu Việt → Trung'
+  const tag = card.kind === 'rec' ? 'Chữ Hán → nghĩa' : card.kind === 'prod' ? 'Tiếng Việt → chữ Hán' : card.kind === 'sent' && card.sent.group === 'Cụm cần nhớ' ? 'Cụm cần nhớ · Việt → Trung' : card.kind === 'sent' && card.sent.group === 'Câu mới' ? 'Câu mới luyện cụm · Việt → Trung' : 'Dịch câu Việt → Trung'
 
   return (
     <div class="screen review">
@@ -209,10 +209,10 @@ function SentenceCard({ card, shown, hint, onHint, input, setInput, attempt, cop
         <div class="vi-big sent-vi">{x.vi}</div>
         {x.ctx && <div class="muted small ctx">trong câu: {x.ctx}</div>}
       </div>
-      {!shown && keys.length > 0 && (
+      {!shown && (keys.length > 0 || !!x.cum?.length) && (
         hint
-          ? <div class="hint-box">{keys.map((w) => <span class="chip">{w.hanzi} <small>{w.pinyin}</small></span>)}</div>
-          : <button class="btn sm" onClick={(e) => { e.stopPropagation(); onHint() }}>💡 Gợi ý từ khóa</button>
+          ? <div class="hint-box">{x.cum?.map((c) => <span class="chip">{c.hanzi} <small>{c.pinyin}</small></span>)}{keys.map((w) => <span class="chip">{w.hanzi} <small>{w.pinyin}</small></span>)}</div>
+          : <button class="btn sm" onClick={(e) => { e.stopPropagation(); onHint() }}>💡 {x.cum?.length ? 'Gợi ý cụm cần dùng' : 'Gợi ý từ khóa'}</button>
       )}
       {!shown && (
         <div class="type-box" onClick={(e) => e.stopPropagation()}>
@@ -246,6 +246,7 @@ function SentenceCard({ card, shown, hint, onHint, input, setInput, attempt, cop
             </>
           )}
           {attempt && <AttemptView a={attempt} note0={copyNote} />}
+          {x.cum && <div class="vi-by">Câu do Claude soạn để luyện cụm {x.cum.map((c) => c.hanzi).join(', ')}</div>}
           {x.viBy && <div class="vi-by">Câu tiếng Việt do Claude dịch bổ sung</div>}
           <div class="card-foot"><FlagButton id={x.id} label={`${x.hanzi} – ${x.vi}`} /></div>
         </div>

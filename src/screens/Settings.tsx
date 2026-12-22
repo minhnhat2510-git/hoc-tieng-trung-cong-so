@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'preact/hooks'
+import { introSent } from '../attempts'
 import { exportJSON, importJSON, mergeJSON, setState, useStore } from '../store'
 import { speak, ttsSupported, zhVoices } from '../tts'
 import { Header, shareOrDownload } from '../ui'
@@ -42,7 +43,7 @@ export function Settings() {
             <input type="number" min={0} max={50} value={s.sentPerDay} onChange={(e) => set('sentPerDay', Math.max(0, Number((e.target as HTMLInputElement).value) || 0))} />
           </label>
         )}
-        <label>Cụm và câu luyện lỗi mới mỗi ngày (từ nhận xét của Claude)
+        <label>Cụm, câu mới luyện cụm và câu luyện lỗi mỗi ngày (từ nhận xét của Claude)
           <input type="number" min={0} max={50} value={s.cumPerDay} onChange={(e) => set('cumPerDay', Math.max(0, Number((e.target as HTMLInputElement).value) || 0))} />
         </label>
         <label class="check"><input type="checkbox" checked={s.includeExtra} onChange={(e) => set('includeExtra', (e.target as HTMLInputElement).checked)} /> Học cả từ mở rộng (sau từ chính của mỗi bài)</label>
@@ -86,10 +87,10 @@ export function Settings() {
           <input type="text" placeholder="vd: Chấm câu dịch tiếng Trung" value={s.claudeChat}
             onChange={(e) => set('claudeChat', (e.target as HTMLInputElement).value.trim())} />
         </label>
-        <p class="muted small">Ghi tên chat bạn dùng để chấm bài (không cần link, đừng dùng nút Chia sẻ). Lần đầu bấm "Hỏi Claude", app chép kèm hướng dẫn chấm để bạn dán vào một chat mới; các lần sau chỉ chép câu cần chấm để dán vào đúng chat đó. Đổi tên ở đây khi bạn chuyển sang chat khác.</p>
+        <p class="muted small">Ghi tên chat bạn dùng để chấm bài (không cần link, đừng dùng nút Chia sẻ). App chép kèm hướng dẫn chấm cho đến khi bạn dán về nhận xét đúng mẫu; sau đó chỉ chép câu cần chấm để dán vào đúng chat đó. Đổi tên ở đây khi bạn chuyển sang chat khác.</p>
         {s.claudeChat && (
           <div class="row-btns">
-            <button class="btn sm" disabled={s.claudeIntroFor !== s.claudeChat} onClick={() => set('claudeIntroFor', '')}>Gửi lại hướng dẫn chấm ở lần hỏi sau</button>
+            <button class="btn sm" disabled={!introSent(s)} onClick={() => set('claudeIntroFor', '')}>Gửi lại hướng dẫn chấm ở lần hỏi sau</button>
           </div>
         )}
 

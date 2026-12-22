@@ -1,11 +1,13 @@
 // Bài làm dịch câu: lưu câu người học gõ, so sánh với đáp án, nhận xét từ Claude và câu luyện lỗi.
 import type { Card } from './types'
-import { getState, setState, today } from './store'
+import { type CardState, dayOf, getState, setState, today } from './store'
 
 export type Verdict = 'dung' | 'gan' | 'sai'
 export interface ErrItem { loai: string; sai: string; sua: string; vi_sao: string }
 /** Cụm từ hay đi cùng nhau (collocation) cần nhớ */
 export interface Colloc { hanzi: string; pinyin: string; vi: string }
+/** Câu mới Claude soạn: tình huống khác, dùng lại cụm vừa học */
+export interface CauMoi { vi: string; hanzi: string; pinyin: string; cum: string[] }
 export interface Feedback {
   verdict: Verdict
   errors: ErrItem[]
@@ -13,6 +15,7 @@ export interface Feedback {
   pinyin?: string
   ghi_chu?: string
   cum?: Colloc[]
+  cau_moi?: CauMoi
   at: number
   /** claude-app: dán từ ứng dụng Claude; claude-code: nhập từ file nhận xét */
   src: 'claude-app' | 'claude-code'
@@ -111,7 +114,9 @@ export function recordAttempt(sent: { id: string; vi: string; hanzi: string; pin
 }
 
 // ---------- Hỏi Claude (dùng một chat cố định trong ứng dụng Claude) ----------
-const INTRO = `Mình đang học tiếng Trung công sở (trình độ sơ–trung cấp). Mục tiêu chính: biết dùng từ đúng như người Trung Quốc thật sự nói trong công việc — tính ứng dụng, và các cụm từ hay đi cùng nhau (collocation, kiểu như khi học tiếng Anh). Trong chat này mình sẽ gửi lần lượt từng câu dịch Việt → Trung để bạn chấm. Mỗi câu gồm: id, câu tiếng Việt, đáp án tham khảo (từ giáo trình), có thể có câu đã được sửa lần trước, và câu mình viết.
+const INTRO = `(Nếu trong chat này đã có hướng dẫn chấm cũ thì dùng bản này thay thế.)
+
+Mình đang học tiếng Trung công sở (trình độ sơ–trung cấp). Mục tiêu chính: biết dùng từ đúng như người Trung Quốc thật sự nói trong công việc — tính ứng dụng, và các cụm từ hay đi cùng nhau (collocation, kiểu như khi học tiếng Anh). Trong chat này mình sẽ gửi lần lượt từng câu dịch Việt → Trung để bạn chấm. Mỗi câu gồm: id, câu tiếng Việt, đáp án tham khảo (từ giáo trình), có thể có câu đã được sửa lần trước, và câu mình viết.
 
 Với mỗi câu:
 1. Câu của mình đúng, gần đúng hay sai? Đáp án chỉ để tham khảo: câu khác đáp án nhưng đúng và tự nhiên thì là đúng, đừng sửa cho giống đáp án. Câu đúng ngữ pháp nhưng người Trung không nói vậy (dịch từng chữ, kết hợp từ gượng, sai văn phong công sở) thì là gần đúng.
@@ -119,24 +124,27 @@ Với mỗi câu:
 3. Viết lại câu của mình cho đúng và tự nhiên, giữ tối đa cách dùng từ và cấu trúc của mình (sửa ít nhất có thể).
 4. Nêu 2–4 cụm từ hay đi cùng nhau đáng nhớ trong câu này (ví dụ 负责业务, 建立信誉, 提高知名度), mỗi cụm có pinyin và nghĩa.
 5. Nếu có, nêu 1 mẹo ngắn để lần sau không sai. Nếu có câu đã sửa lần trước, cho biết lần này mình đã sửa được lỗi cũ chưa. Nếu mình lặp lại lỗi đã mắc ở câu trước trong chat này thì nhắc mình.
+6. Soạn 1 câu tiếng Việt mới để vài ngày sau mình tự dịch, nhằm luyện lại cụm ở mục 4 trong tình huống khác: chọn 1 cụm (nhiều nhất 2), ưu tiên cụm mình vừa dùng sai; tình huống công sở khác hẳn câu đang chấm, là câu người Trung thật sự hay nói; từ vựng còn lại ở trình độ sơ–trung cấp, câu tiếng Trung khoảng 8–25 chữ; câu tiếng Việt phải tự nhiên. Chỉ ghi câu này trong khối JSON ("cau_moi"), đừng nhắc tới ở phần trả lời để mình khỏi biết trước đáp án. Nếu câu cần chấm có ghi "không cần soạn câu mới" thì để "cau_moi": null.
 
 Trả lời bằng tiếng Việt, ngắn gọn. Cuối mỗi câu trả lời thêm một khối mã JSON đúng mẫu dưới đây, "tq" là id của câu, để mình dán vào app:
 \`\`\`json
-{"tq":"<id>","verdict":"dung|gan|sai","errors":[{"loai":"ngữ pháp|dùng từ|kết hợp từ|trật tự từ|thiếu từ|thừa từ|văn phong|chữ viết","sai":"…","sua":"…","vi_sao":"…"}],"sua_theo_ban":"câu đã sửa theo cách nói của mình","pinyin":"pinyin của câu đã sửa","cum":[{"hanzi":"…","pinyin":"…","vi":"…"}],"ghi_chu":"mẹo ngắn"}
+{"tq":"<id>","verdict":"dung|gan|sai","errors":[{"loai":"ngữ pháp|dùng từ|kết hợp từ|trật tự từ|thiếu từ|thừa từ|văn phong|chữ viết","sai":"…","sua":"…","vi_sao":"…"}],"sua_theo_ban":"câu đã sửa theo cách nói của mình","pinyin":"pinyin của câu đã sửa","cum":[{"hanzi":"…","pinyin":"…","vi":"…"}],"ghi_chu":"mẹo ngắn","cau_moi":{"vi":"câu tiếng Việt mới","hanzi":"câu tiếng Trung","pinyin":"…","cum":["cụm được luyện, viết đúng như trong câu"]}}
 \`\`\``
 
 function itemText(a: Attempt) {
   return `Câu cần chấm (id: ${a.id})
 Câu tiếng Việt: ${a.vi}
 Đáp án tham khảo: ${a.answer} (${a.answerPy})${a.mine ? `\nCâu đã được sửa lần trước: ${a.mine}` : ''}
-Câu mình viết: ${a.input}`
+Câu mình viết: ${a.input}${a.sentId.startsWith('n-') ? '\n(Đây là câu mới bạn đã soạn để luyện cụm: xem mình dùng cụm đã đúng chưa, không cần soạn câu mới.)' : ''}`
 }
 
-/** Lần đầu với một chat thì kèm hướng dẫn chấm, các lần sau chỉ gửi câu cần chấm. */
+/** Đổi khi sửa INTRO để chat đang dùng nhận lại hướng dẫn mới. */
+const INTRO_VER = '#2'
+export function introSent(s: { claudeChat: string; claudeIntroFor: string }) { return !!s.claudeChat && s.claudeIntroFor === s.claudeChat + INTRO_VER }
+
+/** Kèm hướng dẫn chấm cho đến khi nhận về nhận xét đúng mẫu mới (xem savePasted), sau đó chỉ gửi câu cần chấm. */
 export function claudePrompt(a: Attempt): { text: string; withIntro: boolean } {
-  const st = getState().settings
-  const key = st.claudeChat || 'new'
-  const withIntro = !st.claudeChat || st.claudeIntroFor !== key
+  const withIntro = !introSent(getState().settings)
   return { text: withIntro ? INTRO + '\n\n' + itemText(a) : itemText(a), withIntro }
 }
 
@@ -149,7 +157,6 @@ export async function askClaude(a: Attempt): Promise<string> {
     return 'Không chép được vào bộ nhớ tạm. Hãy thử lại.'
   }
   const st = getState().settings
-  if (st.claudeChat && withIntro) setState((s) => { s.settings.claudeIntroFor = st.claudeChat })
   const where = st.claudeChat ? 'chat chấm bài' : 'một chat mới'
   return withIntro
     ? `Đã chép yêu cầu (kèm hướng dẫn chấm). Mở ứng dụng Claude → ${where} → dán và gửi.`
@@ -166,6 +173,12 @@ export function parsePasted(text: string): (Partial<Feedback> & { tq?: string })
   return null
 }
 
+function cleanCauMoi(x: any): CauMoi | undefined {
+  if (!x?.vi || !/[\u3400-\u9fff]/.test(String(x.hanzi ?? ''))) return undefined
+  const cum = (Array.isArray(x.cum) ? x.cum : [x.cum]).map((c: any) => String(c?.hanzi ?? c ?? '').trim()).filter(Boolean)
+  return { vi: String(x.vi).trim(), hanzi: String(x.hanzi).trim(), pinyin: String(x.pinyin ?? ''), cum }
+}
+
 function cleanFb(o: any, src: Feedback['src']): Feedback {
   const v: Verdict = ['dung', 'gan', 'sai'].includes(o?.verdict) ? o.verdict : 'sai'
   return {
@@ -175,6 +188,7 @@ function cleanFb(o: any, src: Feedback['src']): Feedback {
     pinyin: o?.pinyin ? String(o.pinyin) : undefined,
     ghi_chu: o?.ghi_chu ? String(o.ghi_chu) : undefined,
     cum: Array.isArray(o?.cum) ? o.cum.filter((c: any) => c?.hanzi).map((c: any) => ({ hanzi: String(c.hanzi), pinyin: String(c.pinyin ?? ''), vi: String(c.vi ?? '') })) : undefined,
+    cau_moi: cleanCauMoi(o?.cau_moi),
     at: Date.now(), src,
   }
 }
@@ -183,6 +197,8 @@ function cleanFb(o: any, src: Feedback['src']): Feedback {
 function applyFb(s: import('./store').State, id: string, fb: Feedback) {
   const a = s.attempts.find((x) => x.id === id)
   if (!a) return false
+  // Câu mới đã đưa vào lịch ôn thì giữ nguyên, kể cả khi dán nhận xét lần nữa
+  if (a.fb?.cau_moi && s.cards['sent:n-' + id]) fb.cau_moi = a.fb.cau_moi
   a.fb = fb
   if (fb.verdict === 'sai') { const c = s.cards['sent:' + a.sentId]; if (c) { c.due = Math.min(c.due, today()); c.ivl = 0; c.reps = 0 } }
   return true
@@ -192,7 +208,13 @@ export function savePasted(id: string, text: string): string | null {
   const o = parsePasted(text)
   if (!o) return 'Không thấy khối JSON có "tq" trong đoạn đã dán.'
   if (o.tq && o.tq !== id) return 'Khối JSON này thuộc câu khác.'
-  setState((s) => { applyFb(s, id, cleanFb(o, 'claude-app')) })
+  setState((s) => {
+    applyFb(s, id, cleanFb(o, 'claude-app'))
+    // Nhận xét có mục "cau_moi" nghĩa là chat đã theo hướng dẫn mới; thiếu thì lần sau gửi lại hướng dẫn
+    const isNew = s.attempts.find((x) => x.id === id)?.sentId.startsWith('n-')
+    if ('cau_moi' in o) s.settings.claudeIntroFor = s.settings.claudeChat && s.settings.claudeChat + INTRO_VER
+    else if (!isNew) s.settings.claudeIntroFor = ''
+  })
   return null
 }
 
@@ -230,6 +252,30 @@ export function collocCards(attempts: Attempt[]): Card[] {
     id: 'sent:c-' + c.hanzi, kind: 'sent' as const, lesson: 0, session: '',
     sent: { id: 'c-' + c.hanzi, hanzi: c.hanzi, pinyin: c.pinyin, vi: c.vi, hl: [], word: null, group: 'Cụm cần nhớ', ctx: c.vi_cau },
   }))
+}
+
+/** Số ngày chờ trước khi câu mới vào "Ôn hôm nay", để không làm theo trí nhớ ngắn hạn. */
+export const CAU_MOI_WAIT = 3
+/** Ngày (số thứ tự như today()) câu mới bắt đầu vào lịch ôn. */
+export function cauMoiDay(fb: Feedback) { return dayOf(fb.at) + CAU_MOI_WAIT }
+
+/** Thẻ câu mới luyện cụm. Mỗi câu gốc chỉ giữ câu mới gần nhất chưa học (để không dồn ứ) cùng các câu đã học.
+ *  Câu chấm từ chính thẻ câu mới thì không sinh thêm. ready: chỉ lấy câu đã qua thời gian chờ. */
+export function cauMoiCards(attempts: Attempt[], cards: Record<string, CardState>, ready = true): Card[] {
+  const day = today(), waiting = new Map<string, Card>(), out: Card[] = []
+  for (const a of attempts) {
+    const x = a.fb?.cau_moi
+    if (!x || a.sentId.startsWith('n-')) continue
+    const id = 'n-' + a.id
+    const py = new Map((a.fb!.cum ?? []).map((c) => [c.hanzi, c.pinyin]))
+    const card: Card = {
+      id: 'sent:' + id, kind: 'sent', lesson: 0, session: '',
+      sent: { id, hanzi: x.hanzi, pinyin: x.pinyin, vi: x.vi, hl: x.cum, word: null, group: 'Câu mới', cum: x.cum.map((h) => ({ hanzi: h, pinyin: py.get(h) ?? '' })) },
+    }
+    if (cards[card.id]) out.push(card)
+    else if (!ready || cauMoiDay(a.fb!) <= day) { waiting.delete(a.sentId); waiting.set(a.sentId, card) }
+  }
+  return [...out, ...waiting.values()]
 }
 
 export function drillCards(drills: Drill[]): Card[] {
