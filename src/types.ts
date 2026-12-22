@@ -4,7 +4,7 @@ export interface Sentence { id: string; hanzi: string; pinyin: string; vi: strin
 export interface Table { head: string[]; rows: string[][] }
 export interface Structure { id: string; pattern: string; pinyin: string; meaning: string; notes: string[]; examples: string[]; tables: Table[] }
 export interface Pattern { pattern: string; pinyin: string; vi: string }
-export interface DialogLine { who: string; hanzi: string; pinyin: string; vi?: string; hl: string[] }
+export interface DialogLine { who: string; hanzi: string; pinyin: string; vi?: string; /** 'claude': nghĩa do Claude dịch */ viBy?: string; hl: string[] }
 export interface Dialogue { title: string; lines: DialogLine[] }
 export type Note = string | { table: Table }
 

@@ -671,7 +671,7 @@
       "pinyin": "(Wǒ zài … (zhǔyào) fùzé … yèwù)",
       "meaning": "Tôi phụ trách mảng … ở …",
       "notes": [
-        "Mẫu cô ghi lên bảng: 你们在单位负责什么业务？ *Nǐmen zài dānwèi fùzé shénme yèwù?* (Ở đơn vị các bạn phụ trách mảng gì?)"
+        "Mẫu cô ghi lên bảng: 你们在单位负责什么业务？ *Nǐmen zài dānwèi fùzé shénme yèwù?* → Ở đơn vị, các bạn phụ trách mảng gì?"
       ],
       "examples": [
         "s-1uu9k2r"
@@ -684,7 +684,7 @@
       "pinyin": "+ nơi chốn + hành động (zài …)",
       "meaning": "",
       "notes": [
-        "Cô hỏi: \"Tôi mua cái này tại siêu thị\" là 我**在超市**买这个 (wǒ zài chāoshì mǎi zhège), không nói 我买这个在超市. Cô dọa: buổi sau ai đặt 在 ở cuối câu thì \"biết tay\"."
+        "Cô hỏi: \"Tôi mua cái này tại siêu thị\" là 我**在超市**买这个 (wǒ zài chāoshì mǎi zhège), không nói 我买这个在超市 (wǒ mǎi zhège zài chāoshì). Cô dọa: buổi sau ai đặt 在 (zài) ở cuối câu thì \"biết tay\"."
       ],
       "examples": [],
       "tables": []
@@ -716,7 +716,7 @@
     {
       "pattern": "在……中",
       "pinyin": "zài … zhōng",
-      "vi": "trong … (vd 在跨国贸易中 trong thương mại quốc tế)"
+      "vi": "trong … (vd 在跨国贸易中 zài kuàguó màoyì zhōng, trong thương mại quốc tế)"
     },
     {
       "pattern": "随着……扩大",
@@ -747,8 +747,8 @@
   "notes": [
     "**Từ trong khóa này mang văn phong trang trọng, gần văn viết.** Ví dụ **良好** (liánghǎo) trang trọng hơn **好** (hǎo). Trong giao tiếp làm ăn nên tập dùng **kính ngữ** (您 nín, 贵公司 guì gōngsī).",
     "**Ba từ \"khách hàng\"**, phải dùng cho đúng:\n- **客户** (kèhù): khách hàng thương mại **B2B**, công ty với công ty, hợp tác lâu dài, có hợp đồng.\n- **顾客** (gùkè): khách **mua lẻ** ở cửa hàng, siêu thị, tiệm tạp hóa.\n- **客人** (kèrén): khách **dùng dịch vụ** (homestay, nhà hàng, tiệm gội đầu, taxi). Nghĩa khác: **khách đến nhà chơi**.",
-    "**Lượng từ 家 (jiā) và 所 (suǒ):**\n- **家** dùng cho nơi **có hoạt động mua bán**, \"có đồng tiền ra vào\": 一家公司 (yì jiā gōngsī), 一家商店 (yì jiā shāngdiàn), ngân hàng, siêu thị.\n- **所** dùng cho **cơ quan, trường học, đơn vị nhà nước**: 一所学校 (yì suǒ xuéxiào). Trường học **không** dùng 家.\n- Với 公司 dùng **家** hay **个** (gè) đều được. Nói thì tùy ý, **viết thì dùng 家**.",
-    "**拜访** (bàifǎng) hiểu là **đến thăm** (đối tác, khách hàng). Đừng dịch \"bái phỏng\". 拜访客户 = đi thăm khách hàng.",
+    "**Lượng từ 家 (jiā) và 所 (suǒ):**\n- **家** dùng cho nơi **có hoạt động mua bán**, \"có đồng tiền ra vào\": 一家公司 (yì jiā gōngsī), 一家商店 (yì jiā shāngdiàn), ngân hàng, siêu thị.\n- **所** dùng cho **cơ quan, trường học, đơn vị nhà nước**: 一所学校 (yì suǒ xuéxiào). Trường học **không** dùng 家 (jiā).\n- Với 公司 (gōngsī) dùng **家** (jiā) hay **个** (gè) đều được. Nói thì tùy ý, **viết thì dùng 家**.",
+    "**拜访** (bàifǎng) hiểu là **đến thăm** (đối tác, khách hàng). Đừng dịch \"bái phỏng\". 拜访客户 (bàifǎng kèhù) = đi thăm khách hàng.",
     "**初步** (chūbù) là **bước đầu**, không hẳn là \"sơ bộ\". 步 (bù) là \"bước\".",
     "**意向** (yìxiàng): có xu hướng, có nguyện vọng làm gì. 合作意向 (hézuò yìxiàng) = nguyện vọng hợp tác.",
     "**专门** (zhuānmén) là **chú trọng vào một mảng**, không liên quan \"chuyên môn, chuyên nghiệp\". Vd làm ở ngân hàng nhưng chỉ làm một bộ phận. Cô dặn: **đừng học từ chỉ bằng nghĩa tiếng Việt**, phải hiểu từ dùng thế nào, nếu không sẽ bị hạn chế cách dùng.",
@@ -765,7 +765,7 @@
     "**代工** (dàigōng): **gia công theo yêu cầu** (hàng OEM). 代工项目 (dàigōng xiàngmù) = dự án gia công.",
     "**负责 có 2 cách dùng**: động từ \"phụ trách\" (负责采购 fùzé cǎigòu), và tính từ \"**có trách nhiệm**\" (他很负责 tā hěn fùzé, 对工作非常负责 duì gōngzuò fēicháng fùzé).",
     "**回购** (huígòu): mua lại. Trên Taobao có **回购率** (huígòulǜ), tỉ lệ mua lại. 率 (lǜ) là tỉ lệ.",
-    "**联系 (liánxì) ≠ 练习 (liànxí).** Một bạn nói 不常联系 để nói \"ít luyện tập\". Cô sửa: \"luyện tập\" là **练习**, còn **联系** là liên hệ.",
+    "**联系 (liánxì) ≠ 练习 (liànxí).** Một bạn nói 不常联系 (bù cháng liánxì) để nói \"ít luyện tập\". Cô sửa: \"luyện tập\" là **练习**, còn **联系** là liên hệ.",
     "**词汇** (cíhuì), từ vựng, không đọc \"zhǐhuì\".",
     "**纺织** (fǎngzhī) là ngành dệt may. **销售** (xiāoshòu) bán hàng, **销售员** (xiāoshòuyuán) nhân viên bán hàng. **有限公司** (yǒuxiàn gōngsī) = công ty TNHH. **科技** (kējì) = kỹ thuật, công nghệ.",
     "**Đừng sợ sai.** Cô nói: học ngoại ngữ là để người khác hiểu mình. Ngữ pháp đúng hay sai, từ có biết hay không, không quan trọng bằng việc dám nói. Hãy **勇敢一点，自信一点** (yǒnggǎn yìdiǎn, zìxìn yìdiǎn)."

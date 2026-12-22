@@ -198,6 +198,7 @@ function Texts({ s }: { s: Session }) {
         <section>
           <h3>{d.title}</h3>
           <button class="btn sm" onClick={() => speakSeq(d.lines.map((l) => ({ text: l.hanzi, slot: slotFor(d.lines, l.who) })))}>🔊 Nghe cả bài</button>
+          {d.lines.some((l) => l.viBy) && <span class="vi-by"> Nghĩa tiếng Việt do Claude dịch</span>}
           {d.lines.map((l) => (
             <div class={'dl' + (l.who ? '' : ' narr')}>
               {l.who && <div class="who">{l.who}</div>}

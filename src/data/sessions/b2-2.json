@@ -850,7 +850,7 @@
   ],
   "notes": [
     "**已有八年 ≠ 只有八年** (yǐ yǒu bā nián ≠ zhǐ yǒu bā nián). Câu nghe số 3 nhiều bạn ghi 只有. **已有** là \"đã được 8 năm rồi\". **只有** là \"chỉ có 8 năm\", ý chê ít. Nghĩa khác hẳn.",
-    "**一倍 (yí bèi): bằng hay gấp đôi?** Mẹo của cô:\n- Đi với **是** (shì) hoặc **等于** (děngyú): **bằng nhau**. Vd A là 100, \"B是A的一倍\" thì B vẫn là 100.\n- Đi với từ chỉ tăng giảm như **增加** (zēngjiā), **扩大** (kuòdà), **提高** (tígāo), **高** (gāo): **gấp đôi**. Vd năm ngoái 1.000 chiếc, \"扩大了一倍\" (kuòdà le yí bèi) thì năm nay 2.000 chiếc.\n- Cô dặn: nghe người Trung nói \"增加一倍\" (zēngjiā yí bèi) thì phải hiểu là 200%, không phải giữ nguyên 100%. Gặp nhiều thì tự nhớ.",
+    "**一倍 (yí bèi): bằng hay gấp đôi?** Mẹo của cô:\n- Đi với **是** (shì) hoặc **等于** (děngyú): **bằng nhau**. Vd A là 100, \"B是A的一倍\" (B shì A de yí bèi) thì B vẫn là 100.\n- Đi với từ chỉ tăng giảm như **增加** (zēngjiā), **扩大** (kuòdà), **提高** (tígāo), **高** (gāo): **gấp đôi**. Vd năm ngoái 1.000 chiếc, \"扩大了一倍\" (kuòdà le yí bèi) thì năm nay 2.000 chiếc.\n- Cô dặn: nghe người Trung nói \"增加一倍\" (zēngjiā yí bèi) thì phải hiểu là 200%, không phải giữ nguyên 100%. Gặp nhiều thì tự nhớ.",
     "**规模 đọc là guīmó**, không đọc \"guīmò\". Thứ tự **ngược tiếng Việt**: \"quy mô công ty\" là **公司规模** (gōngsī guīmó), \"quy mô sản xuất\" là **生产规模** (shēngchǎn guīmó).",
     "**公司 (gōngsī)** phải đọc chuẩn **sī**, khép hai răng lại. Từ này dùng rất nhiều.",
     "**市场 có 2 nghĩa**: chợ truyền thống, và thị trường (nghĩa của bài). Ghép tên vùng phía trước: 越南市场 (Yuènán shìchǎng), 中国市场 (Zhōngguó shìchǎng), 东南亚市场 (Dōngnányà shìchǎng), 欧美市场 (Ōu Měi shìchǎng), 北欧市场 (Běi Ōu shìchǎng), 国内市场 (guónèi shìchǎng), 国外市场 (guówài shìchǎng). **市场占有率** (shìchǎng zhànyǒulǜ) là thị phần, một thuật ngữ kinh tế.",
@@ -867,7 +867,7 @@
   ],
   "comparisons": [
     {
-      "title": "So sánh 主营 và 主要",
+      "title": "So sánh 主营 (zhǔyíng) và 主要 (zhǔyào)",
       "head": [
         "",
         "主营 zhǔyíng",
@@ -895,7 +895,7 @@
           "主要市场 zhǔyào shìchǎng, 主要负责 zhǔyào fùzé"
         ],
         [
-          "Đặt trong 是一家……的公司",
+          "Đặt trong 是一家……的公司 (shì yì jiā … de gōngsī)",
           "rất hay dùng",
           "ít dùng"
         ]
@@ -910,6 +910,7 @@
           "who": "A 史密斯",
           "hanzi": "黎经理，您好！看了你们展位的样品，我想了解一下，贵公司主要做什么业务？",
           "pinyin": "Lí jīnglǐ, nín hǎo! Kàn le nǐmen zhǎnwèi de yàngpǐn, wǒ xiǎng liǎojiě yíxià, guì gōngsī zhǔyào zuò shénme yèwù?",
+          "vi": "Chào giám đốc Lê! Xem hàng mẫu ở gian hàng của anh, tôi muốn tìm hiểu một chút: quý công ty chủ yếu kinh doanh mảng gì?",
           "hl": [
             "主要做什么业务"
           ]
@@ -918,6 +919,7 @@
           "who": "B 黎经理",
           "hanzi": "史密斯先生，您好！我们是一家主营家用电器研发与出口的跨国公司。总部在越南河内，在中国广州设有分公司。",
           "pinyin": "Shǐmìsī xiānsheng, nín hǎo! Wǒmen shì yì jiā zhǔyíng jiāyòng diànqì yánfā yǔ chūkǒu de kuàguó gōngsī. Zǒngbù zài Yuènán Hénèi, zài Zhōngguó Guǎngzhōu shèyǒu fēngōngsī.",
+          "vi": "Chào ông Smith! Chúng tôi là công ty đa quốc gia chuyên nghiên cứu phát triển và xuất khẩu đồ điện gia dụng. Trụ sở ở Hà Nội, có chi nhánh ở Quảng Châu, Trung Quốc.",
           "hl": [
             "是一家主营",
             "的跨国公司",
@@ -929,6 +931,7 @@
           "who": "A 史密斯",
           "hanzi": "公司规模真大啊！请问你们成立多久了？主要市场在哪里？",
           "pinyin": "Gōngsī guīmó zhēn dà a! Qǐngwèn nǐmen chénglì duō jiǔ le? Zhǔyào shìchǎng zài nǎlǐ?",
+          "vi": "Quy mô công ty lớn thật! Xin hỏi các anh thành lập bao lâu rồi? Thị trường chính ở đâu?",
           "hl": [
             "公司规模",
             "成立多久",
@@ -939,6 +942,7 @@
           "who": "B 黎经理",
           "hanzi": "我们公司成立已有八年，业务范围主要覆盖东南亚和中国市场。",
           "pinyin": "Wǒmen gōngsī chénglì yǐ yǒu bā nián, yèwù fànwéi zhǔyào fùgài Dōngnányà hé Zhōngguó shìchǎng.",
+          "vi": "Công ty chúng tôi đã thành lập được 8 năm, phạm vi kinh doanh chủ yếu phủ thị trường Đông Nam Á và Trung Quốc.",
           "hl": [
             "成立已有八年",
             "业务范围",
@@ -954,6 +958,7 @@
           "who": "A 史密斯",
           "hanzi": "黎经理，请问你们的客户群主要是？",
           "pinyin": "Lí jīnglǐ, qǐngwèn nǐmen de kèhùqún zhǔyào shì?",
+          "vi": "Giám đốc Lê, xin hỏi nhóm khách hàng chính của các anh là ai?",
           "hl": [
             "客户群主要是"
           ]
@@ -962,6 +967,7 @@
           "who": "B 黎经理",
           "hanzi": "我们的客户群主要是大型超市和批发商这类客户。目前已合作超过100家。",
           "pinyin": "Wǒmen de kèhùqún zhǔyào shì dàxíng chāoshì hé pīfāshāng zhè lèi kèhù. Mùqián yǐ hézuò chāoguò yìbǎi jiā.",
+          "vi": "Khách hàng chủ yếu của chúng tôi là siêu thị lớn và nhà bán sỉ. Hiện đã hợp tác với hơn 100 đơn vị.",
           "hl": [
             "客户群主要是",
             "合作超过100家"
@@ -971,6 +977,7 @@
           "who": "A 史密斯",
           "hanzi": "相比同类企业，贵公司有什么竞争优势呢？",
           "pinyin": "Xiāngbǐ tónglèi qǐyè, guì gōngsī yǒu shénme jìngzhēng yōushì ne?",
+          "vi": "So với doanh nghiệp cùng loại, quý công ty có lợi thế cạnh tranh gì?",
           "hl": [
             "相比同类企业",
             "竞争优势"
@@ -980,6 +987,7 @@
           "who": "B 黎经理",
           "hanzi": "我们的核心优势是：产品质量非常稳定，技术领先，而且价格具有很强的竞争力。",
           "pinyin": "Wǒmen de héxīn yōushì shì: chǎnpǐn zhìliàng fēicháng wěndìng, jìshù lǐngxiān, érqiě jiàgé jùyǒu hěn qiáng de jìngzhēnglì.",
+          "vi": "Lợi thế cốt lõi của chúng tôi: chất lượng rất ổn định, công nghệ dẫn đầu, và giá rất cạnh tranh.",
           "hl": [
             "我们的核心优势是"
           ]
@@ -988,6 +996,7 @@
           "who": "A 史密斯",
           "hanzi": "希望我们能有机会合作。方便的话，能否安排一次工厂参观？",
           "pinyin": "Xīwàng wǒmen néng yǒu jīhuì hézuò. Fāngbiàn dehuà, néngfǒu ānpái yí cì gōngchǎng cānguān?",
+          "vi": "Mong chúng ta có cơ hội hợp tác. Nếu tiện, có thể sắp xếp một buổi tham quan nhà máy không?",
           "hl": [
             "能否安排一次工厂参观"
           ]
@@ -996,6 +1005,7 @@
           "who": "B 黎经理",
           "hanzi": "当然！随时欢迎您来考察。",
           "pinyin": "Dāngrán! Suíshí huānyíng nín lái kǎochá.",
+          "vi": "Tất nhiên! Luôn hoan nghênh ông đến khảo sát bất cứ lúc nào.",
           "hl": [
             "随时欢迎",
             "考察"

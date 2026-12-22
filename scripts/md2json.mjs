@@ -24,6 +24,8 @@ function clean(s) {
     .replace(/\s+/g, ' ')
     .trim()
 }
+// Bỏ "\_" của Markdown. Không gộp vào clean(): mã thẻ ôn băm từ chữ Hán, đổi chữ là mất tiến độ ôn
+const unesc = (s) => s.replace(/\\_/g, '_')
 const stripBold = (s) => s.replace(/\*\*/g, '')
 const boldSegs = (s) => [...s.matchAll(/\*\*([^*]+)\*\*/g)].map((m) => m[1])
 const stripItalic = (s) => s.replace(/^\*(.*)\*$/, '$1').trim()
@@ -123,7 +125,7 @@ function parseFile(file) {
       id: 's-' + hash(hanzi),
       hanzi,
       pinyin: o.pinyin ? clean(stripBold(o.pinyin)) : '',
-      vi: o.vi ? clean(stripBold(o.vi)) : '',
+      vi: o.vi ? unesc(clean(stripBold(o.vi))) : '',
       hl: boldSegs(o.hanzi).map(clean),
       word: o.word ?? null,
       group: o.group,
@@ -161,7 +163,7 @@ function parseFile(file) {
       }
       if (sec === 7) {
         if (curDialog && !curDialog.lines.length) session.dialogues.pop()
-        curDialog = { title: h3.replace(/^课文（([一二三])）[:：]?\s*/, (_, n) => `Bài khóa (${n}): `), lines: [] }
+        curDialog = { title: h3.replace(/^课文（([一二三])）\s*(?:\(k[eè]w[eé]n[^)]*\))?\s*[:：]?\s*/i, (_, n) => `Bài khóa (${n}): `), lines: [] }
         session.dialogues.push(curDialog)
       }
       i++; continue
@@ -191,16 +193,17 @@ function parseFile(file) {
         else if ((mm = body.match(/^([A-Z](?:(?:（|\()[^）)]*(?:）|\)))?)\s*[：:]\s*(.*)$/))) { who = mm[1]; body = mm[2] }
         else if ((mm = body.match(/^\(([^)]+)\)\s*(.*)$/))) { who = mm[1]; body = mm[2] }
         who = clean(who.replace(/^([A-Z])\s*[（(]\s*([^）)]*)[）)]$/, '$1 · $2'))
-        let pinyin = ''
-        const inl = body.match(/^(.*?)\s+\*([^*]+)\*\s*$/)
-        if (inl && hasCJK(inl[1])) { body = inl[1]; pinyin = inl[2] }
+        let pinyin = '', vi = ''
+        const inl = body.match(/^(.*?)\s+\*([^*]+)\*\s*(?:→\s*(.+))?$/)
+        if (inl && hasCJK(inl[1])) { body = inl[1]; pinyin = inl[2]; vi = clean(stripBold(inl[3] ?? '')) }
         i++
         while (i < lines.length && /^\s{2,}\S/.test(lines[i])) {
           const t = lines[i].trim()
           if (/^\*[^*].*\*$/.test(t)) pinyin = stripItalic(t)
+          else if (t.startsWith('→')) vi = clean(stripBold(t.slice(1)))
           i++
         }
-        if (hasCJK(body)) curDialog.lines.push({ who, hanzi: clean(stripBold(body)), pinyin: clean(pinyin), hl: boldSegs(body).map(clean) })
+        if (hasCJK(body)) curDialog.lines.push({ who, hanzi: unesc(clean(stripBold(body))), pinyin: unesc(clean(pinyin)), ...(vi ? { vi: unesc(vi) } : {}), hl: boldSegs(body).map(clean) })
         continue
       }
       if (hasCJK(line) && !/^\*/.test(line) && !line.startsWith('-') && line.trim()) {
@@ -230,6 +233,9 @@ function parseFile(file) {
       session.notes.push(clean(block.join('\n').replace(/\n/g, ' ⏎ ')).replace(/ ⏎ /g, '\n'))
       return
     }
+    // Câu đối thoại viết gọn một dòng: "B：chữ Hán *pinyin* → nghĩa"
+    const one = block.length === 1 && block[0].match(/^([A-Z][：:][^*→]*[\u3400-\u9fff][^*→]*?)\s+(\*[^*]+\*)\s*(→\s*[^→]+)$/)
+    if (one) block = [`${one[1]} ${one[2]}`, one[3]]
     const first = block[0]
     const italicIdx = block.findIndex((b, k) => k > 0 && /^\*[^*].*\*$/.test(b))
     const viLine = block.find((b) => b.startsWith('→'))

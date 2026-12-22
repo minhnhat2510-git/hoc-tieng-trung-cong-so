@@ -1374,7 +1374,7 @@
       "pinyin": "wǒ zài quèrèn yíxià……",
       "meaning": "tôi xác nhận lại lần nữa…",
       "notes": [
-        "**再 + động từ** = làm lại hành động đó một lần nữa.",
+        "**再 (zài) + động từ** = làm lại hành động đó một lần nữa.",
         "Muốn câu nhẹ nhàng hơn thì thêm đuôi **对吧？** (duì ba?) hoặc **没错吧？** (méi cuò ba?).",
         "Ở đây **chính mình** tóm lại thông tin để xác nhận lần cuối, không phải nhờ người kia kiểm tra từng mục."
       ],
@@ -1394,7 +1394,7 @@
       "meaning": "",
       "notes": [
         "Chỉ ra chỗ sai thì dùng **有误** (yǒuwù), trang trọng hơn 错了 (cuò le): 报价单上的型号信息有误 / 报价单上的型号有误 (*bàojiàdān shang de xínghào xìnxī yǒuwù / bàojiàdān shang de xínghào yǒuwù*).",
-        "Nhận lỗi thì dùng **把 + thứ bị nhầm + 搞错了**: đã làm nhầm cái gì đó."
+        "Nhận lỗi thì dùng **把 + thứ bị nhầm + 搞错了** (bǎ + … + gǎocuò le): đã làm nhầm cái gì đó."
       ],
       "examples": [
         "s-certrj",
@@ -1437,27 +1437,27 @@
     }
   ],
   "notes": [
-    "**注明 ≠ 标明.** Cả hai đều dịch là \"ghi chú, ghi rõ\".\n- **注明** (zhùmíng): thêm lời giải thích hoặc lưu ý quan trọng. Ví dụ: \"báo giá này chỉ có hiệu lực 35 ngày kể từ ngày gửi\". Câu trên slide: 请在报价单上**注明**产品型号。*Qǐng zài bàojiàdān shang zhùmíng chǎnpǐn xínghào.*\n- **标明** (biāomíng): đánh dấu, niêm yết cho rõ trên nhãn mác, thông số kỹ thuật. Ví dụ ghi giá lên nhãn quần áo là 标明价格 (biāomíng jiàgé).",
+    "**注明 ≠ 标明.** (zhùmíng ≠ biāomíng) Cả hai đều dịch là \"ghi chú, ghi rõ\".\n- **注明** (zhùmíng): thêm lời giải thích hoặc lưu ý quan trọng. Ví dụ: \"báo giá này chỉ có hiệu lực 35 ngày kể từ ngày gửi\". Câu trên slide: 请在报价单上**注明**产品型号。*Qǐng zài bàojiàdān shang zhùmíng chǎnpǐn xínghào.*\n- **标明** (biāomíng): đánh dấu, niêm yết cho rõ trên nhãn mác, thông số kỹ thuật. Ví dụ ghi giá lên nhãn quần áo là 标明价格 (biāomíng jiàgé).",
     "**会有所不同 vs 不一样.** 不一样 (bù yíyàng) dùng trong văn nói. Khi so sánh báo giá hay đánh giá sản phẩm thì dùng **会有所不同** (huì yǒusuǒ bùtóng: sẽ có sự khác biệt nhất định), nghe chuyên nghiệp hơn.",
-    "**给予 đọc là jǐyǔ, tuyệt đối không đọc gěiyǔ.**\n- Nghĩa giống 给 (gěi, cho) hoặc 提供 (tígōng, cung cấp), nhưng dùng trong văn viết, ngữ cảnh trang trọng.\n- **折扣** (zhékòu) là **chiết khấu**, không dịch là \"giảm giá\". 适当 (shìdàng) là phù hợp. 给予适当的折扣 = dành mức chiết khấu phù hợp.",
+    "**给予 đọc là jǐyǔ, tuyệt đối không đọc gěiyǔ.**\n- Nghĩa giống 给 (gěi, cho) hoặc 提供 (tígōng, cung cấp), nhưng dùng trong văn viết, ngữ cảnh trang trọng.\n- **折扣** (zhékòu) là **chiết khấu**, không dịch là \"giảm giá\". 适当 (shìdàng) là phù hợp. 给予适当的折扣 (jǐyǔ shìdàng de zhékòu) = dành mức chiết khấu phù hợp.",
     "**份** (fèn) là lượng từ cho mọi loại đơn từ, giấy tờ: 这份报价单 (zhè fèn bàojiàdān), 这份确认单 (zhè fèn quèrèndān), 一份采购确认书 (yí fèn cǎigòu quèrènshū).",
-    "**型号 ≠ 编号.**\n- **型号** (xínghào): model riêng của mỗi sản phẩm.\n- **编号** (biānhào): mã số, dùng rộng hơn, như 产品编号 (chǎnpǐn biānhào, mã sản phẩm), 订单编号 (dìngdān biānhào, mã đơn hàng), 合同编号 (hétong biānhào, mã hợp đồng). Ngoài ra có **跟踪编号** (gēnzōng biānhào, mã theo dõi). Mỗi **批次** (pīcì, lô hàng) có một mã **唯一** (wéiyī, duy nhất).",
-    "**交期 đã là \"thời gian giao hàng\".**\n- Nói **标准交期** (biāozhǔn jiāoqī: thời gian giao hàng tiêu chuẩn), không thêm 时间 (shíjiān) thành \"标准交期时间\" (biāozhǔn jiāoqī shíjiān) vì bị thừa.\n- Hỏi 标准交期 thì hỏi **是多久** (shì duō jiǔ, mất bao lâu): 这款产品的标准交期是多久？ (*Zhè kuǎn chǎnpǐn de biāozhǔn jiāoqī shì duō jiǔ?*)\n- Cô so sánh với gửi hàng thường (tiêu chuẩn) và gửi hàng nhanh.",
+    "**型号 ≠ 编号.** (xínghào ≠ biānhào)\n- **型号** (xínghào): model riêng của mỗi sản phẩm.\n- **编号** (biānhào): mã số, dùng rộng hơn, như 产品编号 (chǎnpǐn biānhào, mã sản phẩm), 订单编号 (dìngdān biānhào, mã đơn hàng), 合同编号 (hétong biānhào, mã hợp đồng). Ngoài ra có **跟踪编号** (gēnzōng biānhào, mã theo dõi). Mỗi **批次** (pīcì, lô hàng) có một mã **唯一** (wéiyī, duy nhất).",
+    "**交期 (jiāoqī) đã là \"thời gian giao hàng\".**\n- Nói **标准交期** (biāozhǔn jiāoqī: thời gian giao hàng tiêu chuẩn), không thêm 时间 (shíjiān) thành \"标准交期时间\" (biāozhǔn jiāoqī shíjiān) vì bị thừa.\n- Hỏi 标准交期 thì hỏi **是多久** (shì duō jiǔ, mất bao lâu): 这款产品的标准交期是多久？ (*Zhè kuǎn chǎnpǐn de biāozhǔn jiāoqī shì duō jiǔ?*)\n- Cô so sánh với gửi hàng thường (tiêu chuẩn) và gửi hàng nhanh.",
     "**压缩** (yāsuō) nghĩa gốc là **nén**. Trong câu về 交期 cô dịch thoáng là **rút ngắn thời hạn**: 最短的交期能压缩到多少天？ (*Zuì duǎn de jiāoqī néng yāsuō dào duōshao tiān?*)\n- Cụm cùng câu: **加急** (jiājí): đơn gấp, hỏa tốc.\n- **赶工** (gǎngōng): làm gấp cho kịp tiến độ.\n- **延误** (yánwù): chậm trễ.",
-    "**一遍 ≠ 一次.**\n- **遍** (biàn): một lượt trọn vẹn **từ đầu đến cuối**: 核对一遍 (héduì yí biàn), 确认一遍 (quèrèn yí biàn).\n- **次** (cì): chỉ đếm **số lần**.\n- Ví dụ của cô: phim hay thì \"cô xem 两遍\" (liǎng biàn: xem hết 2 lượt); phim dở thì \"看了两次还没看完\" (kàn le liǎng cì hái méi kàn wán: xem 2 lần rồi vẫn chưa xem xong).",
-    "**回传** (huíchuán): gửi ngược lại cho người đã gửi.\n- Ví dụ: cô chấm bài xong gửi lại cho học viên; ký hợp đồng xong gửi lại cho thư ký. Scan hay gửi file qua WeChat, Zalo, email đều là 回传.\n- Đi cùng: **盖章** (gàizhāng, đóng dấu) và **无误** (wúwù, không sai sót).",
-    "**含税 / 未税.**\n- 含 (hán) là bao gồm, nên **含税单价** (hánshuì dānjià) là đơn giá đã gồm thuế. **未税价格** (wèishuì jiàgé) là giá chưa thuế.\n- Phân biệt **税率** (shuìlǜ, mức thuế) với **税号** (shuìhào, mã số thuế). Mã số thuế luôn có trên báo giá và hóa đơn.",
+    "**一遍 ≠ 一次.** (yí biàn ≠ yí cì)\n- **遍** (biàn): một lượt trọn vẹn **từ đầu đến cuối**: 核对一遍 (héduì yí biàn), 确认一遍 (quèrèn yí biàn).\n- **次** (cì): chỉ đếm **số lần**.\n- Ví dụ của cô: phim hay thì \"cô xem 两遍\" (liǎng biàn: xem hết 2 lượt); phim dở thì \"看了两次还没看完\" (kàn le liǎng cì hái méi kàn wán: xem 2 lần rồi vẫn chưa xem xong).",
+    "**回传** (huíchuán): gửi ngược lại cho người đã gửi.\n- Ví dụ: cô chấm bài xong gửi lại cho học viên; ký hợp đồng xong gửi lại cho thư ký. Scan hay gửi file qua WeChat, Zalo, email đều là 回传 (huíchuán).\n- Đi cùng: **盖章** (gàizhāng, đóng dấu) và **无误** (wúwù, không sai sót).",
+    "**含税 / 未税.** (hánshuì / wèishuì)\n- 含 (hán) là bao gồm, nên **含税单价** (hánshuì dānjià) là đơn giá đã gồm thuế. **未税价格** (wèishuì jiàgé) là giá chưa thuế.\n- Phân biệt **税率** (shuìlǜ, mức thuế) với **税号** (shuìhào, mã số thuế). Mã số thuế luôn có trên báo giá và hóa đơn.",
     "**重发 đọc chóngfā** (重 trong 重复 chóngfù), nghĩa là 再发一次 (zài fā yí cì, gửi lại).\n- Nhờ người khác gửi lại thì thêm **麻烦** (máfan) cho lịch sự: 麻烦您重发一下。(*Máfan nín chóngfā yíxià.*)",
     "**实时** (shíshí) có 2 nghĩa: \"thời gian thực\" và \"ngay lập tức\". Trong câu 实时计算出订单的总价 (shíshí jìsuàn chū dìngdān de zǒngjià) là **tính ngay lập tức**.",
     "**跳出 / 弹出** (tiàochū / tánchū): bật ra, như các cửa sổ pop-up trên máy tính. Câu ví dụ: 系统会弹出提示… (*Xìtǒng huì tánchū tíshì…*)",
     "**规格** (guīgé): dịch là \"quy cách\" hay \"thông số\" tùy ngữ cảnh.\n- **产品规格** (chǎnpǐn guīgé): thông số sản phẩm.\n- **包装规格** (bāozhuāng guīgé): quy cách đóng gói, ví dụ 5 chai nước một thùng.",
     "**不符** (bùfú): không khớp, không phù hợp. Cấu trúc **A与B不符**. Câu cô làm mẫu:\n这款产品型号的包装规格与越南的规定不符。\n*Zhè kuǎn chǎnpǐn xínghào de bāozhuāng guīgé yǔ Yuènán de guīdìng bùfú.*\n→ Quy cách đóng gói của mã sản phẩm này không phù hợp với quy định của Việt Nam.",
-    "**Đọc giá có số lẻ, ví dụ 8.5美元.** Có 2 cách thường gặp:\n- Đọc theo số: **八点五美元** (bā diǎn wǔ měiyuán).\n- Cách người Trung Quốc hay nói: **八块五美金** (bā kuài wǔ měijīn).",
-    "**最低价格 / 最合理的价格.**\n- Câu ví dụ 目前这个单价已经是最低价格了 (mùqián zhège dānjià yǐjīng shì zuì dī jiàgé le) có thể nói mềm hơn thành 这是市场上最合理的价格 (zhè shì shìchǎng shang zuì hélǐ de jiàgé: đây là giá hợp lý nhất trên thị trường).\n- Cô nói cả hai cách đều được."
+    "**Đọc giá có số lẻ, ví dụ 8.5美元.** (bā diǎn wǔ měiyuán) Có 2 cách thường gặp:\n- Đọc theo số: **八点五美元** (bā diǎn wǔ měiyuán).\n- Cách người Trung Quốc hay nói: **八块五美金** (bā kuài wǔ měijīn).",
+    "**最低价格 / 最合理的价格.** (zuìdī jiàgé / zuì hélǐ de jiàgé)\n- Câu ví dụ 目前这个单价已经是最低价格了 (mùqián zhège dānjià yǐjīng shì zuì dī jiàgé le) có thể nói mềm hơn thành 这是市场上最合理的价格 (zhè shì shìchǎng shang zuì hélǐ de jiàgé: đây là giá hợp lý nhất trên thị trường).\n- Cô nói cả hai cách đều được."
   ],
   "comparisons": [
     {
-      "title": "So sánh ……是……，对吗？ và 我再确认一下……",
+      "title": "So sánh ……是……，对吗？ (… shì …, duì ma?) và 我再确认一下…… (wǒ zài quèrèn yíxià …)",
       "head": [
         "",
         "……是……，对吗？ (shì… duì ma?)",
@@ -1500,6 +1500,8 @@
           "who": "A",
           "hanzi": "小李，你好！我收到了贵公司发来的报价单，想跟您核对一下具体信息。",
           "pinyin": "Xiǎo Lǐ, nǐ hǎo! Wǒ shōudào le guì gōngsī fā lái de bàojiàdān, xiǎng gēn nín héduì yíxià jùtǐ xìnxī.",
+          "vi": "Chào Tiểu Lý! Tôi đã nhận được báo giá bên bạn gửi, muốn đối chiếu với bạn một chút về thông tin cụ thể.",
+          "viBy": "claude",
           "hl": [
             "核对一下"
           ]
@@ -1508,12 +1510,16 @@
           "who": "B",
           "hanzi": "好的阿明，你请说。我查一下记录。",
           "pinyin": "Hǎo de Āmíng, nǐ qǐng shuō. Wǒ chá yíxià jìlù.",
+          "vi": "Vâng, A Minh cứ nói đi. Để tôi xem lại hồ sơ.",
+          "viBy": "claude",
           "hl": []
         },
         {
           "who": "A",
           "hanzi": "产品编号是B508，型号是XS210，规格为标准款，订购数量是1000件，单价是50美元，总价是50000美元，交期是10月15日，对吗？",
           "pinyin": "Chǎnpǐn biānhào shì B wǔ líng bā, xínghào shì XS èr yāo líng, guīgé wéi biāozhǔn kuǎn, dìnggòu shùliàng shì yìqiān jiàn, dānjià shì wǔshí měiyuán, zǒngjià shì wǔwàn měiyuán, jiāoqī shì shí yuè shíwǔ rì, duì ma?",
+          "vi": "Mã sản phẩm là B508, model là XS210, quy cách là loại tiêu chuẩn, số lượng đặt là 1000 cái, đơn giá 50 USD, tổng giá 50.000 USD, hạn giao là 15/10, đúng không?",
+          "viBy": "claude",
           "hl": [
             "是",
             "是",
@@ -1528,12 +1534,16 @@
           "who": "B",
           "hanzi": "是的，编号、型号、规格、数量、单价、总价和交期都准确。",
           "pinyin": "Shì de, biānhào, xínghào, guīgé, shùliàng, dānjià, zǒngjià hé jiāoqī dōu zhǔnquè.",
+          "vi": "Đúng rồi, mã số, model, quy cách, số lượng, đơn giá, tổng giá và hạn giao đều chính xác.",
+          "viBy": "claude",
           "hl": []
         },
         {
           "who": "A",
           "hanzi": "我再确认一下，型号确实是XS210，不是其他型号吧？",
           "pinyin": "Wǒ zài quèrèn yíxià, xínghào quèshí shì XS èr yāo líng, bú shì qítā xínghào ba?",
+          "vi": "Tôi xác nhận lại một chút, model đúng là XS210, không phải model khác chứ?",
+          "viBy": "claude",
           "hl": [
             "我再确认一下"
           ]
@@ -1542,18 +1552,24 @@
           "who": "B",
           "hanzi": "没错，就是XS210，您放心。",
           "pinyin": "Méi cuò, jiù shì XS èr yāo líng, nín fàngxīn.",
+          "vi": "Đúng vậy, chính là XS210, anh yên tâm.",
+          "viBy": "claude",
           "hl": []
         },
         {
           "who": "A",
           "hanzi": "好的，谢谢！",
           "pinyin": "Hǎo de, xièxie!",
+          "vi": "Vâng, cảm ơn nhé!",
+          "viBy": "claude",
           "hl": []
         },
         {
           "who": "B",
           "hanzi": "不客气！",
           "pinyin": "Bú kèqi!",
+          "vi": "Không có gì!",
+          "viBy": "claude",
           "hl": []
         }
       ]
@@ -1565,6 +1581,8 @@
           "who": "A",
           "hanzi": "林经理，您好！我收到贵公司发来的报价单了，刚才看了。我发现报价单上的单价写着8.5美元含税。这跟我之前了解的不太一样，信息是不是有误？",
           "pinyin": "Lín jīnglǐ, nín hǎo! Wǒ shōudào guì gōngsī fā lái de bàojiàdān le, gāngcái kàn le. Wǒ fāxiàn bàojiàdān shang de dānjià xiězhe bā diǎn wǔ měiyuán hánshuì. Zhè gēn wǒ zhīqián liǎojiě de bú tài yíyàng, xìnxī shì bu shì yǒuwù?",
+          "vi": "Chào giám đốc Lâm! Tôi đã nhận được báo giá bên anh gửi, vừa xem xong. Tôi thấy đơn giá trên báo giá ghi 8,5 USD đã gồm thuế. Chỗ này không giống lắm với thông tin tôi nắm trước đó, có phải thông tin bị sai không?",
+          "viBy": "claude",
           "hl": [
             "信息是不是有误"
           ]
@@ -1573,6 +1591,8 @@
           "who": "B",
           "hanzi": "哎呀，不好意思！是我这边的助理把单价搞错了。我马上核对一下记录，正确单价应该是8美元未税。",
           "pinyin": "Āiyā, bù hǎoyìsi! Shì wǒ zhèbiān de zhùlǐ bǎ dānjià gǎocuò le. Wǒ mǎshàng héduì yíxià jìlù, zhèngquè dānjià yīnggāi shì bā měiyuán wèishuì.",
+          "vi": "Ôi, xin lỗi anh! Trợ lý bên tôi đã làm nhầm đơn giá. Tôi đối chiếu lại hồ sơ ngay, đơn giá đúng phải là 8 USD chưa thuế.",
+          "viBy": "claude",
           "hl": [
             "把单价搞错了"
           ]
@@ -1581,6 +1601,8 @@
           "who": "A",
           "hanzi": "好的，那我再确认一下：单价8美元未税，数量1000件，总价8000美元，对吧？",
           "pinyin": "Hǎo de, nà wǒ zài quèrèn yíxià: dānjià bā měiyuán wèishuì, shùliàng yìqiān jiàn, zǒngjià bāqiān měiyuán, duì ba?",
+          "vi": "Vâng, vậy tôi xác nhận lại: đơn giá 8 USD chưa thuế, số lượng 1000 cái, tổng giá 8000 USD, đúng không?",
+          "viBy": "claude",
           "hl": [
             "我再确认一下",
             "对吧"
@@ -1590,6 +1612,8 @@
           "who": "B",
           "hanzi": "完全正确！抱歉给您造成困扰。我马上修改报价单，改好后重发一份给您。",
           "pinyin": "Wánquán zhèngquè! Bàoqiàn gěi nín zàochéng kùnrǎo. Wǒ mǎshàng xiūgǎi bàojiàdān, gǎi hǎo hòu chóngfā yí fèn gěi nín.",
+          "vi": "Hoàn toàn chính xác! Xin lỗi đã gây phiền cho anh. Tôi sửa báo giá ngay, sửa xong sẽ gửi lại anh một bản.",
+          "viBy": "claude",
           "hl": [
             "重发一份"
           ]
@@ -1598,6 +1622,8 @@
           "who": "A",
           "hanzi": "好的，麻烦您尽快处理。另外提醒一下，以后发报价单前最好再核对一遍，避免再把价格搞错。",
           "pinyin": "Hǎo de, máfan nín jǐnkuài chǔlǐ. Lìngwài tíxǐng yíxià, yǐhòu fā bàojiàdān qián zuìhǎo zài héduì yí biàn, bìmiǎn zài bǎ jiàgé gǎocuò.",
+          "vi": "Vâng, phiền anh xử lý sớm giúp. Tiện nhắc anh, sau này trước khi gửi báo giá nên đối chiếu lại một lượt, tránh lại nhầm giá.",
+          "viBy": "claude",
           "hl": [
             "核对一遍",
             "把价格搞错"
@@ -1607,12 +1633,16 @@
           "who": "B",
           "hanzi": "明白！这次是我们的失误，以后一定认真核对每一项数据，不会再搞错了。",
           "pinyin": "Míngbai! Zhè cì shì wǒmen de shīwù, yǐhòu yídìng rènzhēn héduì měi yí xiàng shùjù, bú huì zài gǎocuò le.",
+          "vi": "Tôi hiểu rồi! Lần này là sơ suất của chúng tôi, sau này nhất định sẽ đối chiếu kỹ từng số liệu, không để nhầm nữa.",
+          "viBy": "claude",
           "hl": []
         },
         {
           "who": "A",
           "hanzi": "行，那我等您重发的报价单。收到后我再确认一遍，没问题就安排付款。",
           "pinyin": "Xíng, nà wǒ děng nín chóngfā de bàojiàdān. Shōudào hòu wǒ zài quèrèn yí biàn, méi wèntí jiù ānpái fùkuǎn.",
+          "vi": "Được, vậy tôi chờ báo giá anh gửi lại. Nhận được tôi sẽ xác nhận lại một lượt, không có vấn đề gì thì sắp xếp thanh toán.",
+          "viBy": "claude",
           "hl": [
             "确认一遍"
           ]
@@ -1621,6 +1651,8 @@
           "who": "B",
           "hanzi": "好的，今天之内一定给您。",
           "pinyin": "Hǎo de, jīntiān zhīnèi yídìng gěi nín.",
+          "vi": "Vâng, trong hôm nay nhất định sẽ gửi anh.",
+          "viBy": "claude",
           "hl": []
         }
       ]

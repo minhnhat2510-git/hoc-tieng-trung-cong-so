@@ -565,11 +565,11 @@
     }
   ],
   "notes": [
-    "**功能 gōngnéng ≠ 性能 xìngnéng**\n- **性能** = hiệu năng, chất lượng vận hành, thông số: chạy mượt, hiệu suất cao, bền, ổn định. Hay đi với 稳定 (wěndìng) và 提升 (tíshēng).\n- **功能** = sản phẩm *làm được việc gì*: quay phim, chụp ảnh, lọc bụi mịn, sấy khô, hút chân không…\n- Ví dụ cô hỏi: ứng dụng \"giao diện đơn giản nhưng đầy đủ tính năng\" → dùng **功能**. Máy lọc không khí lọc được vi khuẩn, bụi mịn → **功能**.",
+    "**功能 gōngnéng ≠ 性能 xìngnéng**\n- **性能** (xìngnéng) = hiệu năng, chất lượng vận hành, thông số: chạy mượt, hiệu suất cao, bền, ổn định. Hay đi với 稳定 (wěndìng) và 提升 (tíshēng).\n- **功能** (gōngnéng) = sản phẩm *làm được việc gì*: quay phim, chụp ảnh, lọc bụi mịn, sấy khô, hút chân không…\n- Ví dụ cô hỏi: ứng dụng \"giao diện đơn giản nhưng đầy đủ tính năng\" → dùng **功能** (gōngnéng). Máy lọc không khí lọc được vi khuẩn, bụi mịn → **功能**.",
     "**务必 wùbì vs 一定 yídìng / 必须 bìxū:** 务必 (nhất định phải) mang sắc thái nhấn mạnh, dùng trong thương mại, báo cáo; 一定/必须 dùng trong khẩu ngữ hằng ngày. Đi với 核对 (héduì, đối chiếu).",
     "**严苛 yánkē vs 严格 yángé:** 严格 dùng khi nói; 严苛 dùng trong văn viết hoặc trường hợp trang trọng (户外严苛环境 hùwài yánkē huánjìng = môi trường ngoài trời khắc nghiệt).",
     "**轻巧 qīngqiǎo vs 小巧 xiǎoqiǎo vs 便携 biànxié:** 轻巧 = nhẹ nhàng, tinh xảo; 小巧 = nhỏ nhắn, đáng yêu; muốn nhấn mạnh **gọn, dễ mang theo** thì dùng **便携**. Cô còn nhắc 结实耐用 (jiēshi nàiyòng) = chắc chắn, bền bỉ.",
-    "**Lượng từ:** **台** (tái) cho máy móc, **笔** (bǐ) cho khoản tiền/vốn (这笔资金), **款** (kuǎn) cho mẫu/kiểu sản phẩm (这款耳机).",
+    "**Lượng từ:** **台** (tái) cho máy móc, **笔** (bǐ) cho khoản tiền/vốn (这笔资金 zhè bǐ zījīn), **款** (kuǎn) cho mẫu/kiểu sản phẩm (这款耳机 zhè kuǎn ěrjī).",
     "**型号 là mã sản phẩm** (vd: C-20, Green500). Muốn nói \"mẫu mới nhất\" → 最新型号 (zuìxīn xínghào). Ví dụ đời thực: sạc dự phòng **充电宝** (chōngdiànbǎo) khi sang Trung Quốc phải tra mã sản phẩm xem có được mang lên máy bay không, nên chụp màn hình lại.",
     "**Cách gọi thiết bị lọc:** 净化器 (jìnghuàqì) = máy lọc nói chung; **空气净化器** (kōngqì jìnghuàqì) = máy lọc không khí; **净水器** (jìngshuǐqì) = máy lọc nước.",
     "**Văn nói và văn viết:** cô nhắc nhiều lần cụm nào dùng trong *văn viết, báo cáo, thương mại* và cụm nào dùng *khẩu ngữ*."
@@ -600,13 +600,13 @@
         ],
         [
           "Hay đi với",
-          "主要用于, 广泛用于 (guǎngfàn), 专门用于 (zhuānmén)",
-          "非常/完全适用于, 广泛适用于; danh từ 适用范围"
+          "主要用于 (zhǔyào yòngyú), 广泛用于 (guǎngfàn), 专门用于 (zhuānmén)",
+          "非常/完全适用于 (fēicháng / wánquán shìyòng yú), 广泛适用于; danh từ 适用范围 (shìyòng fànwéi)"
         ],
         [
-          "Thêm 很/非常 trước được không?",
-          "✗ không (không nói 非常用于)",
-          "✓ được (非常适用于)"
+          "Thêm 很/非常 (hěn / fēicháng) trước được không?",
+          "✗ không (không nói 非常用于 fēicháng yòngyú)",
+          "✓ được (非常适用于 fēicháng shìyòng yú)"
         ]
       ]
     }
@@ -619,12 +619,16 @@
           "who": "史密斯",
           "hanzi": "王经理，听说你们公司最近研发了一款新产品，能给我介绍一下吗？",
           "pinyin": "Wáng jīnglǐ, tīngshuō nǐmen gōngsī zuìjìn yánfā le yì kuǎn xīn chǎnpǐn, néng gěi wǒ jièshào yíxià ma?",
+          "vi": "Giám đốc Vương, nghe nói gần đây công ty anh mới phát triển một sản phẩm mới, anh giới thiệu cho tôi được không?",
+          "viBy": "claude",
           "hl": []
         },
         {
           "who": "王经理",
           "hanzi": "没问题，这款产品的型号是Green500，主要用于大型酒店和家庭，功能很齐全，可以自动调节温度和照明。",
           "pinyin": "Méi wèntí, zhè kuǎn chǎnpǐn de xínghào shì Green500, zhǔyào yòngyú dàxíng jiǔdiàn hé jiātíng, gōngnéng hěn qíquán, kěyǐ zìdòng tiáojié wēndù hé zhàomíng.",
+          "vi": "Được chứ, sản phẩm này có model là Green500, chủ yếu dùng cho khách sạn lớn và gia đình, chức năng rất đầy đủ, có thể tự động điều chỉnh nhiệt độ và ánh sáng.",
+          "viBy": "claude",
           "hl": [
             "主要用于",
             "功能很齐全"
@@ -634,12 +638,16 @@
           "who": "史密斯",
           "hanzi": "请问这款适合哪种客户呢？质量怎么样？",
           "pinyin": "Qǐngwèn zhè kuǎn shìhé nǎ zhǒng kèhù ne? Zhìliàng zěnmeyàng?",
+          "vi": "Xin hỏi mẫu này phù hợp với nhóm khách hàng nào? Chất lượng thế nào?",
+          "viBy": "claude",
           "hl": []
         },
         {
           "who": "王经理",
           "hanzi": "这款非常适合对品质要求高、注重节能环保的大型酒店这样的客户。我们的产品质量很好，运行非常稳定，而且操作方便，通过手机就能远程控制。",
           "pinyin": "Zhè kuǎn fēicháng shìhé duì pǐnzhì yāoqiú gāo, zhùzhòng jiénéng huánbǎo de dàxíng jiǔdiàn zhèyàng de kèhù. Wǒmen de chǎnpǐn zhìliàng hěn hǎo, yùnxíng fēicháng wěndìng, érqiě cāozuò fāngbiàn, tōngguò shǒujī jiù néng yuǎnchéng kòngzhì.",
+          "vi": "Mẫu này rất phù hợp với những khách hàng như khách sạn lớn, yêu cầu chất lượng cao, chú trọng tiết kiệm năng lượng và bảo vệ môi trường. Sản phẩm của chúng tôi chất lượng rất tốt, vận hành rất ổn định, lại dễ thao tác, có thể điều khiển từ xa bằng điện thoại.",
+          "viBy": "claude",
           "hl": [
             "非常适合",
             "运行非常稳定",
@@ -650,24 +658,32 @@
           "who": "史密斯",
           "hanzi": "听起来不错，我对这款很感兴趣。",
           "pinyin": "Tīng qǐlái búcuò, wǒ duì zhè kuǎn hěn gǎn xìngqù.",
+          "vi": "Nghe hay đấy, tôi rất quan tâm đến mẫu này.",
+          "viBy": "claude",
           "hl": []
         },
         {
           "who": "王经理",
           "hanzi": "您如果感兴趣，我可以给您发一份详细资料。",
           "pinyin": "Nín rúguǒ gǎn xìngqù, wǒ kěyǐ gěi nín fā yí fèn xiángxì zīliào.",
+          "vi": "Nếu anh quan tâm, tôi có thể gửi anh một bộ tài liệu chi tiết.",
+          "viBy": "claude",
           "hl": []
         },
         {
           "who": "史密斯",
           "hanzi": "请您发我微信好吗？谢谢！",
           "pinyin": "Qǐng nín fā wǒ Wēixìn hǎo ma? Xièxie!",
+          "vi": "Anh gửi qua WeChat cho tôi được không? Cảm ơn anh!",
+          "viBy": "claude",
           "hl": []
         },
         {
           "who": "王经理",
           "hanzi": "我马上发您。您客气了！",
           "pinyin": "Wǒ mǎshàng fā nín. Nín kèqi le!",
+          "vi": "Tôi gửi anh ngay. Anh khách sáo quá!",
+          "viBy": "claude",
           "hl": []
         }
       ]

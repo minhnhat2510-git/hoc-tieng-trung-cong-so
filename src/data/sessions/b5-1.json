@@ -869,7 +869,7 @@
         "Dùng khi **gọi điện mà chưa biết ai phụ trách**. Nếu đã biết tên người cần gặp thì nói thẳng 我想找…… (wǒ xiǎng zhǎo…, tôi muốn gặp …).",
         "**服装代工** (fúzhuāng dàigōng) = gia công may mặc. **样品对接** (yàngpǐn duìjiē) nên dịch là **làm việc về hàng mẫu** (trao đổi thông số, chất liệu, màu sắc…), không chỉ là \"trao đổi mẫu thử\".",
         "**账款对账** (zhàngkuǎn duìzhàng) = đối chiếu công nợ; **发票开具** (fāpiào kāijù) = xuất hóa đơn.",
-        "**越南芒果干公司** là \"công ty xoài sấy Việt Nam\", không dịch thành \"công ty Việt Nam bán xoài sấy\"."
+        "**越南芒果干公司** (Yuènán mángguǒgān gōngsī) là \"công ty xoài sấy Việt Nam\", không dịch thành \"công ty Việt Nam bán xoài sấy\"."
       ],
       "examples": [
         "s-1ije72o",
@@ -935,24 +935,24 @@
     {
       "pattern": "免贵姓……",
       "pinyin": "miǎn guì xìng…",
-      "vi": "(đáp 您贵姓) tôi họ … (khiêm tốn)"
+      "vi": "(đáp 您贵姓 nín guìxìng) tôi họ … (khiêm tốn)"
     }
   ],
   "notes": [
     "**怎么才能…… = hỏi một cách khiêm tốn.** Thay vì nói thẳng \"tôi muốn gặp …\", dùng **请问我怎么才能联系……？** (*qǐngwèn wǒ zěnme cái néng liánxì…?*: tôi phải làm thế nào mới liên hệ được …?). Đây là cách xin ý kiến, nhờ người khác giúp, rất hay.",
     "**后续 (hòuxù) = giai đoạn tiếp theo; 跟进 (gēnjìn) = theo sát, theo dõi.** 跟进 hay dùng trong thương mại (B2B): theo sát một hạng mục, dự án. **该项目** (gāi xiàngmù) = **这个项目** (zhège xiàngmù, dự án này).",
     "**以便 (yǐbiàn) = để tiện cho việc …** Dùng rất nhiều trong văn nói: 以便我们以后联系 (*yǐbiàn wǒmen yǐhòu liánxì*: để tiện cho chúng ta liên lạc sau này). **随时** (suíshí) = bất cứ lúc nào.",
-    "**联系上 / 联系不上.** **上** là bổ ngữ kết quả: **联系上**了 = liên hệ được rồi. Không liên hệ được thì nói **联系不上**:\n- 他不接电话，我今天一直**联系不上**他。\n*Tā bù jiē diànhuà, wǒ jīntiān yìzhí liánxì bu shàng tā.* (Anh ấy không nghe máy, cả hôm nay tôi không liên lạc được.)",
+    "**联系上 / 联系不上.** (liánxì shang / liánxì bu shàng) **上** (shang) là bổ ngữ kết quả: **联系上**了 (liánxì shang le) = liên hệ được rồi. Không liên hệ được thì nói **联系不上**:\n- 他不接电话，我今天一直**联系不上**他。\n*Tā bù jiē diànhuà, wǒ jīntiān yìzhí liánxì bu shàng tā.* (Anh ấy không nghe máy, cả hôm nay tôi không liên lạc được.)",
     "**\"Người phụ trách dự án này\"** = **这个项目的负责人** (zhège xiàngmù de fùzérén) hoặc **该项目负责人** (gāi xiàngmù fùzérén). **项目** (xiàngmù) = dự án, hạng mục.",
-    "**联系 ≠ 对接.**\n- **联系** (liánxì): liên lạc **chung chung** (gọi điện, nhắn tin, gửi email), giống \"contact\". **联系人** (liánxìrén) = người liên hệ.\n- **对接** (duìjiē): kết nối **chuyên sâu hơn**; hai bên đã bàn chi tiết, cần người đứng ra **làm việc cụ thể** với nhau. **对接人员** = người phụ trách kết nối, làm việc với bên kia.\n- **完成了初步对接** (wánchéng le chūbù duìjiē) = đã xong bước kết nối/trao đổi đầu tiên. **初步** (chūbù) = bước đầu.",
-    "**了解 ≠ 理解** (nhiều bạn dùng sai).\n- **了解** (liǎojiě): **nắm được thông tin**. Nghe điện thoại, đối phương báo tin gì thì đáp 了解，了解 (hiểu rồi, nắm rồi).\n- **理解** (lǐjiě): **thấu hiểu về mặt cảm xúc**, thông cảm. Ví dụ đối tác báo lô hàng có vấn đề, phải dời giao sang thứ Hai tuần sau, mình đáp: **理解，没关系。** (*Lǐjiě, méi guānxi.*: tôi hiểu, không sao.)\n- **充分了解** (chōngfèn liǎojiě) = tìm hiểu đầy đủ, kỹ lưỡng; **充分** nhấn mạnh 了解.",
+    "**联系 ≠ 对接.** (liánxì ≠ duìjiē)\n- **联系** (liánxì): liên lạc **chung chung** (gọi điện, nhắn tin, gửi email), giống \"contact\". **联系人** (liánxìrén) = người liên hệ.\n- **对接** (duìjiē): kết nối **chuyên sâu hơn**; hai bên đã bàn chi tiết, cần người đứng ra **làm việc cụ thể** với nhau. **对接人员** (duìjiē rényuán) = người phụ trách kết nối, làm việc với bên kia.\n- **完成了初步对接** (wánchéng le chūbù duìjiē) = đã xong bước kết nối/trao đổi đầu tiên. **初步** (chūbù) = bước đầu.",
+    "**了解 ≠ 理解** (liǎojiě ≠ lǐjiě) (nhiều bạn dùng sai).\n- **了解** (liǎojiě): **nắm được thông tin**. Nghe điện thoại, đối phương báo tin gì thì đáp 了解，了解 (hiểu rồi, nắm rồi).\n- **理解** (lǐjiě): **thấu hiểu về mặt cảm xúc**, thông cảm. Ví dụ đối tác báo lô hàng có vấn đề, phải dời giao sang thứ Hai tuần sau, mình đáp: **理解，没关系。** (*Lǐjiě, méi guānxi.*: tôi hiểu, không sao.)\n- **充分了解** (chōngfèn liǎojiě) = tìm hiểu đầy đủ, kỹ lưỡng; **充分** nhấn mạnh 了解.",
     "**6 từ \"trao đổi, bàn bạc\" khác nhau một chút về sắc thái.** Biết những từ này thì khi đối phương dùng, mình đoán được nội dung cuộc họp (bảng ở cuối mục).",
     "**当地企业** (dāngdì qǐyè) = doanh nghiệp địa phương, bản địa.",
     "**共赢** (gòngyíng) = cùng thắng, đôi bên cùng có lợi: 取得共赢 (qǔdé gòngyíng).",
-    "**采购 = mua hàng (cho công ty).** 采购部门 = bộ phận thu mua / bộ phận mua hàng. Không phải \"mua mãi\" gì đó.",
-    "**大米 ≠ 水稻 ≠ 粮食.**\n- **大米** (dàmǐ): gạo (hạt gạo).\n- **水稻** (shuǐdào): cây lúa (lúa nước). Trồng lúa là **种水稻** (zhòng shuǐdào), **không nói 种大米**.\n- **粮食** (liángshi): lương thực, gồm cả lúa, lúa mì, ngô….",
+    "**采购 (cǎigòu) = mua hàng (cho công ty).** 采购部门 (cǎigòu bùmén) = bộ phận thu mua / bộ phận mua hàng. Không phải \"mua mãi\" gì đó.",
+    "**大米 ≠ 水稻 ≠ 粮食.** (dàmǐ ≠ shuǐdào ≠ liángshi)\n- **大米** (dàmǐ): gạo (hạt gạo).\n- **水稻** (shuǐdào): cây lúa (lúa nước). Trồng lúa là **种水稻** (zhòng shuǐdào), **không nói 种大米** (zhòng dàmǐ).\n- **粮食** (liángshi): lương thực, gồm cả lúa, lúa mì, ngô….",
     "**分机号 (fēnjīhào) = số máy lẻ / số nội bộ**, khác **手机号** (shǒujīhào: số di động cá nhân). Gọi tổng đài công ty kiểu \"ấn phím 1 gặp người này, phím 2 gặp người kia\" là 分机. Mình liên hệ qua công ty thì **xin số máy lẻ**, không xin số di động riêng. Muốn xin luôn tên và số máy lẻ thì hỏi gọn: 能告诉我采购经理的姓名和分机号吗？ (*Néng gàosu wǒ cǎigòu jīnglǐ de xìngmíng hé fēnjīhào ma?*) *(câu này tôi viết lại theo ý cô)*",
-    "**高端 ≠ 高级.**\n- **高端** (gāoduān): **phân khúc** cao cấp (khác phân khúc bình dân), do người bán định vị: 高端产品 (gāoduān chǎnpǐn), 高端食品盒 (gāoduān shípǐnhé, hộp đựng thực phẩm cao cấp).\n- **高级** (gāojí): **trình độ, cấp bậc, chất lượng, tiêu chuẩn cao**; vị trí cao cấp, chuyên môn cao. Ví dụ (tôi bổ sung): 高级工程师 (gāojí gōngchéngshī, kỹ sư cao cấp).",
+    "**高端 ≠ 高级.** (gāoduān ≠ gāojí)\n- **高端** (gāoduān): **phân khúc** cao cấp (khác phân khúc bình dân), do người bán định vị: 高端产品 (gāoduān chǎnpǐn), 高端食品盒 (gāoduān shípǐnhé, hộp đựng thực phẩm cao cấp).\n- **高级** (gāojí): **trình độ, cấp bậc, chất lượng, tiêu chuẩn cao**; vị trí cao cấp, chuyên môn cao. Ví dụ (tôi bổ sung): 高级工程师 (gāojí gōngchéngshī, kỹ sư cao cấp).",
     "**Gọi điện có hẹn trước** (预约 yùyuē, hẹn trước): nói rõ mình **đã hẹn**, ví dụ 我已经和总经理预约好了 (*wǒ yǐjīng hé zǒngjīnglǐ yùyuē hǎo le*), và **nói rõ tên người** cần gặp. Lễ tân sẽ xác nhận rồi chuyển máy.",
     "**董事长** (dǒngshìzhǎng) = **chủ tịch hội đồng quản trị**. Đừng dịch kiểu phim ngôn tình là \"đổng sự trưởng\" hay \"tổng tài\".",
     "**纺织公司** (fǎngzhī gōngsī) = **công ty dệt may**, khác \"công ty vải\".",
@@ -960,7 +960,7 @@
     "**占线** (zhànxiàn) = máy bận, đường dây bận (đang có cuộc gọi khác).",
     "**Hỏi số máy lẻ trước, rồi mới nhờ chuyển** (thẻ 2): 请问黄经理的分机号是多少？……麻烦您帮我转接一下。 (*Qǐngwèn Huáng jīnglǐ de fēnjīhào shì duōshao? …… Máfan nín bāng wǒ zhuǎnjiē yíxià.*) Cô sửa một bạn nói gộp thành \"chuyển máy lẻ của anh ấy\" mà chưa hỏi số.",
     "**免贵 (miǎn guì): khiêm tốn khi được hỏi họ.** Trong giao tiếp thương mại với người Trung Quốc, **tôn trọng người khác, khiêm tốn với mình**. Khi được hỏi **您贵姓？** (nín guìxìng?), đáp **免贵姓阮。** (*Miǎn guì xìng Ruǎn.*: không dám nhận chữ \"quý\", tôi họ Nguyễn.)",
-    "**Nói đúng tình huống, sửa theo thực tế.** Ở thẻ 3, thay vì luôn dùng 合作, cô gợi ý nói cụ thể hơn theo ngành của mình, ví dụ sản phẩm của mình là 服装 (fúzhuāng, quần áo) thì nói rõ ra.",
+    "**Nói đúng tình huống, sửa theo thực tế.** Ở thẻ 3, thay vì luôn dùng 合作 (hézuò), cô gợi ý nói cụ thể hơn theo ngành của mình, ví dụ sản phẩm của mình là 服装 (fúzhuāng, quần áo) thì nói rõ ra.",
     {
       "table": {
         "head": [
@@ -1005,11 +1005,11 @@
   ],
   "comparisons": [
     {
-      "title": "So sánh 转接 và 转告",
+      "title": "So sánh 转接 (zhuǎnjiē) và 转告 (zhuǎngào)",
       "head": [
         "",
-        "转接",
-        "转告"
+        "转接 (zhuǎnjiē)",
+        "转告 (zhuǎngào)"
       ],
       "rows": [
         [
@@ -1029,8 +1029,8 @@
         ],
         [
           "Theo sau là",
-          "分机 / 电话 / 某人: 转接分机, 转接电话 (zhuǎnjiē fēnjī, zhuǎnjiē diànhuà)",
-          "某人 + 一声 + nội dung: 转告他一声…… (zhuǎngào tā yì shēng…)"
+          "分机 / 电话 / 某人 (fēnjī / diànhuà / mǒu rén): 转接分机, 转接电话 (zhuǎnjiē fēnjī, zhuǎnjiē diànhuà)",
+          "某人 + 一声 (mǒu rén + yì shēng) + nội dung: 转告他一声…… (zhuǎngào tā yì shēng…)"
         ],
         [
           "Câu mẫu",
