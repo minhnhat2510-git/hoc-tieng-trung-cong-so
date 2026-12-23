@@ -1,0 +1,1034 @@
+{
+  "id": "b7-1",
+  "lesson": 7,
+  "session": 1,
+  "date": "2026-12-21",
+  "title": "下次什么时候联系？",
+  "titlePinyin": "Xià cì shénme shíhou liánxì?",
+  "titleVi": "Lần sau khi nào liên hệ?",
+  "topic": "hẹn lịch liên hệ lần sau (约定下次联系时间 yuēdìng xià cì liánxì shíjiān)",
+  "vocab": [
+    {
+      "hanzi": "跟进",
+      "pinyin": "gēnjìn",
+      "vi": "theo dõi, bám việc",
+      "colloc": [
+        {
+          "hanzi": "跟进一下",
+          "pinyin": "gēnjìn yíxià",
+          "star": false
+        },
+        {
+          "hanzi": "每天跟进",
+          "pinyin": "měitiān gēnjìn",
+          "star": false
+        },
+        {
+          "hanzi": "继续跟进",
+          "pinyin": "jìxù gēnjìn",
+          "star": false
+        },
+        {
+          "hanzi": "跟进处理",
+          "pinyin": "gēnjìn chǔlǐ",
+          "star": true
+        }
+      ]
+    },
+    {
+      "hanzi": "资料",
+      "pinyin": "zīliào",
+      "vi": "tài liệu",
+      "colloc": [
+        {
+          "hanzi": "产品资料",
+          "pinyin": "chǎnpǐn zīliào",
+          "star": false
+        },
+        {
+          "hanzi": "相关资料",
+          "pinyin": "xiāngguān zīliào",
+          "star": false
+        },
+        {
+          "hanzi": "参考资料",
+          "pinyin": "cānkǎo zīliào",
+          "star": true
+        },
+        {
+          "hanzi": "个人资料",
+          "pinyin": "gèrén zīliào",
+          "star": true
+        },
+        {
+          "hanzi": "一份资料",
+          "pinyin": "yí fèn zīliào",
+          "star": true
+        }
+      ]
+    },
+    {
+      "hanzi": "安排",
+      "pinyin": "ānpái",
+      "vi": "bố trí, sắp xếp",
+      "colloc": [
+        {
+          "hanzi": "安排时间",
+          "pinyin": "ānpái shíjiān",
+          "star": false
+        },
+        {
+          "hanzi": "安排工作",
+          "pinyin": "ānpái gōngzuò",
+          "star": true
+        },
+        {
+          "hanzi": "安排行程",
+          "pinyin": "ānpái xíngchéng",
+          "star": true
+        },
+        {
+          "hanzi": "合理安排",
+          "pinyin": "hélǐ ānpái",
+          "star": true
+        },
+        {
+          "hanzi": "服从安排",
+          "pinyin": "fúcóng ānpái",
+          "star": true
+        },
+        {
+          "hanzi": "安排接机",
+          "pinyin": "ānpái jiējī",
+          "star": true
+        }
+      ]
+    },
+    {
+      "hanzi": "预约",
+      "pinyin": "yùyuē",
+      "vi": "hẹn trước",
+      "colloc": [
+        {
+          "hanzi": "预约的时间",
+          "pinyin": "yùyuē de shíjiān",
+          "star": false
+        },
+        {
+          "hanzi": "预约的会议室",
+          "pinyin": "yùyuē de huìyìshì",
+          "star": false
+        },
+        {
+          "hanzi": "提前预约",
+          "pinyin": "tíqián yùyuē",
+          "star": true
+        },
+        {
+          "hanzi": "取消预约",
+          "pinyin": "qǔxiāo yùyuē",
+          "star": true
+        },
+        {
+          "hanzi": "更改预约",
+          "pinyin": "gēnggǎi yùyuē",
+          "star": true
+        }
+      ]
+    },
+    {
+      "hanzi": "回复",
+      "pinyin": "huífù",
+      "vi": "hồi đáp, phản hồi",
+      "colloc": [
+        {
+          "hanzi": "回复邮件",
+          "pinyin": "huífù yóujiàn",
+          "star": false
+        },
+        {
+          "hanzi": "回复问题",
+          "pinyin": "huífù wèntí",
+          "star": false
+        },
+        {
+          "hanzi": "及时回复",
+          "pinyin": "jíshí huífù",
+          "star": false
+        },
+        {
+          "hanzi": "尽快回复",
+          "pinyin": "jǐnkuài huífù",
+          "star": true
+        }
+      ]
+    },
+    {
+      "hanzi": "之后",
+      "pinyin": "zhīhòu",
+      "vi": "sau đó, sau khi",
+      "colloc": [
+        {
+          "hanzi": "确认之后",
+          "pinyin": "quèrèn zhīhòu",
+          "star": false
+        },
+        {
+          "hanzi": "提交申请之后",
+          "pinyin": "tíjiāo shēnqǐng zhīhòu",
+          "star": false
+        },
+        {
+          "hanzi": "几天之后",
+          "pinyin": "jǐ tiān zhīhòu",
+          "star": true
+        },
+        {
+          "hanzi": "之后再说",
+          "pinyin": "zhīhòu zài shuō",
+          "star": true
+        }
+      ]
+    },
+    {
+      "hanzi": "详细",
+      "pinyin": "xiángxì",
+      "vi": "chi tiết, tỉ mỉ",
+      "colloc": [
+        {
+          "hanzi": "详细介绍",
+          "pinyin": "xiángxì jièshào",
+          "star": false
+        },
+        {
+          "hanzi": "详细信息",
+          "pinyin": "xiángxì xìnxī",
+          "star": true
+        },
+        {
+          "hanzi": "详细记录",
+          "pinyin": "xiángxì jìlù",
+          "star": true
+        },
+        {
+          "hanzi": "详细了解",
+          "pinyin": "xiángxì liǎojiě",
+          "star": true
+        }
+      ]
+    },
+    {
+      "hanzi": "确认",
+      "pinyin": "quèrèn",
+      "vi": "xác nhận",
+      "colloc": [
+        {
+          "hanzi": "确认日程",
+          "pinyin": "quèrèn rìchéng",
+          "star": true
+        }
+      ]
+    }
+  ],
+  "extra": [
+    {
+      "hanzi": "下次",
+      "pinyin": "xià cì",
+      "vi": "lần sau",
+      "colloc": [
+        {
+          "hanzi": "下次联系",
+          "pinyin": "xià cì liánxì",
+          "star": false
+        },
+        {
+          "hanzi": "下次见面",
+          "pinyin": "xià cì jiànmiàn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "随时",
+      "pinyin": "suíshí",
+      "vi": "bất cứ lúc nào",
+      "colloc": [
+        {
+          "hanzi": "随时联系",
+          "pinyin": "suíshí liánxì",
+          "star": false
+        },
+        {
+          "hanzi": "随时回复",
+          "pinyin": "suíshí huífù",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "回访",
+      "pinyin": "huífǎng",
+      "vi": "liên hệ lại, chăm sóc sau",
+      "colloc": [
+        {
+          "hanzi": "电话回访",
+          "pinyin": "diànhuà huífǎng",
+          "star": false
+        },
+        {
+          "hanzi": "客户回访",
+          "pinyin": "kèhù huífǎng",
+          "star": false
+        }
+      ]
+    },
+    {
+      "hanzi": "几天之后",
+      "pinyin": "jǐ tiān zhīhòu",
+      "vi": "vài ngày sau",
+      "colloc": []
+    },
+    {
+      "hanzi": "在这之后",
+      "pinyin": "zài zhè zhīhòu",
+      "vi": "sau chuyện này",
+      "colloc": []
+    },
+    {
+      "hanzi": "从那之后",
+      "pinyin": "cóng nà zhīhòu",
+      "vi": "kể từ đó về sau",
+      "colloc": []
+    },
+    {
+      "hanzi": "之后再说",
+      "pinyin": "zhīhòu zài shuō",
+      "vi": "để sau rồi tính",
+      "colloc": []
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-f8h1f8",
+      "hanzi": "这批货物的运输情况需要每天跟进，按时向经理汇报。",
+      "pinyin": "Zhè pī huòwù de yùnshū qíngkuàng xūyào měitiān gēnjìn, ànshí xiàng jīnglǐ huìbào.",
+      "vi": "Tình hình vận chuyển của lô hàng này cần theo dõi hằng ngày, báo cáo đúng giờ cho quản lý.",
+      "hl": [
+        "运输情况",
+        "跟进",
+        "按时向经理汇报"
+      ],
+      "word": "跟进",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-12pn9rv",
+      "hanzi": "关于合同里的几个问题，我已经跟对方沟通过了，后续我会继续跟进。",
+      "pinyin": "Guānyú hétong li de jǐ ge wèntí, wǒ yǐjīng gēn duìfāng gōutōng guo le, hòuxù wǒ huì jìxù gēnjìn.",
+      "vi": "Về mấy vấn đề trong hợp đồng, tôi đã trao đổi với đối phương rồi, sắp tới tôi sẽ tiếp tục theo dõi.",
+      "hl": [
+        "跟对方沟通过",
+        "继续跟进"
+      ],
+      "word": "跟进",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-aehvwm",
+      "hanzi": "这个订单的生产情况请你帮我跟进一下，有任何变化随时告诉我。",
+      "pinyin": "Zhège dìngdān de shēngchǎn qíngkuàng qǐng nǐ bāng wǒ gēnjìn yíxià, yǒu rènhé biànhuà suíshí gàosu wǒ.",
+      "vi": "Tình hình sản xuất của đơn hàng này, nhờ bạn theo dõi giúp tôi, có thay đổi gì thì báo tôi bất cứ lúc nào.",
+      "hl": [
+        "生产情况",
+        "跟进一下",
+        "随时告诉我"
+      ],
+      "word": "跟进",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-tqtl4s",
+      "hanzi": "我稍后会把最新的产品资料发送到您的电子邮箱。",
+      "pinyin": "Wǒ shāohòu huì bǎ zuìxīn de chǎnpǐn zīliào fāsòng dào nín de diànzǐ yóuxiāng.",
+      "vi": "Lát nữa tôi sẽ gửi tài liệu sản phẩm mới nhất vào email của anh.",
+      "hl": [
+        "产品资料发送到"
+      ],
+      "word": "资料",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-p21x9y",
+      "hanzi": "在与客户沟通前，必须仔细准备好相关资料。",
+      "pinyin": "Zài yǔ kèhù gōutōng qián, bìxū zǐxì zhǔnbèi hǎo xiāngguān zīliào.",
+      "vi": "Trước khi trao đổi với khách hàng, phải chuẩn bị kỹ các tài liệu liên quan.",
+      "hl": [
+        "准备好相关资料"
+      ],
+      "word": "资料",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1hgp0hw",
+      "hanzi": "这些资料显示，今年的销售额比去年增长了15%。",
+      "pinyin": "Zhèxiē zīliào xiǎnshì, jīnnián de xiāoshòu'é bǐ qùnián zēngzhǎng le bǎi fēn zhī shíwǔ.",
+      "vi": "Những tài liệu này cho thấy doanh số năm nay tăng 15% so với năm ngoái.",
+      "hl": [
+        "资料显示",
+        "销售额",
+        "增长了"
+      ],
+      "word": "资料",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-usp8j9",
+      "hanzi": "为了方便进一步沟通，请问您下周什么时候方便安排一下见面时间？",
+      "pinyin": "Wèile fāngbiàn jìn yí bù gōutōng, qǐngwèn nín xià zhōu shénme shíhou fāngbiàn ānpái yíxià jiànmiàn shíjiān?",
+      "vi": "Để tiện trao đổi kỹ hơn, xin hỏi tuần sau lúc nào anh tiện sắp xếp thời gian gặp mặt ạ?",
+      "hl": [
+        "进一步沟通",
+        "安排一下见面时间"
+      ],
+      "word": "安排",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1xrkjfo",
+      "hanzi": "这次活动的场地和设备都安排好了，请您放心。",
+      "pinyin": "Zhè cì huódòng de chǎngdì hé shèbèi dōu ānpái hǎo le, qǐng nín fàngxīn.",
+      "vi": "Địa điểm và thiết bị của sự kiện lần này đều đã sắp xếp xong, xin anh yên tâm.",
+      "hl": [
+        "场地和设备",
+        "安排好了"
+      ],
+      "word": "安排",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-tcf491",
+      "hanzi": "人事部已经安排好了新员工的入职手续。",
+      "pinyin": "Rénshìbù yǐjīng ānpái hǎo le xīn yuángōng de rùzhí shǒuxù.",
+      "vi": "Phòng nhân sự đã sắp xếp xong thủ tục nhận việc cho nhân viên mới.",
+      "hl": [
+        "安排好了",
+        "入职手续"
+      ],
+      "word": "安排",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-b4ev3n",
+      "hanzi": "您预约的时间快到了，请提前五分钟到达。",
+      "pinyin": "Nín yùyuē de shíjiān kuài dào le, qǐng tíqián wǔ fēnzhōng dàodá.",
+      "vi": "Sắp đến giờ hẹn của anh rồi, xin vui lòng đến sớm 5 phút.",
+      "hl": [
+        "预约的时间",
+        "提前五分钟到达"
+      ],
+      "word": "预约",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-vqydm1",
+      "hanzi": "上次预约的会议室太小了，这次我帮您换了一间大的。",
+      "pinyin": "Shàng cì yùyuē de huìyìshì tài xiǎo le, zhè cì wǒ bāng nín huàn le yì jiān dà de.",
+      "vi": "Phòng họp đặt lần trước nhỏ quá, lần này tôi đã đổi cho anh một phòng lớn.",
+      "hl": [
+        "预约的会议室",
+        "换了一间大的"
+      ],
+      "word": "预约",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1o6ud66",
+      "hanzi": "您可以通过官网或者客服热线进行预约，两种方式都可以。",
+      "pinyin": "Nín kěyǐ tōngguò guānwǎng huòzhě kèfú rèxiàn jìnxíng yùyuē, liǎng zhǒng fāngshì dōu kěyǐ.",
+      "vi": "Anh có thể đặt hẹn qua trang web chính thức hoặc đường dây chăm sóc khách hàng, cách nào cũng được.",
+      "hl": [
+        "通过官网或者客服热线进行预约"
+      ],
+      "word": "预约",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1qpxsnu",
+      "hanzi": "我会在两个小时内回复您，请您稍等。",
+      "pinyin": "Wǒ huì zài liǎng ge xiǎoshí nèi huífù nín, qǐng nín shāo děng.",
+      "vi": "Tôi sẽ trả lời anh trong vòng 2 tiếng, xin anh chờ một chút.",
+      "hl": [
+        "在两个小时内回复您"
+      ],
+      "word": "回复",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-ue1z13",
+      "hanzi": "对方的回复态度很积极，合作的可能性很大。",
+      "pinyin": "Duìfāng de huífù tàidù hěn jījí, hézuò de kěnéngxìng hěn dà.",
+      "vi": "Thái độ phản hồi của đối phương rất tích cực, khả năng hợp tác rất cao.",
+      "hl": [
+        "回复态度很积极",
+        "合作的可能性"
+      ],
+      "word": "回复",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-159m1je",
+      "hanzi": "收到客户的询价邮件后，销售人员应当给予及时回复。",
+      "pinyin": "Shōudào kèhù de xúnjià yóujiàn hòu, xiāoshòu rényuán yīngdāng jǐyǔ jíshí huífù.",
+      "vi": "Sau khi nhận được email hỏi giá của khách, nhân viên kinh doanh phải phản hồi kịp thời.",
+      "hl": [
+        "询价邮件",
+        "给予及时回复"
+      ],
+      "word": "回复",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-qg4xp",
+      "hanzi": "收到您的确认之后，我们马上开始安排生产。",
+      "pinyin": "Shōudào nín de quèrèn zhīhòu, wǒmen mǎshàng kāishǐ ānpái shēngchǎn.",
+      "vi": "Sau khi nhận được xác nhận của anh, chúng tôi sẽ bắt đầu sắp xếp sản xuất ngay.",
+      "hl": [
+        "收到您的确认之后",
+        "安排生产"
+      ],
+      "word": "之后",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1cfyfcx",
+      "hanzi": "您提交申请之后，审核时间大概需要一周。",
+      "pinyin": "Nín tíjiāo shēnqǐng zhīhòu, shěnhé shíjiān dàgài xūyào yì zhōu.",
+      "vi": "Sau khi anh nộp đơn, thời gian xét duyệt mất khoảng một tuần.",
+      "hl": [
+        "提交申请之后",
+        "审核时间"
+      ],
+      "word": "之后",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-4hzjvr",
+      "hanzi": "双方协商之后，最终决定把交货时间推迟一周。",
+      "pinyin": "Shuāngfāng xiéshāng zhīhòu, zuìzhōng juédìng bǎ jiāohuò shíjiān tuīchí yì zhōu.",
+      "vi": "Sau khi hai bên thương lượng, cuối cùng quyết định lùi thời gian giao hàng một tuần.",
+      "hl": [
+        "协商之后",
+        "交货时间推迟"
+      ],
+      "word": "之后",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1u9a5cj",
+      "hanzi": "这份目录对产品的材质和规格做了非常详细介绍。",
+      "pinyin": "Zhè fèn mùlù duì chǎnpǐn de cáizhì hé guīgé zuò le fēicháng xiángxì jièshào.",
+      "vi": "Cuốn catalogue này giới thiệu rất chi tiết về chất liệu và quy cách của sản phẩm.",
+      "hl": [
+        "对",
+        "做了非常详细介绍"
+      ],
+      "word": "详细",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1xs6jlh",
+      "hanzi": "客户要求我们提供更详细的项目进度表。",
+      "pinyin": "Kèhù yāoqiú wǒmen tígōng gèng xiángxì de xiàngmù jìndùbiǎo.",
+      "vi": "Khách hàng yêu cầu chúng tôi cung cấp bảng tiến độ dự án chi tiết hơn.",
+      "hl": [
+        "更详细的项目进度表"
+      ],
+      "word": "详细",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-m2pr5p",
+      "hanzi": "请提供一份关于售后保障条款的详细介绍说明。",
+      "pinyin": "Qǐng tígōng yí fèn guānyú shòuhòu bǎozhàng tiáokuǎn de xiángxì jièshào shuōmíng.",
+      "vi": "Vui lòng cung cấp một bản giới thiệu chi tiết về các điều khoản bảo hành sau bán hàng.",
+      "hl": [
+        "售后保障条款",
+        "详细介绍说明"
+      ],
+      "word": "详细",
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-16s4i",
+      "hanzi": "下次联系之前，我会先发送详细的资料。",
+      "pinyin": "Xià cì liánxì zhīqián, wǒ huì xiān fāsòng xiángxì de zīliào.",
+      "vi": "Trước lần liên hệ sau, tôi sẽ gửi tài liệu chi tiết trước.",
+      "hl": [
+        "下次联系之前"
+      ],
+      "word": null,
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1yhpi28",
+      "hanzi": "看完资料后有问题，请随时联系我。",
+      "pinyin": "Kàn wán zīliào hòu yǒu wèntí, qǐng suíshí liánxì wǒ.",
+      "vi": "Xem xong tài liệu mà có thắc mắc, xin cứ liên hệ với tôi bất cứ lúc nào.",
+      "hl": [
+        "随时联系我"
+      ],
+      "word": null,
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1kaj9x4",
+      "hanzi": "发送资料三天之后，我会给您回访。",
+      "pinyin": "Fāsòng zīliào sān tiān zhīhòu, wǒ huì gěi nín huífǎng.",
+      "vi": "Ba ngày sau khi gửi tài liệu, tôi sẽ liên hệ lại với anh.",
+      "hl": [
+        "给您回访"
+      ],
+      "word": null,
+      "group": "Câu ví dụ"
+    },
+    {
+      "id": "s-1shekkr",
+      "hanzi": "我先把产品目录发到您的邮箱，然后我们下周再讨论报价好吗？",
+      "pinyin": "Wǒ xiān bǎ chǎnpǐn mùlù fā dào nín de yóuxiāng, ránhòu wǒmen xià zhōu zài tǎolùn bàojià hǎo ma?",
+      "vi": "Tôi gửi catalogue sản phẩm vào email của anh trước, sau đó tuần sau chúng ta bàn về báo giá nhé?",
+      "hl": [
+        "先",
+        "然后"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-5rav7h",
+      "hanzi": "我们先了解一下贵公司的采购需求，然后为您推荐最合适的型号。",
+      "pinyin": "Wǒmen xiān liǎojiě yíxià guì gōngsī de cǎigòu xūqiú, ránhòu wèi nín tuījiàn zuì héshì de xínghào.",
+      "vi": "Trước tiên chúng tôi tìm hiểu nhu cầu mua hàng của quý công ty, sau đó giới thiệu cho anh mẫu phù hợp nhất.",
+      "hl": [
+        "先",
+        "然后"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-270ohi",
+      "hanzi": "请您先看一遍合同草案，然后我们再开会逐条确认。",
+      "pinyin": "Qǐng nín xiān kàn yí biàn hétong cǎo'àn, ránhòu wǒmen zài kāihuì zhútiáo quèrèn.",
+      "vi": "Mời anh xem qua bản thảo hợp đồng trước, sau đó chúng ta họp để xác nhận từng điều.",
+      "hl": [
+        "先",
+        "然后"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-jgcylp",
+      "hanzi": "我先把产品目录发到您的邮箱，然后下周三再给您打电话谈价格，可以吗？",
+      "pinyin": "Wǒ xiān bǎ chǎnpǐn mùlù fā dào nín de yóuxiāng, ránhòu xià zhōusān zài gěi nín dǎ diànhuà tán jiàgé, kěyǐ ma?",
+      "vi": "Tôi gửi catalogue vào email của anh trước, rồi thứ Tư tuần sau gọi cho anh bàn giá, được không ạ?",
+      "hl": [
+        "先",
+        "然后",
+        "再"
+      ],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-1vin6q2",
+      "hanzi": "周三我不在，周四吧。",
+      "pinyin": "Zhōusān wǒ bú zài, zhōusì ba.",
+      "vi": "Thứ Tư tôi không có ở đây, thứ Năm đi.",
+      "hl": [],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-1j4h735",
+      "hanzi": "好的，那下周四下午三点我给您打电话。",
+      "pinyin": "Hǎo de, nà xià zhōusì xiàwǔ sān diǎn wǒ gěi nín dǎ diànhuà.",
+      "vi": "Vâng, vậy 3 giờ chiều thứ Năm tuần sau tôi gọi cho anh.",
+      "hl": [],
+      "word": null,
+      "group": "Cấu trúc"
+    },
+    {
+      "id": "s-1upv10f",
+      "hanzi": "麻烦您把联系方式发给我们，以便我们跟进这个项目。",
+      "pinyin": "Máfan nín bǎ liánxì fāngshì fā gěi wǒmen, yǐbiàn wǒmen gēnjìn zhège xiàngmù.",
+      "vi": "Phiền anh gửi thông tin liên hệ để chúng tôi tiện theo dõi dự án này.",
+      "hl": [
+        "发给",
+        "跟进这个项目"
+      ],
+      "word": null,
+      "group": "Câu cô cho dịch trong giờ"
+    },
+    {
+      "id": "s-aszhgl",
+      "hanzi": "我需要查一下相关资料，然后再做决定。",
+      "pinyin": "Wǒ xūyào chá yíxià xiāngguān zīliào, ránhòu zài zuò juédìng.",
+      "vi": "Tôi cần tra tài liệu liên quan rồi mới quyết định.",
+      "hl": [
+        "查一下相关资料",
+        "做决定"
+      ],
+      "word": null,
+      "group": "Câu cô cho dịch trong giờ"
+    },
+    {
+      "id": "s-xw7nwu",
+      "hanzi": "这份资料还缺少一些具体数据，麻烦您核对后再发给我。",
+      "pinyin": "Zhè fèn zīliào hái quēshǎo yìxiē jùtǐ shùjù, máfan nín héduì hòu zài fā gěi wǒ.",
+      "vi": "Bộ tài liệu này còn thiếu một số số liệu cụ thể, phiền anh đối chiếu rồi gửi lại cho tôi.",
+      "hl": [
+        "缺少",
+        "具体数据",
+        "再发给我"
+      ],
+      "word": null,
+      "group": "Câu cô cho dịch trong giờ"
+    },
+    {
+      "id": "s-f0v056",
+      "hanzi": "下周会有客户来我们公司参观，麻烦您提前安排好行程和接机时间。",
+      "pinyin": "Xià zhōu huì yǒu kèhù lái wǒmen gōngsī cānguān, máfan nín tíqián ānpái hǎo xíngchéng hé jiējī shíjiān.",
+      "vi": "Tuần sau có khách đến tham quan công ty, phiền anh sắp xếp trước lịch trình và giờ đón sân bay.",
+      "hl": [
+        "参观",
+        "安排好行程和接机时间"
+      ],
+      "word": null,
+      "group": "Câu cô cho dịch trong giờ"
+    },
+    {
+      "id": "s-p7micq",
+      "hanzi": "这个项目比较急，我会马上安排同事跟进处理。",
+      "pinyin": "Zhège xiàngmù bǐjiào jí, wǒ huì mǎshàng ānpái tóngshì gēnjìn chǔlǐ.",
+      "vi": "Dự án này khá gấp, tôi sẽ bố trí đồng nghiệp theo dõi xử lý ngay.",
+      "hl": [
+        "比较急",
+        "安排同事跟进处理"
+      ],
+      "word": null,
+      "group": "Câu cô cho dịch trong giờ"
+    },
+    {
+      "id": "s-pwnxfe",
+      "hanzi": "如果您的行程有变化，请提前一天通知我们更改或者取消预约。",
+      "pinyin": "Rúguǒ nín de xíngchéng yǒu biànhuà, qǐng tíqián yì tiān tōngzhī wǒmen gēnggǎi huòzhě qǔxiāo yùyuē.",
+      "vi": "Nếu lịch trình của anh thay đổi, vui lòng báo trước một ngày để chúng tôi dời hoặc hủy lịch hẹn.",
+      "hl": [
+        "行程有变化",
+        "提前一天",
+        "更改或者取消预约"
+      ],
+      "word": null,
+      "group": "Câu cô cho dịch trong giờ"
+    },
+    {
+      "id": "s-1ndyyyf",
+      "hanzi": "我一定会服从公司的所有安排。",
+      "pinyin": "Wǒ yídìng huì fúcóng gōngsī de suǒyǒu ānpái.",
+      "vi": "Tôi nhất định sẽ tuân theo mọi sắp xếp của công ty.",
+      "hl": [
+        "服从公司的所有安排"
+      ],
+      "word": null,
+      "group": "Câu cô cho dịch trong giờ"
+    },
+    {
+      "id": "s-gyg0w8",
+      "hanzi": "如果您觉得我们的报价合适，我今天下午三点再给您打电话，可以吗？",
+      "pinyin": "Rúguǒ nín juéde wǒmen de bàojià héshì, wǒ jīntiān xiàwǔ sān diǎn zài gěi nín dǎ diànhuà, kěyǐ ma?",
+      "vi": "Nếu anh thấy báo giá của chúng tôi phù hợp, 3 giờ chiều nay tôi gọi lại cho anh được không?",
+      "hl": [
+        "今天下午三点再给您打电话"
+      ],
+      "word": null,
+      "group": "Đối chiếu: sửa tin nhắn để khách trả lời"
+    },
+    {
+      "id": "s-x2mzgv",
+      "hanzi": "由于市场价格不断变动，这份报价七天内有效。如果您需要详细沟通，我明天再联系您。",
+      "pinyin": "Yóuyú shìchǎng jiàgé búduàn biàndòng, zhè fèn bàojià qī tiān nèi yǒuxiào. Rúguǒ nín xūyào xiángxì gōutōng, wǒ míngtiān zài liánxì nín.",
+      "vi": "Do giá thị trường liên tục biến động, báo giá này có hiệu lực trong 7 ngày. Nếu anh cần trao đổi kỹ, ngày mai tôi sẽ liên hệ lại.",
+      "hl": [
+        "七天内有效",
+        "详细沟通"
+      ],
+      "word": null,
+      "group": "Đối chiếu: sửa tin nhắn để khách trả lời"
+    },
+    {
+      "id": "s-c19ec3",
+      "hanzi": "下周我一直在开会。",
+      "pinyin": "Xià zhōu wǒ yìzhí zài kāihuì.",
+      "vi": "Tuần sau tôi họp suốt. (khách nói)",
+      "hl": [
+        "一直在开会"
+      ],
+      "word": null,
+      "group": "Thẻ biến số"
+    },
+    {
+      "id": "s-1vf5s8z",
+      "hanzi": "那周五上午十点，我只占用您五分钟，好吗？",
+      "pinyin": "Nà zhōuwǔ shàngwǔ shí diǎn, wǒ zhǐ zhànyòng nín wǔ fēnzhōng, hǎo ma?",
+      "vi": "Vậy 10 giờ sáng thứ Sáu, tôi chỉ xin anh 5 phút thôi, được không ạ?",
+      "hl": [
+        "只占用您五分钟"
+      ],
+      "word": null,
+      "group": "Thẻ biến số"
+    },
+    {
+      "id": "s-1p4x8x5",
+      "hanzi": "客户三天没有回复。",
+      "pinyin": "Kèhù sān tiān méiyǒu huífù.",
+      "vi": "Khách 3 ngày chưa trả lời.",
+      "hl": [
+        "没有回复"
+      ],
+      "word": null,
+      "group": "Thẻ biến số"
+    },
+    {
+      "id": "s-1buc1g4",
+      "hanzi": "用微信礼貌跟进，并给出两个时间让客户选。",
+      "pinyin": "Yòng Wēixìn lǐmào gēnjìn, bìng gěichū liǎng ge shíjiān ràng kèhù xuǎn.",
+      "vi": "Nhắn WeChat hỏi thăm lịch sự, đưa ra hai mốc thời gian cho khách chọn.",
+      "hl": [
+        "礼貌跟进",
+        "给出两个时间"
+      ],
+      "word": null,
+      "group": "Thẻ biến số"
+    },
+    {
+      "id": "s-uakgr",
+      "hanzi": "我再考虑考虑。",
+      "pinyin": "Wǒ zài kǎolǜ kǎolǜ.",
+      "vi": "Để tôi suy nghĩ thêm. (khách nói)",
+      "hl": [
+        "考虑考虑"
+      ],
+      "word": null,
+      "group": "Thẻ biến số"
+    },
+    {
+      "id": "s-equjag",
+      "hanzi": "问清对方需要考虑的问题，约定具体回复时间。",
+      "pinyin": "Wènqīng duìfāng xūyào kǎolǜ de wèntí, yuēdìng jùtǐ huífù shíjiān.",
+      "vi": "Hỏi rõ đối phương đang cân nhắc điều gì, hẹn giờ trả lời cụ thể.",
+      "hl": [
+        "约定具体回复时间"
+      ],
+      "word": null,
+      "group": "Thẻ biến số"
+    }
+  ],
+  "structures": [
+    {
+      "id": "g-11h2u49",
+      "pattern": "先……，然后……",
+      "pinyin": "xiān …, ránhòu …",
+      "meaning": "trước…, sau đó…",
+      "notes": [
+        "Nói theo thứ tự trước sau thì người nghe hiểu rõ hơn.",
+        "Vế sau hay có **再** (zài): 然后我**再**给您打电话 (ránhòu wǒ zài gěi nín dǎ diànhuà) – rồi tôi gọi lại cho anh."
+      ],
+      "examples": [
+        "s-1shekkr",
+        "s-5rav7h",
+        "s-270ohi",
+        "s-jgcylp",
+        "s-1vin6q2",
+        "s-1j4h735"
+      ],
+      "tables": []
+    }
+  ],
+  "patterns": [
+    {
+      "pattern": "我先把……发给您，然后……再给您打电话，可以吗？",
+      "pinyin": "wǒ xiān bǎ … fā gěi nín, ránhòu … zài gěi nín dǎ diànhuà, kěyǐ ma?",
+      "vi": "tôi gửi … cho anh trước, rồi … tôi gọi lại cho anh, được không ạ?"
+    },
+    {
+      "pattern": "您看完……以后，我们再……",
+      "pinyin": "nín kàn wán … yǐhòu, wǒmen zài …",
+      "vi": "sau khi anh xem xong …, chúng ta sẽ …"
+    },
+    {
+      "pattern": "那我们约在……，好吗？",
+      "pinyin": "nà wǒmen yuē zài …, hǎo ma?",
+      "vi": "vậy chúng ta hẹn vào … (thứ mấy, mấy giờ) nhé?"
+    },
+    {
+      "pattern": "到时候我再跟您确认……",
+      "pinyin": "dào shíhou wǒ zài gēn nín quèrèn …",
+      "vi": "đến lúc đó tôi sẽ xác nhận lại … với anh"
+    },
+    {
+      "pattern": "在……内回复",
+      "pinyin": "zài … nèi huífù",
+      "vi": "trả lời trong vòng …"
+    },
+    {
+      "pattern": "对……做了详细介绍",
+      "pinyin": "duì … zuò le xiángxì jièshào",
+      "vi": "giới thiệu chi tiết về …"
+    },
+    {
+      "pattern": "把……推迟一周",
+      "pinyin": "bǎ … tuīchí yì zhōu",
+      "vi": "lùi … lại một tuần"
+    },
+    {
+      "pattern": "通过……进行预约",
+      "pinyin": "tōngguò … jìnxíng yùyuē",
+      "vi": "đặt hẹn qua …"
+    },
+    {
+      "pattern": "这些资料显示，……",
+      "pinyin": "zhèxiē zīliào xiǎnshì, …",
+      "vi": "những tài liệu này cho thấy …"
+    }
+  ],
+  "notes": [
+    "**跟进 / 关注 / 跟踪** (gēnjìn / guānzhù / gēnzōng). **跟进**: bám sát, chủ động liên lạc và **có xử lý** (khách hàng, dự án, tiến độ). **关注**: chỉ quan tâm, để ý **thông tin**, không cần làm gì. **跟踪**: lần theo **quá trình, trạng thái** (đơn hàng, vận chuyển, dữ liệu). Câu về tình hình vận chuyển dùng được cả ba, tùy ý mình muốn nói.",
+    "**发 vs 送** (fā / sòng). **发**: gửi tin nhắn, email, thông tin. **送**: gửi **hiện vật**. Thông tin liên hệ thì nói 把联系方式**发**给我们 (bǎ liánxì fāngshì fā gěi wǒmen), không dùng 送.",
+    "**资料 vs 文件** (zīliào / wénjiàn). **资料**: tài liệu tham khảo, dữ liệu, thông tin sản phẩm. **文件**: văn bản **chính thức, pháp lý**. Lượng từ của 资料 là **份** (fèn): 一份资料 (yí fèn zīliào).",
+    "**个人资料** (gèrén zīliào) là tài liệu cá nhân, cô nói cũng dùng để chỉ CV như **简历** (jiǎnlì).",
+    "**资料显示** (zīliào xiǎnshì, tài liệu cho thấy) rất hay dùng khi viết **báo cáo**.",
+    "Phải nói **合理安排** (hélǐ ānpái), không đảo thành 安排合理 (ānpái hélǐ) khi muốn nói \"sắp xếp hợp lý\".",
+    "**按照……的安排** (ànzhào … de ānpái) là làm theo sự sắp xếp. **服从安排** (fúcóng ānpái) là phục tùng sự sắp xếp: dịch ra tiếng Việt nghe hơi quá, nhưng công sở Trung Quốc dùng rất nhiều.",
+    "**接机 / 送机** (jiējī / sòngjī): đón / tiễn **người** ở sân bay, là từ cố định, không phải đón chiếc máy bay.",
+    "**约 / 预约 / 预订** (yuē / yùyuē / yùdìng) đều có thể dịch là \"đặt, hẹn\" nhưng khác cách dùng, xem bảng so sánh.",
+    "Dời lịch hẹn hay nói **更改预约** (gēnggǎi yùyuē). **推迟** (tuīchí) là lùi lại. Hủy là **取消预约** (qǔxiāo yùyuē).",
+    "**改变 vs 变化** (gǎibiàn / biànhuà). **变化**: thay đổi khách quan, tự nhiên (thị trường, giá, thời tiết, lịch trình). **改变**: có tác động chủ quan (đổi kế hoạch, đổi ý). Nói lịch trình thay đổi thì nên dùng **行程有变化** (xíngchéng yǒu biànhuà).",
+    "**在两个小时内** (zài liǎng ge xiǎoshí nèi) là **trong vòng** 2 tiếng, không phải \"sau 2 tiếng\".",
+    "**给予** đọc là **jǐyǔ**, không đọc gěi. Nghĩa là trao cho, cung cấp cho; theo sau là thứ **trừu tượng** (cơ hội, thời gian, phản hồi) và dùng trong **văn viết**. 给 (gěi) dùng được cả nói lẫn viết.",
+    "**应当** (yīngdāng) đồng nghĩa với **应该** (yīnggāi): nên, phải.",
+    "**后 vs 之后** (hòu / zhīhòu). Cả hai đều đúng: 收到报价单后 (shōudào bàojiàdān hòu) hoặc 收到报价单之后 (shōudào bàojiàdān zhīhòu). **后** ngắn gọn; **之后** trang trọng hơn, ưu tiên dùng trong email, báo cáo.",
+    "**后续** (hòuxù) trong 后续我会继续跟进 (hòuxù wǒ huì jìxù gēnjìn) nên dịch là \"**sắp tới**\", dịch \"sau đây\" dễ gây hiểu nhầm.",
+    "**详细 / 仔细 / 具体** (xiángxì / zǐxì / jùtǐ). **详细**: chi tiết. **仔细**: cẩn thận, tỉ mỉ khi làm. **具体**: cụ thể.",
+    "Phát âm: **详细** (xiángxì) dễ bị đọc nhầm thành **嫌弃** (xiánqì, ghét bỏ). Chú ý vần **-iang** (không phải -ian) và âm đầu **x** (không phải q).",
+    "**提前五分钟** (tíqián wǔ fēnzhōng): sớm 5 phút, trước mốc giờ đã hẹn.",
+    "Muốn nói \"sớm nhất có thể\": **尽快** (jǐnkuài) hoặc **第一时间** (dì yī shíjiān) đã học ở bài trước.",
+    "Câu trên slide 做了非常详细介绍 (zuò le fēicháng xiángxì jièshào) nói tự nhiên hơn là 做了非常详细**的**介绍 (zuò le fēicháng xiángxì de jièshào)."
+  ],
+  "comparisons": [
+    {
+      "title": "So sánh 约, 预约 và 预订 (yuē, yùyuē, yùdìng)",
+      "head": [
+        "",
+        "约 (yuē)",
+        "预约 (yùyuē)",
+        "预订 (yùdìng)"
+      ],
+      "rows": [
+        [
+          "Nghĩa",
+          "hẹn",
+          "hẹn trước",
+          "đặt trước"
+        ],
+        [
+          "Sắc thái",
+          "khẩu ngữ, thân mật",
+          "trang trọng, công việc",
+          "trang trọng, mua bán"
+        ],
+        [
+          "Theo sau là",
+          "người, thời gian",
+          "thời gian gặp, dịch vụ, phòng họp",
+          "phòng khách sạn, vé, hàng hóa"
+        ],
+        [
+          "Tình huống",
+          "rủ bạn đi ăn, chốt giờ",
+          "gặp giám đốc, khám bệnh, cắt tóc",
+          "đặt khách sạn, đặt vé máy bay"
+        ]
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "title": "Bài khóa (一): hẹn giờ liên hệ lại sau khi gửi báo giá",
+      "lines": [
+        {
+          "who": "A 阿明",
+          "hanzi": "王经理，您好！我是刚才联系您的ABC公司阿明。我已经把我们公司榴莲干的产品目录和初步报价发到您的邮箱了。",
+          "pinyin": "Wáng jīnglǐ, nín hǎo! Wǒ shì gāngcái liánxì nín de ABC gōngsī Āmíng. Wǒ yǐjīng bǎ wǒmen gōngsī liúliángān de chǎnpǐn mùlù hé chūbù bàojià fā dào nín de yóuxiāng le.",
+          "vi": "Chào giám đốc Vương! Tôi là A Minh của công ty ABC, vừa liên hệ với anh lúc nãy. Tôi đã gửi catalogue sản phẩm sầu riêng sấy và báo giá sơ bộ của công ty vào email của anh rồi ạ.",
+          "hl": [
+            "刚才联系您的",
+            "把",
+            "产品目录和初步报价发到您的邮箱了"
+          ]
+        },
+        {
+          "who": "B 王经理",
+          "hanzi": "好的，阿明。我这几天日程安排比较满，要跟进一个大单子的进度。我忙完后抽空查收一下。",
+          "pinyin": "Hǎo de, Āmíng. Wǒ zhè jǐ tiān rìchéng ānpái bǐjiào mǎn, yào gēnjìn yí ge dà dānzi de jìndù. Wǒ máng wán hòu chōukòng cháshōu yíxià.",
+          "vi": "Được, A Minh. Mấy hôm nay lịch của tôi khá kín, phải theo tiến độ một đơn hàng lớn. Xong việc tôi sẽ tranh thủ kiểm tra email.",
+          "hl": [
+            "日程安排比较满",
+            "跟进一个大单子的进度",
+            "忙完后抽空查收一下"
+          ]
+        },
+        {
+          "who": "A 阿明",
+          "hanzi": "没问题，王经理。您先看一下资料，然后下周三我再联系您，可以吗？",
+          "pinyin": "Méi wèntí, Wáng jīnglǐ. Nín xiān kàn yíxià zīliào, ránhòu xià zhōusān wǒ zài liánxì nín, kěyǐ ma?",
+          "vi": "Không sao ạ. Anh cứ xem tài liệu trước, rồi thứ Tư tuần sau tôi liên hệ lại với anh, được không ạ?",
+          "hl": [
+            "先",
+            "然后",
+            "再联系您，可以吗"
+          ]
+        },
+        {
+          "who": "B 王经理",
+          "hanzi": "下周三我要去上海出差。下周五比较方便。",
+          "pinyin": "Xià zhōusān wǒ yào qù Shànghǎi chūchāi. Xià zhōuwǔ bǐjiào fāngbiàn.",
+          "vi": "Thứ Tư tuần sau tôi phải đi công tác Thượng Hải. Thứ Sáu tuần sau thì tiện hơn.",
+          "hl": [
+            "去上海出差",
+            "比较方便"
+          ]
+        },
+        {
+          "who": "A 阿明",
+          "hanzi": "那我下周四给您发微信提醒您。不打扰您工作了，再见。",
+          "pinyin": "Nà wǒ xià zhōusì gěi nín fā Wēixìn tíxǐng nín. Bù dǎrǎo nín gōngzuò le, zàijiàn.",
+          "vi": "Vậy thứ Năm tuần sau tôi nhắn WeChat nhắc anh. Không làm phiền anh làm việc nữa, chào anh.",
+          "hl": [
+            "给您发微信提醒您",
+            "不打扰您工作了"
+          ]
+        },
+        {
+          "who": "B 王经理",
+          "hanzi": "好的，下周四聊！再见。",
+          "pinyin": "Hǎo de, xià zhōusì liáo! Zàijiàn.",
+          "vi": "Được, thứ Năm tuần sau nói chuyện nhé! Chào anh.",
+          "hl": [
+            "下周四聊"
+          ]
+        }
+      ]
+    }
+  ]
+}
